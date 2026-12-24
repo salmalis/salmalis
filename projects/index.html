@@ -86,7 +86,7 @@
 <!-- automatically get url from fonts used in theme file -->
 
 <link rel="preconnect" href="https://fonts.gstatic.com">
-<link href="https://fonts.googleapis.com/css2?display=swap&&family=IBM+Plex%20Mono:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&amp;family=IBM+Plex%20Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?display=swap&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&amp;family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600" rel="stylesheet">
 
 <!-- Font Awesome icons (load asynchronously due to size) -->
 
@@ -247,6 +247,10 @@
   
 
   
+    <link href="/salmalis/_styles/salmalis.css" rel="stylesheet">
+  
+
+  
     <link href="/salmalis/_styles/search-box.css" rel="stylesheet">
   
 
@@ -366,15 +370,13 @@
 
 
 
-
-
-
-<header class="background" style="--image: url('/salmalis/images/background.jpg')" data-dark="true">
-  <a href="/salmalis/" class="home">
-    
-      <span class="logo">
-        
-          <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 100 100" role="img" aria-label="SALMALIS Lab logo">
+<header class="site-header">
+  <div class="site-header-inner">
+    <a href="/salmalis/" class="home">
+      
+        <span class="logo">
+          
+            <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 100 100" role="img" aria-label="SALMALIS Lab logo">
   <!-- Minimal LiDAR scan arcs -->
   <path d="M 18 36 A 38 38 0 0 1 82 36" fill="none" stroke="#58b4e8" stroke-width="3" stroke-linecap="round" opacity="0.55"></path>
   <path d="M 29 45 A 26 26 0 0 1 71 45" fill="none" stroke="#58b4e8" stroke-width="3.5" stroke-linecap="round" opacity="0.9"></path>
@@ -387,57 +389,52 @@
   <circle cx="50" cy="42" r="4.5" fill="currentColor"></circle>
 </svg>
 
-        
+          
+        </span>
+      
+      <span class="title-text">
+        <span class="title">SALMALIS</span>
+        <span class="subtitle">/ UBC Okanagan</span>
       </span>
-    
-    
-      <span class="title-text" data-tooltip="Home">
-        
-          <span class="title">SALMALIS Lab</span>
-        
-        
-          <span class="subtitle">Smart Analytics Lab for Modelling Advanced and Livable Infrastructure Systems</span>
-        
-      </span>
-    
-  </a>
+    </a>
 
-  <input class="nav-toggle" type="checkbox" aria-label="show/hide nav">
+    <input class="nav-toggle" type="checkbox" aria-label="Toggle navigation">
 
-  <nav>
-    
-    
+    <nav aria-label="Primary navigation">
       
-        <a href="/salmalis/research/" data-tooltip="Published works">
-          Research
-        </a>
       
-    
+        
+          <a href="/salmalis/research/">
+            Research
+          </a>
+        
       
-        <a href="/salmalis/projects/" data-tooltip="Funded research, sensing systems, and partners">
-          Projects
-        </a>
+        
+          <a href="/salmalis/projects/" aria-current="page">
+            Projects
+          </a>
+        
       
-    
+        
+          <a href="/salmalis/team/">
+            Team
+          </a>
+        
       
-        <a href="/salmalis/team/" data-tooltip="About our team">
-          Team
-        </a>
+        
+          <a href="/salmalis/blog/">
+            News
+          </a>
+        
       
-    
+        
+          <a href="/salmalis/contact/">
+            Contact
+          </a>
+        
       
-        <a href="/salmalis/blog/" data-tooltip="Lab news, awards, and media">
-          News
-        </a>
-      
-    
-      
-        <a href="/salmalis/contact/" data-tooltip="Email, address, and prospective students">
-          Contact
-        </a>
-      
-    
-  </nav>
+    </nav>
+  </div>
 </header>
 
     <main>
@@ -458,10 +455,9 @@
   
 
   <section class="background" data-size="page">
-    <h1 id="projects">
-<i class="icon fa-solid fa-wrench"></i>Projects</h1>
+    <h1 id="projects">Projects</h1>
 
-<p>Active research grants and collaborations combining field data from mobile LiDAR and 360° cameras with agency datasets and public benchmarks.</p>
+<p>Funded grants and active research collaborations combining mobile LiDAR and 360° spherical imagery with agency datasets and public benchmarks.</p>
 
 <div class="tags" data-link="https://salmalis.github.io/salmalis/projects/">
     
@@ -511,6 +507,21 @@
 
 <h2 id="featured">Featured</h2>
 
+<div class="salmalis-project-grid">
+
+
+
+
+
+
+  
+
+  
+
+  
+    
+
+     
 <div class="card" data-style="">
   <a href="https://www.nserc-crsng.gc.ca/ase-oro/Details-Detailles_eng.asp?id=576485-2022" aria-label="Automated Low-Cost Road Asset Change Detection" class="card-image">
     <img src="/salmalis/images/projects/defect-detection.png" alt="Automated Low-Cost Road Asset Change Detection" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
@@ -563,6 +574,10 @@
   </div>
 </div>
 
+  
+    
+
+     
 <div class="card" data-style="">
   <a href="/salmalis/research/?search=pavement" aria-label="Modernizing Pavement Condition Assessment" class="card-image">
     <img src="/salmalis/images/lab/carousel-signs.png" alt="Modernizing Pavement Condition Assessment" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
@@ -611,6 +626,10 @@
   </div>
 </div>
 
+  
+    
+
+     
 <div class="card" data-style="">
   <a href="https://doi.org/10.1109/tits.2025.3597944" aria-label="Selective Pavement Crack Data Augmentation" class="card-image">
     <img src="/salmalis/images/projects/cwgan-cracks.png" alt="Selective Pavement Crack Data Augmentation" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
@@ -659,6 +678,10 @@
   </div>
 </div>
 
+  
+    
+
+     
 <div class="card" data-style="">
   <a href="https://www.nserc-crsng.gc.ca/ase-oro/Details-Detailles_eng.asp?id=RGPIN-2022-03201" aria-label="Reliability &amp; Resiliency in Roadway Design" class="card-image">
     <img src="/salmalis/images/lab/eme-building.png" alt="Reliability &amp; Resiliency in Roadway Design" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
@@ -706,6 +729,11 @@
     
   </div>
 </div>
+
+  
+
+
+</div>
   </section>
 
   
@@ -721,7 +749,22 @@
 
 <h2 id="additional-initiatives">Additional Initiatives</h2>
 
-<div class="card" data-style="small">
+<div class="salmalis-project-grid salmalis-project-grid--compact">
+
+
+
+
+
+
+  
+
+  
+
+  
+    
+
+     
+<div class="card" data-style="">
   <a href="https://www.innovation.ca/projects-results/funded-projects-dashboard" aria-label="3D Point Cloud Road Segmentation &amp; HD Mapping" class="card-image">
     <img src="/salmalis/images/projects/lidar-segmentation.jpg" alt="3D Point Cloud Road Segmentation &amp; HD Mapping" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
   </a>
@@ -769,7 +812,11 @@
   </div>
 </div>
 
-<div class="card" data-style="small">
+  
+    
+
+     
+<div class="card" data-style="">
   <a href="https://www.mitacs.ca/our-projects/work-zone-delay-modelling-using-big-data-and-machine-learning/" aria-label="Work Zone Delay &amp; AV–Pedestrian Safety Analytics" class="card-image">
     <img src="/salmalis/images/lab/tac-2024.jpg" alt="Work Zone Delay &amp; AV–Pedestrian Safety Analytics" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
   </a>
@@ -816,6 +863,11 @@
     
   </div>
 </div>
+
+  
+
+
+</div>
   </section>
 
   
@@ -831,46 +883,27 @@
 
 <h2 id="field-sensing--instrumentation">Field Sensing &amp; Instrumentation</h2>
 
-<div class="cols" style="--cols: 2">
-  
-    
-    <div>
-<figure class="figure">
-  <a class="figure-image" aria-label="RIEGL VMY-1 Mobile Laser Scanning System (funded via CFI JELF)">
-    <img src="/salmalis/images/lab/lidar-sensor.webp" style="
-        width: auto;
-        max-height: unset;
-      " alt="RIEGL VMY-1 Mobile Laser Scanning System (funded via CFI JELF)" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      RIEGL VMY-1 Mobile Laser Scanning System (funded via CFI JELF)
-
-    </figcaption>
-  
-</figure>
-
-</div>
-  
-    
-    <div>
-<figure class="figure">
-  <a class="figure-image" aria-label="Teledyne FLIR Ladybug5+ 360° Spherical Camera">
-    <img src="/salmalis/images/lab/ladybug5plus.webp" style="
-        width: auto;
-        max-height: unset;
-      " alt="Teledyne FLIR Ladybug5+ 360° Spherical Camera" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      Teledyne FLIR Ladybug5+ 360° Spherical Camera
-
-    </figcaption>
-  
-</figure>
-
-</div>
-  
+<div class="salmalis-grid-2">
+  <div class="salmalis-spec-card">
+    <div class="salmalis-spec-media">
+      <img src="/salmalis/images/lab/lidar-sensor.webp" alt="RIEGL VMY-1 mobile laser scanning system">
+    </div>
+    <div class="salmalis-spec-body">
+      <h3>RIEGL VMY-1 Mobile Laser Scanner</h3>
+      <span class="salmalis-spec-tag">CFI JELF · 3D Mobile LiDAR</span>
+      <p>Vehicle-mounted dual-axis laser scanning platform capturing georeferenced 3D point clouds for highway geometry, pavement distress, and roadside asset mapping.</p>
+    </div>
+  </div>
+  <div class="salmalis-spec-card">
+    <div class="salmalis-spec-media">
+      <img src="/salmalis/images/lab/ladybug5plus.webp" alt="Teledyne FLIR Ladybug5+ 360-degree spherical camera">
+    </div>
+    <div class="salmalis-spec-body">
+      <h3>Teledyne FLIR Ladybug5+</h3>
+      <span class="salmalis-spec-tag">360° Spherical Imaging</span>
+      <p>Six-sensor panoramic camera synchronized with LiDAR trajectories for traffic sign inspection, crack mapping, and occlusion analysis from driver viewpoints.</p>
+    </div>
+  </div>
 </div>
   </section>
 
@@ -887,39 +920,56 @@
 
 <h2 id="research--funding-partners">Research &amp; Funding Partners</h2>
 
-<ul>
-  <li>
-<strong><a href="https://www.nserc-crsng.gc.ca/index_eng.asp">NSERC</a></strong> — Natural Sciences and Engineering Research Council of Canada (Discovery &amp; Alliance Grants)</li>
-  <li>
-<strong><a href="https://www.innovation.ca/">Canada Foundation for Innovation (CFI)</a></strong> — John R. Evans Leaders Fund (JELF)</li>
-  <li>
-<strong><a href="https://www.mitacs.ca/">Mitacs</a></strong> — Accelerate &amp; Collaborative Research Programs</li>
-  <li>
-<strong><a href="https://nektar3d.com/">Nektar3D</a></strong> — 3D Mapping &amp; Infrastructure Analytics Partner</li>
-  <li>
-<strong><a href="https://www.ledcor.com/">Ledcor Construction</a></strong> — Civil Infrastructure Partner</li>
-  <li>
-<strong><a href="https://www.atstraffic.ca/">ATS Traffic</a></strong> — Roadway Asset &amp; Traffic Safety Partner</li>
-</ul>
+<div class="salmalis-partners">
+  <a class="salmalis-partner" href="https://www.nserc-crsng.gc.ca/index_eng.asp">
+    <strong>NSERC</strong>
+    <span>Discovery &amp; Alliance Grants</span>
+  </a>
+  <a class="salmalis-partner" href="https://www.innovation.ca/">
+    <strong>Canada Foundation for Innovation</strong>
+    <span>John R. Evans Leaders Fund (JELF)</span>
+  </a>
+  <a class="salmalis-partner" href="https://www.mitacs.ca/">
+    <strong>Mitacs</strong>
+    <span>Accelerate &amp; Collaborative Research</span>
+  </a>
+  <a class="salmalis-partner" href="https://nektar3d.com/">
+    <strong>Nektar3D</strong>
+    <span>3D Mapping &amp; Infrastructure Analytics</span>
+  </a>
+  <a class="salmalis-partner" href="https://www.ledcor.com/">
+    <strong>Ledcor Construction</strong>
+    <span>Civil Infrastructure Partner</span>
+  </a>
+  <a class="salmalis-partner" href="https://www.atstraffic.ca/">
+    <strong>ATS Traffic</strong>
+    <span>Roadway Asset &amp; Traffic Safety</span>
+  </a>
+</div>
   </section>
 
 
     </main>
-    
-
-
-<footer class="background" style="--image: url('/salmalis/images/background.jpg')" data-dark="true" data-size="wide">
-  <!--
-    <div>
-      Extra details like contact info or address
+    <footer class="site-footer">
+  <div class="site-footer-inner">
+    <div class="site-footer-meta">
+      <div class="site-footer-name">
+        SALMALIS Lab · School of Engineering, UBC Okanagan
+      </div>
+      <div class="site-footer-coords tabular">
+        EME 2205 · 1137 Alumni Ave, Kelowna, BC V1V 1V7 · 49.94° N, 119.40° W
+      </div>
+      <div class="site-footer-copy">
+        © 2026 SALMALIS Lab
+      </div>
     </div>
-  -->
 
-  <div>
-    
-      
-      
-      
+    <div class="site-footer-actions">
+      <div class="site-footer-links">
+        
+          
+          
+          
 
 
 
@@ -931,10 +981,10 @@
   </div>
 
 
-    
-      
-      
-      
+        
+          
+          
+          
 
 
 
@@ -946,10 +996,10 @@
   </div>
 
 
-    
-      
-      
-      
+        
+          
+          
+          
 
 
 
@@ -961,10 +1011,10 @@
   </div>
 
 
-    
-      
-      
-      
+        
+          
+          
+          
 
 
 
@@ -976,23 +1026,12 @@
   </div>
 
 
-    
-  </div>
+        
+      </div>
 
-  <div>
-    School of Engineering · The University of British Columbia (Okanagan Campus)
+      <input type="checkbox" class="dark-toggle" data-tooltip="Toggle theme" aria-label="Toggle dark mode" oninput="onDarkToggleChange(event)">
+    </div>
   </div>
-
-  <div>
-    © 2026
-    SALMALIS Lab
-      |   Built with
-    <a href="https://github.com/greenelab/lab-website-template">
-      Lab Website Template
-    </a>
-  </div>
-
-  <input type="checkbox" class="dark-toggle" data-tooltip="Dark mode" aria-label="toggle dark mode" oninput="onDarkToggleChange(event)">
 </footer>
 
   </body>

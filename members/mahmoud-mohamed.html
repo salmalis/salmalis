@@ -86,7 +86,7 @@
 <!-- automatically get url from fonts used in theme file -->
 
 <link rel="preconnect" href="https://fonts.gstatic.com">
-<link href="https://fonts.googleapis.com/css2?display=swap&&family=IBM+Plex%20Mono:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&amp;family=IBM+Plex%20Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?display=swap&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&amp;family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600" rel="stylesheet">
 
 <!-- Font Awesome icons (load asynchronously due to size) -->
 
@@ -247,6 +247,10 @@
   
 
   
+    <link href="/salmalis/_styles/salmalis.css" rel="stylesheet">
+  
+
+  
     <link href="/salmalis/_styles/search-box.css" rel="stylesheet">
   
 
@@ -314,15 +318,13 @@
 
 
 
-
-
-
-<header class="background" style="--image: url('/salmalis/images/background.jpg')" data-dark="true">
-  <a href="/salmalis/" class="home">
-    
-      <span class="logo">
-        
-          <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 100 100" role="img" aria-label="SALMALIS Lab logo">
+<header class="site-header">
+  <div class="site-header-inner">
+    <a href="/salmalis/" class="home">
+      
+        <span class="logo">
+          
+            <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 100 100" role="img" aria-label="SALMALIS Lab logo">
   <!-- Minimal LiDAR scan arcs -->
   <path d="M 18 36 A 38 38 0 0 1 82 36" fill="none" stroke="#58b4e8" stroke-width="3" stroke-linecap="round" opacity="0.55"></path>
   <path d="M 29 45 A 26 26 0 0 1 71 45" fill="none" stroke="#58b4e8" stroke-width="3.5" stroke-linecap="round" opacity="0.9"></path>
@@ -335,57 +337,52 @@
   <circle cx="50" cy="42" r="4.5" fill="currentColor"></circle>
 </svg>
 
-        
+          
+        </span>
+      
+      <span class="title-text">
+        <span class="title">SALMALIS</span>
+        <span class="subtitle">/ UBC Okanagan</span>
       </span>
-    
-    
-      <span class="title-text" data-tooltip="Home">
-        
-          <span class="title">SALMALIS Lab</span>
-        
-        
-          <span class="subtitle">Smart Analytics Lab for Modelling Advanced and Livable Infrastructure Systems</span>
-        
-      </span>
-    
-  </a>
+    </a>
 
-  <input class="nav-toggle" type="checkbox" aria-label="show/hide nav">
+    <input class="nav-toggle" type="checkbox" aria-label="Toggle navigation">
 
-  <nav>
-    
-    
+    <nav aria-label="Primary navigation">
       
-        <a href="/salmalis/research/" data-tooltip="Published works">
-          Research
-        </a>
       
-    
+        
+          <a href="/salmalis/research/">
+            Research
+          </a>
+        
       
-        <a href="/salmalis/projects/" data-tooltip="Funded research, sensing systems, and partners">
-          Projects
-        </a>
+        
+          <a href="/salmalis/projects/">
+            Projects
+          </a>
+        
       
-    
+        
+          <a href="/salmalis/team/">
+            Team
+          </a>
+        
       
-        <a href="/salmalis/team/" data-tooltip="About our team">
-          Team
-        </a>
+        
+          <a href="/salmalis/blog/">
+            News
+          </a>
+        
       
-    
+        
+          <a href="/salmalis/contact/">
+            Contact
+          </a>
+        
       
-        <a href="/salmalis/blog/" data-tooltip="Lab news, awards, and media">
-          News
-        </a>
-      
-    
-      
-        <a href="/salmalis/contact/" data-tooltip="Email, address, and prospective students">
-          Contact
-        </a>
-      
-    
-  </nav>
+    </nav>
+  </div>
 </header>
 
     <main>
@@ -408,33 +405,46 @@
   <section class="background" data-size="page">
     <div class="float">
   
-<div class="portrait-wrapper">
-  <a class="portrait" data-style="" aria-label="Mahmoud Mohamed">
-    
-      <i class="icon fa-solid fa-graduation-cap"></i>
-    
+<p>&lt;a</p>
 
-    <img src="/salmalis/images/members/mahmoud-mohamed.jpg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
+<p>class=”portrait”
+  data-style=””
+  aria-label=”Mahmoud Mohamed”</p>
+<blockquote>
 
-    
-      <span class="portrait-name">
-        Mahmoud Mohamed
-      </span>
-    
+  <p>&lt;img
+    src=”/salmalis/images/members/mahmoud-mohamed.jpg”
+    class=”portrait-image”
+    alt=”Mahmoud Mohamed”
+    loading=”lazy”
+    onerror=”this.src = ‘/salmalis/images/fallback.svg’; this.onerror = null;”</p>
+</blockquote>
 
-    
-      <span class="portrait-description">
-        PhD Student
-      </span>
-    
+<blockquote>
 
-    
-      <span class="portrait-affiliation">
-        UBC Okanagan — School of Engineering
-      </span>
-    
-  </a>
-</div>
+</blockquote>
+
+<p><span class="portrait-meta"></span></p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>  &lt;span class="portrait-name"&gt;
+    Mahmoud Mohamed
+  &lt;/span&gt;
+
+
+
+  &lt;span class="portrait-description"&gt;
+    PhD Student
+  &lt;/span&gt;
+
+
+
+  &lt;span class="portrait-affiliation"&gt;
+    UBC Okanagan — School of Engineering
+  &lt;/span&gt;
+</code></pre></div></div>
+
+<p>&lt;/span&gt;
+&lt;/a&gt;</p>
 
 <div>
   
@@ -506,21 +516,26 @@
 
 
     </main>
-    
-
-
-<footer class="background" style="--image: url('/salmalis/images/background.jpg')" data-dark="true" data-size="wide">
-  <!--
-    <div>
-      Extra details like contact info or address
+    <footer class="site-footer">
+  <div class="site-footer-inner">
+    <div class="site-footer-meta">
+      <div class="site-footer-name">
+        SALMALIS Lab · School of Engineering, UBC Okanagan
+      </div>
+      <div class="site-footer-coords tabular">
+        EME 2205 · 1137 Alumni Ave, Kelowna, BC V1V 1V7 · 49.94° N, 119.40° W
+      </div>
+      <div class="site-footer-copy">
+        © 2026 SALMALIS Lab
+      </div>
     </div>
-  -->
 
-  <div>
-    
-      
-      
-      
+    <div class="site-footer-actions">
+      <div class="site-footer-links">
+        
+          
+          
+          
 
 
 
@@ -532,10 +547,10 @@
   </div>
 
 
-    
-      
-      
-      
+        
+          
+          
+          
 
 
 
@@ -547,10 +562,10 @@
   </div>
 
 
-    
-      
-      
-      
+        
+          
+          
+          
 
 
 
@@ -562,10 +577,10 @@
   </div>
 
 
-    
-      
-      
-      
+        
+          
+          
+          
 
 
 
@@ -577,23 +592,12 @@
   </div>
 
 
-    
-  </div>
+        
+      </div>
 
-  <div>
-    School of Engineering · The University of British Columbia (Okanagan Campus)
+      <input type="checkbox" class="dark-toggle" data-tooltip="Toggle theme" aria-label="Toggle dark mode" oninput="onDarkToggleChange(event)">
+    </div>
   </div>
-
-  <div>
-    © 2026
-    SALMALIS Lab
-      |   Built with
-    <a href="https://github.com/greenelab/lab-website-template">
-      Lab Website Template
-    </a>
-  </div>
-
-  <input type="checkbox" class="dark-toggle" data-tooltip="Dark mode" aria-label="toggle dark mode" oninput="onDarkToggleChange(event)">
 </footer>
 
   </body>

@@ -86,7 +86,7 @@
 <!-- automatically get url from fonts used in theme file -->
 
 <link rel="preconnect" href="https://fonts.gstatic.com">
-<link href="https://fonts.googleapis.com/css2?display=swap&&family=IBM+Plex%20Mono:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&amp;family=IBM+Plex%20Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?display=swap&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&amp;family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600" rel="stylesheet">
 
 <!-- Font Awesome icons (load asynchronously due to size) -->
 
@@ -247,6 +247,10 @@
   
 
   
+    <link href="/salmalis/_styles/salmalis.css" rel="stylesheet">
+  
+
+  
     <link href="/salmalis/_styles/search-box.css" rel="stylesheet">
   
 
@@ -366,15 +370,13 @@
 
 
 
-
-
-
-<header class="background" style="--image: url('/salmalis/images/background.jpg')" data-dark="true">
-  <a href="/salmalis/" class="home">
-    
-      <span class="logo">
-        
-          <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 100 100" role="img" aria-label="SALMALIS Lab logo">
+<header class="site-header">
+  <div class="site-header-inner">
+    <a href="/salmalis/" class="home">
+      
+        <span class="logo">
+          
+            <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 100 100" role="img" aria-label="SALMALIS Lab logo">
   <!-- Minimal LiDAR scan arcs -->
   <path d="M 18 36 A 38 38 0 0 1 82 36" fill="none" stroke="#58b4e8" stroke-width="3" stroke-linecap="round" opacity="0.55"></path>
   <path d="M 29 45 A 26 26 0 0 1 71 45" fill="none" stroke="#58b4e8" stroke-width="3.5" stroke-linecap="round" opacity="0.9"></path>
@@ -387,57 +389,52 @@
   <circle cx="50" cy="42" r="4.5" fill="currentColor"></circle>
 </svg>
 
-        
+          
+        </span>
+      
+      <span class="title-text">
+        <span class="title">SALMALIS</span>
+        <span class="subtitle">/ UBC Okanagan</span>
       </span>
-    
-    
-      <span class="title-text" data-tooltip="Home">
-        
-          <span class="title">SALMALIS Lab</span>
-        
-        
-          <span class="subtitle">Smart Analytics Lab for Modelling Advanced and Livable Infrastructure Systems</span>
-        
-      </span>
-    
-  </a>
+    </a>
 
-  <input class="nav-toggle" type="checkbox" aria-label="show/hide nav">
+    <input class="nav-toggle" type="checkbox" aria-label="Toggle navigation">
 
-  <nav>
-    
-    
+    <nav aria-label="Primary navigation">
       
-        <a href="/salmalis/research/" data-tooltip="Published works">
-          Research
-        </a>
       
-    
+        
+          <a href="/salmalis/research/" aria-current="page">
+            Research
+          </a>
+        
       
-        <a href="/salmalis/projects/" data-tooltip="Funded research, sensing systems, and partners">
-          Projects
-        </a>
+        
+          <a href="/salmalis/projects/">
+            Projects
+          </a>
+        
       
-    
+        
+          <a href="/salmalis/team/">
+            Team
+          </a>
+        
       
-        <a href="/salmalis/team/" data-tooltip="About our team">
-          Team
-        </a>
+        
+          <a href="/salmalis/blog/">
+            News
+          </a>
+        
       
-    
+        
+          <a href="/salmalis/contact/">
+            Contact
+          </a>
+        
       
-        <a href="/salmalis/blog/" data-tooltip="Lab news, awards, and media">
-          News
-        </a>
-      
-    
-      
-        <a href="/salmalis/contact/" data-tooltip="Email, address, and prospective students">
-          Contact
-        </a>
-      
-    
-  </nav>
+    </nav>
+  </div>
 </header>
 
     <main>
@@ -458,23 +455,28 @@
   
 
   <section class="background" data-size="page">
-    <h1 id="research">
-<i class="icon fa-solid fa-microscope"></i>Research</h1>
+    <h1 id="research">Research</h1>
 
-<p>SALMALIS studies four connected areas of transportation infrastructure:</p>
+<p>Peer-reviewed publications from SALMALIS across transportation engineering, remote sensing, computer vision, and reliability theory. Citation metrics are maintained on Dr. Gargoum’s <a href="https://scholar.google.com/citations?user=O_ugkTUAAAAJ">Google Scholar profile</a>.</p>
 
-<ol>
-  <li>
-<strong>LiDAR &amp; Imagery Automation</strong> — Extracting pavement distresses, traffic signs, lane markings, and 3D roadside assets from mobile point clouds and spherical cameras.</li>
-  <li>
-<strong>Reliability-Based Roadway Design</strong> — Applying reliability theory and stochastic simulation to stopping/passing sight distance, horizontal curves, and automated-vehicle readiness.</li>
-  <li>
-<strong>Network-Level Spatial Analytics</strong> — Harmonizing pavement condition indices and mapping corridor-scale vulnerability and maintenance priorities.</li>
-  <li>
-<strong>Work-Zone &amp; Speed Safety Modelling</strong> — Using probe-vehicle big data, neural networks, and statistical models to forecast travel times, delays, and speed compliance.</li>
-</ol>
-
-<p>Citation metrics are maintained on Dr. Gargoum’s <a href="https://scholar.google.com/citations?user=O_ugkTUAAAAJ">Google Scholar profile</a>.</p>
+<div class="salmalis-themes">
+  <div class="salmalis-theme-cell">
+    <h3>LiDAR &amp; Imagery Automation</h3>
+    <p>Extracting pavement distresses, traffic signs, lane markings, and 3D roadside assets from mobile point clouds and spherical cameras.</p>
+  </div>
+  <div class="salmalis-theme-cell">
+    <h3>Reliability-Based Roadway Design</h3>
+    <p>Applying reliability theory and stochastic simulation to stopping and passing sight distance, horizontal curves, and automated-vehicle readiness.</p>
+  </div>
+  <div class="salmalis-theme-cell">
+    <h3>Network-Level Spatial Analytics</h3>
+    <p>Harmonizing pavement condition indices and mapping corridor-scale vulnerability and maintenance priorities.</p>
+  </div>
+  <div class="salmalis-theme-cell">
+    <h3>Work-Zone &amp; Speed Safety Modelling</h3>
+    <p>Using probe-vehicle big data, neural networks, and statistical models to forecast travel times, delays, and speed compliance.</p>
+  </div>
+</div>
   </section>
 
   
@@ -491,7 +493,7 @@
 <h2 id="highlighted">Highlighted</h2>
 
 <div class="citation-container">
-  <div class="citation">
+  <div class="citation citation--media">
     
       <a href="https://doi.org/10.1177/03611981261506338" class="citation-image" aria-label="A Hierarchical Framework for Standardized Pavement Crack Mapping and Risk Assessment">
         <img src="/salmalis/images/lab/carousel-signs.png" alt="A Hierarchical Framework for Standardized Pavement Crack Mapping and Risk Assessment" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
@@ -499,9 +501,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1177/03611981261506338" class="citation-title">
         A Hierarchical Framework for Standardized Pavement Crack Mapping and Risk Assessment
       </a>
@@ -511,18 +510,22 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Transportation Research Record: Journal of the Transportation Research Board</span>
-         · 
-        <span class="citation-date">30 Nov 2026</span>
-         · 
-        <span class="citation-id">doi:10.1177/03611981261506338</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2026</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1177/03611981261506338</span>
+        
       </div>
 
       
         
           <div class="citation-description">
-            Four-stage hierarchical framework that transforms raw pavement crack outputs into standardized vector representations using graph-based network analysis and distribution-based risk thresholds.
+            Four-stage graph-based framework converting raw crack detections into standardized vectors and distribution-calibrated risk scores.
 
           </div>
         
@@ -557,7 +560,7 @@
 </div>
 
 <div class="citation-container">
-  <div class="citation">
+  <div class="citation citation--media">
     
       <a href="https://doi.org/10.1080/01431161.2026.2710369" class="citation-image" aria-label="Trajectory-based traffic sign visibility profiling using mobile LiDAR and driver-based viewpoints">
         <img src="/salmalis/images/projects/defect-detection.png" alt="Trajectory-based traffic sign visibility profiling using mobile LiDAR and driver-based viewpoints" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
@@ -565,9 +568,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1080/01431161.2026.2710369" class="citation-title">
         Trajectory-based traffic sign visibility profiling using mobile LiDAR and driver-based viewpoints
       </a>
@@ -577,18 +577,22 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">International Journal of Remote Sensing</span>
-         · 
-        <span class="citation-date">30 Jul 2026</span>
-         · 
-        <span class="citation-id">doi:10.1080/01431161.2026.2710369</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2026</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1080/01431161.2026.2710369</span>
+        
       </div>
 
       
         
           <div class="citation-description">
-            Profiles roadway traffic sign visibility and line-of-sight constraints dynamically along vehicle trajectories using mobile LiDAR point clouds and driver-based viewpoints.
+            Profiles roadway traffic sign visibility and line-of-sight obstructions along vehicle trajectories using mobile LiDAR and driver viewpoints.
 
           </div>
         
@@ -623,7 +627,7 @@
 </div>
 
 <div class="citation-container">
-  <div class="citation">
+  <div class="citation citation--media">
     
       <a href="https://doi.org/10.1109/tits.2025.3597944" class="citation-image" aria-label="Conditional Pavement Crack Data Generation for Selective Data Augmentation Using GANs">
         <img src="/salmalis/images/projects/cwgan-cracks.png" alt="Conditional Pavement Crack Data Generation for Selective Data Augmentation Using GANs" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
@@ -631,9 +635,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1109/tits.2025.3597944" class="citation-title">
         Conditional Pavement Crack Data Generation for Selective Data Augmentation Using GANs
       </a>
@@ -643,18 +644,22 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">IEEE Transactions on Intelligent Transportation Systems</span>
-         · 
-        <span class="citation-date">29 Aug 2025</span>
-         · 
-        <span class="citation-id">doi:10.1109/tits.2025.3597944</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2025</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1109/tits.2025.3597944</span>
+        
       </div>
 
       
         
           <div class="citation-description">
-            Proposes conditional generative adversarial networks (C-WGAN-GP) for selective synthetic pavement crack image generation, mitigating class imbalance and improving downstream defect detection accuracy.
+            Uses conditional Wasserstein GANs (C-WGAN-GP) to generate targeted synthetic crack samples that balance underrepresented distress classes.
 
           </div>
         
@@ -689,7 +694,7 @@
 </div>
 
 <div class="citation-container">
-  <div class="citation">
+  <div class="citation citation--media">
     
       <a href="https://doi.org/10.1016/j.autcon.2025.106006" class="citation-image" aria-label="Cost-effective LiDAR for pothole detection and quantification using a low-point-density approach">
         <img src="/salmalis/images/projects/lidar-segmentation.jpg" alt="Cost-effective LiDAR for pothole detection and quantification using a low-point-density approach" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
@@ -697,9 +702,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1016/j.autcon.2025.106006" class="citation-title">
         Cost-effective LiDAR for pothole detection and quantification using a low-point-density approach
       </a>
@@ -709,18 +711,22 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Automation in Construction</span>
-         · 
-        <span class="citation-date">07 Feb 2025</span>
-         · 
-        <span class="citation-id">doi:10.1016/j.autcon.2025.106006</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2025</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1016/j.autcon.2025.106006</span>
+        
       </div>
 
       
         
           <div class="citation-description">
-            Develops a curvature-based algorithm optimized for low-cost, low-density mobile LiDAR sensors to reliably detect potholes and quantify depth, volume, and boundary geometry.
+            Curvature-based method for detecting potholes and estimating depth, volume, and boundaries from low-density mobile LiDAR scans.
 
           </div>
         
@@ -759,9 +765,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1177/03611981241233282" class="citation-title">
         Using Deep Neural Networks and Big Data to Predict Microscopic Travel Time in Work Zones
       </a>
@@ -771,18 +774,22 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Transportation Research Record: Journal of the Transportation Research Board</span>
-         · 
-        <span class="citation-date">27 Mar 2024</span>
-         · 
-        <span class="citation-id">doi:10.1177/03611981241233282</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2024</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1177/03611981241233282</span>
+        
       </div>
 
       
         
           <div class="citation-description">
-            Applies deep neural networks and large-scale probe vehicle big data to accurately predict microscopic travel times and delays through highway construction work zones.
+            Deep neural networks trained on probe-vehicle data to predict microscopic travel times and delays in highway work zones.
 
           </div>
         
@@ -831,8 +838,8 @@
 <h2 id="all-publications">All Publications</h2>
 
 <div class="search-box">
-  <input type="text" class="search-input" oninput="onSearchInput(this)" placeholder="Search items on this page">
-  <button disabled data-tooltip="Clear search" aria-label="clear search" onclick="onSearchClear()">
+  <input type="text" class="search-input" oninput="onSearchInput(this)" placeholder="Search">
+  <button disabled data-tooltip="Clear search" aria-label="Clear search" onclick="onSearchClear()">
     <i class="icon fa-solid fa-magnifying-glass"></i>
   </button>
 </div>
@@ -842,7 +849,7 @@
 <h3 id="2026">2026</h3>
 
 <div class="citation-container">
-  <div class="citation">
+  <div class="citation citation--media">
     
       <a href="https://doi.org/10.1177/03611981261506338" class="citation-image" aria-label="A Hierarchical Framework for Standardized Pavement Crack Mapping and Risk Assessment">
         <img src="/salmalis/images/lab/carousel-signs.png" alt="A Hierarchical Framework for Standardized Pavement Crack Mapping and Risk Assessment" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
@@ -850,9 +857,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1177/03611981261506338" class="citation-title">
         A Hierarchical Framework for Standardized Pavement Crack Mapping and Risk Assessment
       </a>
@@ -862,18 +866,22 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Transportation Research Record: Journal of the Transportation Research Board</span>
-         · 
-        <span class="citation-date">30 Nov 2026</span>
-         · 
-        <span class="citation-id">doi:10.1177/03611981261506338</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2026</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1177/03611981261506338</span>
+        
       </div>
 
       
         
           <div class="citation-description">
-            Four-stage hierarchical framework that transforms raw pavement crack outputs into standardized vector representations using graph-based network analysis and distribution-based risk thresholds.
+            Four-stage graph-based framework converting raw crack detections into standardized vectors and distribution-calibrated risk scores.
 
           </div>
         
@@ -908,7 +916,7 @@
 </div>
 
 <div class="citation-container">
-  <div class="citation">
+  <div class="citation citation--media">
     
       <a href="https://doi.org/10.1080/01431161.2026.2710369" class="citation-image" aria-label="Trajectory-based traffic sign visibility profiling using mobile LiDAR and driver-based viewpoints">
         <img src="/salmalis/images/projects/defect-detection.png" alt="Trajectory-based traffic sign visibility profiling using mobile LiDAR and driver-based viewpoints" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
@@ -916,9 +924,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1080/01431161.2026.2710369" class="citation-title">
         Trajectory-based traffic sign visibility profiling using mobile LiDAR and driver-based viewpoints
       </a>
@@ -928,18 +933,22 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">International Journal of Remote Sensing</span>
-         · 
-        <span class="citation-date">30 Jul 2026</span>
-         · 
-        <span class="citation-id">doi:10.1080/01431161.2026.2710369</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2026</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1080/01431161.2026.2710369</span>
+        
       </div>
 
       
         
           <div class="citation-description">
-            Profiles roadway traffic sign visibility and line-of-sight constraints dynamically along vehicle trajectories using mobile LiDAR point clouds and driver-based viewpoints.
+            Profiles roadway traffic sign visibility and line-of-sight obstructions along vehicle trajectories using mobile LiDAR and driver viewpoints.
 
           </div>
         
@@ -978,9 +987,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1016/j.aap.2026.108444" class="citation-title">
         Evaluating the impact of vehicle automation on the safety of highway design: A 3D risk assessment approach using reliability theory
       </a>
@@ -990,12 +996,16 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Accident Analysis &amp; Prevention</span>
-         · 
-        <span class="citation-date">09 Feb 2026</span>
-         · 
-        <span class="citation-id">doi:10.1016/j.aap.2026.108444</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2026</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1016/j.aap.2026.108444</span>
+        
       </div>
 
       
@@ -1035,9 +1045,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1139/cjce-2025-0314" class="citation-title">
         Investigating low-cost rutting assessments using low-density mobile LiDAR data
       </a>
@@ -1047,12 +1054,16 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Canadian Journal of Civil Engineering</span>
-         · 
-        <span class="citation-date">01 Jan 2026</span>
-         · 
-        <span class="citation-id">doi:10.1139/cjce-2025-0314</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2026</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1139/cjce-2025-0314</span>
+        
       </div>
 
       
@@ -1088,9 +1099,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1139/cjce-2025-0266" class="citation-title">
         Pavement condition indices in Canada: survey of practices and a framework for harmonized measurement
       </a>
@@ -1100,12 +1108,16 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Canadian Journal of Civil Engineering</span>
-         · 
-        <span class="citation-date">01 Jan 2026</span>
-         · 
-        <span class="citation-id">doi:10.1139/cjce-2025-0266</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2026</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1139/cjce-2025-0266</span>
+        
       </div>
 
       
@@ -1139,7 +1151,7 @@
 <h3 id="2025">2025</h3>
 
 <div class="citation-container">
-  <div class="citation">
+  <div class="citation citation--media">
     
       <a href="https://doi.org/10.1109/tits.2025.3597944" class="citation-image" aria-label="Conditional Pavement Crack Data Generation for Selective Data Augmentation Using GANs">
         <img src="/salmalis/images/projects/cwgan-cracks.png" alt="Conditional Pavement Crack Data Generation for Selective Data Augmentation Using GANs" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
@@ -1147,9 +1159,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1109/tits.2025.3597944" class="citation-title">
         Conditional Pavement Crack Data Generation for Selective Data Augmentation Using GANs
       </a>
@@ -1159,18 +1168,22 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">IEEE Transactions on Intelligent Transportation Systems</span>
-         · 
-        <span class="citation-date">29 Aug 2025</span>
-         · 
-        <span class="citation-id">doi:10.1109/tits.2025.3597944</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2025</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1109/tits.2025.3597944</span>
+        
       </div>
 
       
         
           <div class="citation-description">
-            Proposes conditional generative adversarial networks (C-WGAN-GP) for selective synthetic pavement crack image generation, mitigating class imbalance and improving downstream defect detection accuracy.
+            Uses conditional Wasserstein GANs (C-WGAN-GP) to generate targeted synthetic crack samples that balance underrepresented distress classes.
 
           </div>
         
@@ -1209,9 +1222,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1177/03611981251338725" class="citation-title">
         Understanding the Effects of Point Cloud Density on Automated Traffic Sign Change Detection Using Lidar Technology
       </a>
@@ -1221,12 +1231,16 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Transportation Research Record: Journal of the Transportation Research Board</span>
-         · 
-        <span class="citation-date">04 Jul 2025</span>
-         · 
-        <span class="citation-id">doi:10.1177/03611981251338725</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2025</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1177/03611981251338725</span>
+        
       </div>
 
       
@@ -1266,9 +1280,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1061/jpeodx.pveng-1573" class="citation-title">
         Tile-Based Pavement Rutting and Roughness Evaluation Using Mobile LiDAR Data
       </a>
@@ -1278,12 +1289,16 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Journal of Transportation Engineering, Part B: Pavements</span>
-         · 
-        <span class="citation-date">13 Jun 2025</span>
-         · 
-        <span class="citation-id">doi:10.1061/jpeodx.pveng-1573</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2025</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1061/jpeodx.pveng-1573</span>
+        
       </div>
 
       
@@ -1315,7 +1330,7 @@
 </div>
 
 <div class="citation-container">
-  <div class="citation">
+  <div class="citation citation--media">
     
       <a href="https://doi.org/10.1016/j.autcon.2025.106006" class="citation-image" aria-label="Cost-effective LiDAR for pothole detection and quantification using a low-point-density approach">
         <img src="/salmalis/images/projects/lidar-segmentation.jpg" alt="Cost-effective LiDAR for pothole detection and quantification using a low-point-density approach" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
@@ -1323,9 +1338,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1016/j.autcon.2025.106006" class="citation-title">
         Cost-effective LiDAR for pothole detection and quantification using a low-point-density approach
       </a>
@@ -1335,18 +1347,22 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Automation in Construction</span>
-         · 
-        <span class="citation-date">07 Feb 2025</span>
-         · 
-        <span class="citation-id">doi:10.1016/j.autcon.2025.106006</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2025</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1016/j.autcon.2025.106006</span>
+        
       </div>
 
       
         
           <div class="citation-description">
-            Develops a curvature-based algorithm optimized for low-cost, low-density mobile LiDAR sensors to reliably detect potholes and quantify depth, volume, and boundary geometry.
+            Curvature-based method for detecting potholes and estimating depth, volume, and boundaries from low-density mobile LiDAR scans.
 
           </div>
         
@@ -1387,9 +1403,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1139/cjce-2024-0137" class="citation-title">
         Transformer-Based Model for Predicting Trajectories in Autonomous Vehicle-Pedestrian Conflicts: A Proactive Approach to Road Safety
       </a>
@@ -1399,12 +1412,16 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Canadian Journal of Civil Engineering</span>
-         · 
-        <span class="citation-date">17 Dec 2024</span>
-         · 
-        <span class="citation-id">doi:10.1139/cjce-2024-0137</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2024</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1139/cjce-2024-0137</span>
+        
       </div>
 
       
@@ -1444,9 +1461,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-newspaper"></i>
-
       <a class="citation-title">
         Pavement Crack Image Generation and Data Balancing Using Deep Adversarial Generative Networks
       </a>
@@ -1456,12 +1470,13 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Transportation Association of Canada (TAC) Conference and Exhibition</span>
-         · 
-        <span class="citation-date">22 Sep 2024</span>
-         · 
-        <span class="citation-id">[no id info]</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2024</span>
+        
+        
       </div>
 
       
@@ -1501,9 +1516,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1080/01431161.2024.2365813" class="citation-title">
         Automated traffic sign change detection using low-cost LiDAR scans and unsupervised machine learning
       </a>
@@ -1513,12 +1525,16 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">International Journal of Remote Sensing</span>
-         · 
-        <span class="citation-date">24 Jun 2024</span>
-         · 
-        <span class="citation-id">doi:10.1080/01431161.2024.2365813</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2024</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1080/01431161.2024.2365813</span>
+        
       </div>
 
       
@@ -1558,9 +1574,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1061/jtepbs.teeng-8097" class="citation-title">
         Autonomous Vehicle–Pedestrian Interaction Modeling Platform: A Case Study in Four Major Cities
       </a>
@@ -1570,12 +1583,16 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Journal of Transportation Engineering, Part A: Systems</span>
-         · 
-        <span class="citation-date">18 Jun 2024</span>
-         · 
-        <span class="citation-id">doi:10.1061/jtepbs.teeng-8097</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2024</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1061/jtepbs.teeng-8097</span>
+        
       </div>
 
       
@@ -1611,9 +1628,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.3390/a17050202" class="citation-title">
         Enforcing Traffic Safety: A Deep Learning Approach for Detecting Motorcyclists' Helmet Violations Using YOLOv8 and Deep Convolutional Generative Adversarial Network-Generated Images
       </a>
@@ -1623,12 +1637,16 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Algorithms</span>
-         · 
-        <span class="citation-date">10 May 2024</span>
-         · 
-        <span class="citation-id">doi:10.3390/a17050202</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2024</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.3390/a17050202</span>
+        
       </div>
 
       
@@ -1668,9 +1686,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1177/03611981241233282" class="citation-title">
         Using Deep Neural Networks and Big Data to Predict Microscopic Travel Time in Work Zones
       </a>
@@ -1680,18 +1695,22 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Transportation Research Record: Journal of the Transportation Research Board</span>
-         · 
-        <span class="citation-date">27 Mar 2024</span>
-         · 
-        <span class="citation-id">doi:10.1177/03611981241233282</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2024</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1177/03611981241233282</span>
+        
       </div>
 
       
         
           <div class="citation-description">
-            Applies deep neural networks and large-scale probe vehicle big data to accurately predict microscopic travel times and delays through highway construction work zones.
+            Deep neural networks trained on probe-vehicle data to predict microscopic travel times and delays in highway work zones.
 
           </div>
         
@@ -1732,9 +1751,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-newspaper"></i>
-
       <a href="https://www.tac-atc.ca/en/knowledge-centre/technical-resources-search/conference-papers/microscopic-analysis-of-work-zone-delay-using-big-data-and-logistic-regression/" class="citation-title">
         Microscopic Analysis of Work Zone Delay Using Big Data and Logistic Regression
       </a>
@@ -1744,12 +1760,13 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Transportation Association of Canada (TAC) Conference and Exhibition</span>
-         · 
-        <span class="citation-date">24 Sep 2023</span>
-         · 
-        <span class="citation-id">[no id info]</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2023</span>
+        
+        
       </div>
 
       
@@ -1789,9 +1806,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-newspaper"></i>
-
       <a href="https://trid.trb.org/View/2301594" class="citation-title">
         Automated Assessment of Pavement Rutting Using Mobile LiDAR Data
       </a>
@@ -1801,12 +1815,13 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Transportation Association of Canada (TAC) Conference and Exhibition</span>
-         · 
-        <span class="citation-date">24 Sep 2023</span>
-         · 
-        <span class="citation-id">[no id info]</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2023</span>
+        
+        
       </div>
 
       
@@ -1846,9 +1861,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1177/03611981231178814" class="citation-title">
         Automatically Refining Degraded and Occluded Lane Marking Information to Enhance the Quality of High Definition Maps for Autonomous Vehicles
       </a>
@@ -1858,12 +1870,16 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Transportation Research Record: Journal of the Transportation Research Board</span>
-         · 
-        <span class="citation-date">03 Jul 2023</span>
-         · 
-        <span class="citation-id">doi:10.1177/03611981231178814</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2023</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1177/03611981231178814</span>
+        
       </div>
 
       
@@ -1905,9 +1921,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1080/10106049.2022.2102218" class="citation-title">
         Improvement of 3D LiDAR point cloud classification of urban road environment based on random forest classifier
       </a>
@@ -1917,12 +1930,16 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Geocarto International</span>
-         · 
-        <span class="citation-date">21 Jul 2022</span>
-         · 
-        <span class="citation-id">doi:10.1080/10106049.2022.2102218</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2022</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1080/10106049.2022.2102218</span>
+        
       </div>
 
       
@@ -1962,9 +1979,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1061/(asce)is.1943-555x.0000673" class="citation-title">
         Aggregate Spatial Analysis of Design Reliability to Sight Distance Requirements: Assessing Reliability of Transportation Infrastructure on a Network Level
       </a>
@@ -1974,12 +1988,16 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Journal of Infrastructure Systems</span>
-         · 
-        <span class="citation-date">04 Feb 2022</span>
-         · 
-        <span class="citation-id">doi:10.1061/(asce)is.1943-555x.0000673</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2022</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1061/(asce)is.1943-555x.0000673</span>
+        
       </div>
 
       
@@ -2019,9 +2037,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.3390/infrastructures7010007" class="citation-title">
         Enriching Roadside Safety Assessments Using LiDAR Technology: Disaggregate Collision-Level Data Fusion and Analysis
       </a>
@@ -2031,12 +2046,16 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Infrastructures</span>
-         · 
-        <span class="citation-date">04 Jan 2022</span>
-         · 
-        <span class="citation-id">doi:10.3390/infrastructures7010007</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2022</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.3390/infrastructures7010007</span>
+        
       </div>
 
       
@@ -2074,9 +2093,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1139/cjce-2020-0193" class="citation-title">
         Impacts of point cloud density reductions on extracting road geometric features from mobile LiDAR data
       </a>
@@ -2086,12 +2102,16 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Canadian Journal of Civil Engineering</span>
-         · 
-        <span class="citation-date">27 Sep 2021</span>
-         · 
-        <span class="citation-id">doi:10.1139/cjce-2020-0193</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2021</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1139/cjce-2020-0193</span>
+        
       </div>
 
       
@@ -2127,9 +2147,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1061/(asce)is.1943-555x.0000618" class="citation-title">
         Automated Framework to Audit Traffic Signs Using Remote Sensing Data
       </a>
@@ -2139,12 +2156,16 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Journal of Infrastructure Systems</span>
-         · 
-        <span class="citation-date">30 Apr 2021</span>
-         · 
-        <span class="citation-id">doi:10.1061/(asce)is.1943-555x.0000618</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2021</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1061/(asce)is.1943-555x.0000618</span>
+        
       </div>
 
       
@@ -2180,9 +2201,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1016/j.aap.2021.106009" class="citation-title">
         Towards a more inclusive and safe design of horizontal curves: Exploring the association between curve features, reliability measures, and safety
       </a>
@@ -2192,12 +2210,16 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Accident Analysis &amp; Prevention</span>
-         · 
-        <span class="citation-date">10 Feb 2021</span>
-         · 
-        <span class="citation-id">doi:10.1016/j.aap.2021.106009</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2021</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1016/j.aap.2021.106009</span>
+        
       </div>
 
       
@@ -2233,9 +2255,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1016/j.autcon.2021.103579" class="citation-title">
         Virtual assessment of sight distance limitations using LiDAR technology: Automated obstruction detection and classification
       </a>
@@ -2245,12 +2264,16 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Automation in Construction</span>
-         · 
-        <span class="citation-date">06 Feb 2021</span>
-         · 
-        <span class="citation-id">doi:10.1016/j.autcon.2021.103579</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2021</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1016/j.autcon.2021.103579</span>
+        
       </div>
 
       
@@ -2290,9 +2313,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1016/j.jth.2021.101019" class="citation-title">
         Limiting mobility during COVID-19, when and to what level? An international comparative study using change point analysis
       </a>
@@ -2302,12 +2322,16 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Journal of Transport &amp; Health</span>
-         · 
-        <span class="citation-date">03 Feb 2021</span>
-         · 
-        <span class="citation-id">doi:10.1016/j.jth.2021.101019</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2021</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1016/j.jth.2021.101019</span>
+        
       </div>
 
       
@@ -2345,9 +2369,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1080/01431161.2020.1771792" class="citation-title">
         A framework to detect horizontal curves and assess their geometric properties from remotely sensed point clouds
       </a>
@@ -2357,12 +2378,16 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">International Journal of Remote Sensing</span>
-         · 
-        <span class="citation-date">26 Aug 2020</span>
-         · 
-        <span class="citation-id">doi:10.1080/01431161.2020.1771792</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2020</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1080/01431161.2020.1771792</span>
+        
       </div>
 
       
@@ -2400,9 +2425,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1016/j.aap.2019.105395" class="citation-title">
         Analyzing the ability of crash-prone highways to handle stochastically modelled driver demand for stopping sight distance
       </a>
@@ -2412,12 +2434,16 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Accident Analysis &amp; Prevention</span>
-         · 
-        <span class="citation-date">23 Dec 2019</span>
-         · 
-        <span class="citation-id">doi:10.1016/j.aap.2019.105395</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2019</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1016/j.aap.2019.105395</span>
+        
       </div>
 
       
@@ -2457,9 +2483,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1080/15481603.2019.1581475" class="citation-title">
         A literature synthesis of LiDAR applications in transportation: feature extraction and geometric assessments of highways
       </a>
@@ -2469,12 +2492,16 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">GIScience &amp; Remote Sensing</span>
-         · 
-        <span class="citation-date">27 Feb 2019</span>
-         · 
-        <span class="citation-id">doi:10.1080/15481603.2019.1581475</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2019</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1080/15481603.2019.1581475</span>
+        
       </div>
 
       
@@ -2510,9 +2537,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1177/0361198118822295" class="citation-title">
         Effects of LiDAR Point Density on Extraction of Traffic Signs: A Sensitivity Study
       </a>
@@ -2522,12 +2546,16 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Transportation Research Record: Journal of the Transportation Research Board</span>
-         · 
-        <span class="citation-date">01 Jan 2019</span>
-         · 
-        <span class="citation-id">doi:10.1177/0361198118822295</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2019</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1177/0361198118822295</span>
+        
       </div>
 
       
@@ -2565,9 +2593,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1016/j.autcon.2018.08.015" class="citation-title">
         Automated assessment of vertical clearance on highways scanned using mobile LiDAR technology
       </a>
@@ -2577,12 +2602,16 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Automation in Construction</span>
-         · 
-        <span class="citation-date">04 Sep 2018</span>
-         · 
-        <span class="citation-id">doi:10.1016/j.autcon.2018.08.015</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2018</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1016/j.autcon.2018.08.015</span>
+        
       </div>
 
       
@@ -2618,9 +2647,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1177/0361198118787657" class="citation-title">
         A Voxel-Based Method for Automated Detection and Mapping of Light Poles on Rural Highways using LiDAR Data
       </a>
@@ -2630,12 +2656,16 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Transportation Research Record: Journal of the Transportation Research Board</span>
-         · 
-        <span class="citation-date">24 Jul 2018</span>
-         · 
-        <span class="citation-id">doi:10.1177/0361198118787657</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2018</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1177/0361198118787657</span>
+        
       </div>
 
       
@@ -2671,9 +2701,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1061/(asce)cp.1943-5487.0000753" class="citation-title">
         Assessing Stopping and Passing Sight Distance on Highways Using Mobile LiDAR Data
       </a>
@@ -2683,12 +2710,16 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Journal of Computing in Civil Engineering</span>
-         · 
-        <span class="citation-date">09 May 2018</span>
-         · 
-        <span class="citation-id">doi:10.1061/(asce)cp.1943-5487.0000753</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2018</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1061/(asce)cp.1943-5487.0000753</span>
+        
       </div>
 
       
@@ -2724,9 +2755,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1177/0361198118758685" class="citation-title">
         Automated Extraction of Horizontal Curve Attributes using LiDAR Data
       </a>
@@ -2736,12 +2764,16 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Transportation Research Record: Journal of the Transportation Research Board</span>
-         · 
-        <span class="citation-date">07 May 2018</span>
-         · 
-        <span class="citation-id">doi:10.1177/0361198118758685</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2018</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1177/0361198118758685</span>
+        
       </div>
 
       
@@ -2777,9 +2809,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1109/tits.2017.2784623" class="citation-title">
         A Fully Automated Approach to Extract and Assess Road Cross Sections From Mobile LiDAR Data
       </a>
@@ -2789,12 +2818,16 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">IEEE Transactions on Intelligent Transportation Systems</span>
-         · 
-        <span class="citation-date">25 Apr 2018</span>
-         · 
-        <span class="citation-id">doi:10.1109/tits.2017.2784623</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2018</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1109/tits.2017.2784623</span>
+        
       </div>
 
       
@@ -2830,9 +2863,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1139/cjce-2017-0620" class="citation-title">
         Feasibility of extracting highway vertical profiles from LiDAR data
       </a>
@@ -2842,12 +2872,16 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Canadian Journal of Civil Engineering</span>
-         · 
-        <span class="citation-date">26 Feb 2018</span>
-         · 
-        <span class="citation-id">doi:10.1139/cjce-2017-0620</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2018</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1139/cjce-2017-0620</span>
+        
       </div>
 
       
@@ -2883,9 +2917,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1016/j.aap.2018.01.001" class="citation-title">
         Available sight distance on existing highways: Meeting stopping sight distance requirements of an aging population
       </a>
@@ -2895,12 +2926,16 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Accident Analysis &amp; Prevention</span>
-         · 
-        <span class="citation-date">05 Jan 2018</span>
-         · 
-        <span class="citation-id">doi:10.1016/j.aap.2018.01.001</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2018</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1016/j.aap.2018.01.001</span>
+        
       </div>
 
       
@@ -2938,9 +2973,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1109/ictis.2017.8047822" class="citation-title">
         Automated extraction of road features using LiDAR data: A review of LiDAR applications in transportation
       </a>
@@ -2950,12 +2982,16 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">International Conference on Transportation Information and Safety (ICTIS)</span>
-         · 
-        <span class="citation-date">01 Aug 2017</span>
-         · 
-        <span class="citation-id">doi:10.1109/ictis.2017.8047822</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2017</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1109/ictis.2017.8047822</span>
+        
       </div>
 
       
@@ -2995,9 +3031,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.3141/2643-01" class="citation-title">
         Automated Highway Sign Extraction Using Lidar Data
       </a>
@@ -3007,12 +3040,16 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Transportation Research Record: Journal of the Transportation Research Board</span>
-         · 
-        <span class="citation-date">01 Jan 2017</span>
-         · 
-        <span class="citation-id">doi:10.3141/2643-01</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2017</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.3141/2643-01</span>
+        
       </div>
 
       
@@ -3050,9 +3087,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1016/j.aap.2016.07.001" class="citation-title">
         Towards setting credible speed limits: Identifying factors that affect driver compliance on urban roads
       </a>
@@ -3062,12 +3096,16 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Accident Analysis &amp; Prevention</span>
-         · 
-        <span class="citation-date">18 Jul 2016</span>
-         · 
-        <span class="citation-id">doi:10.1016/j.aap.2016.07.001</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2016</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1016/j.aap.2016.07.001</span>
+        
       </div>
 
       
@@ -3103,9 +3141,6 @@
     
 
     <div class="citation-text">
-      
-      <i class="icon fa-solid fa-scroll"></i>
-
       <a href="https://doi.org/10.1016/j.aap.2016.04.029" class="citation-title">
         Exploring the association between speed and safety: A path analysis approach
       </a>
@@ -3115,12 +3150,16 @@
 
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">Accident Analysis &amp; Prevention</span>
-         · 
-        <span class="citation-date">07 May 2016</span>
-         · 
-        <span class="citation-id">doi:10.1016/j.aap.2016.04.029</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2016</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1016/j.aap.2016.04.029</span>
+        
       </div>
 
       
@@ -3154,21 +3193,26 @@
 
 
     </main>
-    
-
-
-<footer class="background" style="--image: url('/salmalis/images/background.jpg')" data-dark="true" data-size="wide">
-  <!--
-    <div>
-      Extra details like contact info or address
+    <footer class="site-footer">
+  <div class="site-footer-inner">
+    <div class="site-footer-meta">
+      <div class="site-footer-name">
+        SALMALIS Lab · School of Engineering, UBC Okanagan
+      </div>
+      <div class="site-footer-coords tabular">
+        EME 2205 · 1137 Alumni Ave, Kelowna, BC V1V 1V7 · 49.94° N, 119.40° W
+      </div>
+      <div class="site-footer-copy">
+        © 2026 SALMALIS Lab
+      </div>
     </div>
-  -->
 
-  <div>
-    
-      
-      
-      
+    <div class="site-footer-actions">
+      <div class="site-footer-links">
+        
+          
+          
+          
 
 
 
@@ -3180,10 +3224,10 @@
   </div>
 
 
-    
-      
-      
-      
+        
+          
+          
+          
 
 
 
@@ -3195,10 +3239,10 @@
   </div>
 
 
-    
-      
-      
-      
+        
+          
+          
+          
 
 
 
@@ -3210,10 +3254,10 @@
   </div>
 
 
-    
-      
-      
-      
+        
+          
+          
+          
 
 
 
@@ -3225,23 +3269,12 @@
   </div>
 
 
-    
-  </div>
+        
+      </div>
 
-  <div>
-    School of Engineering · The University of British Columbia (Okanagan Campus)
+      <input type="checkbox" class="dark-toggle" data-tooltip="Toggle theme" aria-label="Toggle dark mode" oninput="onDarkToggleChange(event)">
+    </div>
   </div>
-
-  <div>
-    © 2026
-    SALMALIS Lab
-      |   Built with
-    <a href="https://github.com/greenelab/lab-website-template">
-      Lab Website Template
-    </a>
-  </div>
-
-  <input type="checkbox" class="dark-toggle" data-tooltip="Dark mode" aria-label="toggle dark mode" oninput="onDarkToggleChange(event)">
 </footer>
 
   </body>

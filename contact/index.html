@@ -86,7 +86,7 @@
 <!-- automatically get url from fonts used in theme file -->
 
 <link rel="preconnect" href="https://fonts.gstatic.com">
-<link href="https://fonts.googleapis.com/css2?display=swap&&family=IBM+Plex%20Mono:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&amp;family=IBM+Plex%20Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?display=swap&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&amp;family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600" rel="stylesheet">
 
 <!-- Font Awesome icons (load asynchronously due to size) -->
 
@@ -247,6 +247,10 @@
   
 
   
+    <link href="/salmalis/_styles/salmalis.css" rel="stylesheet">
+  
+
+  
     <link href="/salmalis/_styles/search-box.css" rel="stylesheet">
   
 
@@ -366,15 +370,13 @@
 
 
 
-
-
-
-<header class="background" style="--image: url('/salmalis/images/background.jpg')" data-dark="true">
-  <a href="/salmalis/" class="home">
-    
-      <span class="logo">
-        
-          <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 100 100" role="img" aria-label="SALMALIS Lab logo">
+<header class="site-header">
+  <div class="site-header-inner">
+    <a href="/salmalis/" class="home">
+      
+        <span class="logo">
+          
+            <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 100 100" role="img" aria-label="SALMALIS Lab logo">
   <!-- Minimal LiDAR scan arcs -->
   <path d="M 18 36 A 38 38 0 0 1 82 36" fill="none" stroke="#58b4e8" stroke-width="3" stroke-linecap="round" opacity="0.55"></path>
   <path d="M 29 45 A 26 26 0 0 1 71 45" fill="none" stroke="#58b4e8" stroke-width="3.5" stroke-linecap="round" opacity="0.9"></path>
@@ -387,57 +389,52 @@
   <circle cx="50" cy="42" r="4.5" fill="currentColor"></circle>
 </svg>
 
-        
+          
+        </span>
+      
+      <span class="title-text">
+        <span class="title">SALMALIS</span>
+        <span class="subtitle">/ UBC Okanagan</span>
       </span>
-    
-    
-      <span class="title-text" data-tooltip="Home">
-        
-          <span class="title">SALMALIS Lab</span>
-        
-        
-          <span class="subtitle">Smart Analytics Lab for Modelling Advanced and Livable Infrastructure Systems</span>
-        
-      </span>
-    
-  </a>
+    </a>
 
-  <input class="nav-toggle" type="checkbox" aria-label="show/hide nav">
+    <input class="nav-toggle" type="checkbox" aria-label="Toggle navigation">
 
-  <nav>
-    
-    
+    <nav aria-label="Primary navigation">
       
-        <a href="/salmalis/research/" data-tooltip="Published works">
-          Research
-        </a>
       
-    
+        
+          <a href="/salmalis/research/">
+            Research
+          </a>
+        
       
-        <a href="/salmalis/projects/" data-tooltip="Funded research, sensing systems, and partners">
-          Projects
-        </a>
+        
+          <a href="/salmalis/projects/">
+            Projects
+          </a>
+        
       
-    
+        
+          <a href="/salmalis/team/">
+            Team
+          </a>
+        
       
-        <a href="/salmalis/team/" data-tooltip="About our team">
-          Team
-        </a>
+        
+          <a href="/salmalis/blog/">
+            News
+          </a>
+        
       
-    
+        
+          <a href="/salmalis/contact/" aria-current="page">
+            Contact
+          </a>
+        
       
-        <a href="/salmalis/blog/" data-tooltip="Lab news, awards, and media">
-          News
-        </a>
-      
-    
-      
-        <a href="/salmalis/contact/" data-tooltip="Email, address, and prospective students">
-          Contact
-        </a>
-      
-    
-  </nav>
+    </nav>
+  </div>
 </header>
 
     <main>
@@ -458,41 +455,9 @@
   
 
   <section class="background" data-size="page">
-    <h1 id="contact">
-<i class="icon fa-regular fa-envelope"></i>Contact</h1>
+    <h1 id="contact">Contact</h1>
 
-<p>SALMALIS is part of the <strong>School of Engineering, Faculty of Applied Science</strong> at <strong>UBC Okanagan</strong> in Kelowna, British Columbia, Canada.</p>
-
-<p><strong>Dr. Suliman Gargoum</strong>, Assistant Professor<br>
-Office: <strong>EME 3275</strong>  ·  Lab: <strong>EME 2205</strong><br>
-1137 Alumni Ave, Kelowna, BC V1V 1V7, Canada</p>
-
-<div class="button-wrapper">
-    <a class="button" href="mailto:suliman.gargoum@ubc.ca" data-tooltip="Email" data-style="" aria-label="Email">
-      <i class="icon fa-solid fa-envelope"></i>
-      
-        <span>suliman.gargoum@ubc.ca</span>
-      
-    </a>
-  </div>
-
-<div class="button-wrapper">
-    <a class="button" href="tel:+1-250-807-8831" data-tooltip="Phone number" data-style="" aria-label="Phone number">
-      <i class="icon fa-solid fa-phone"></i>
-      
-        <span>(250) 807-8831</span>
-      
-    </a>
-  </div>
-
-<div class="button-wrapper">
-    <a class="button" href="https://www.google.com/maps/search/?api=1&query=EME+Building+1137+Alumni+Ave+Kelowna+BC+V1V+1V7+Canada" data-tooltip="Our location on Google Maps" data-style="" aria-label="Our location on Google Maps">
-      <i class="icon fa-solid fa-map-location-dot"></i>
-      
-        <span>UBC Okanagan (EME Building)</span>
-      
-    </a>
-  </div>
+<p>SALMALIS is part of the School of Engineering, Faculty of Applied Science at UBC Okanagan in Kelowna, British Columbia, Canada.</p>
   </section>
 
   
@@ -506,142 +471,61 @@ Office: <strong>EME 3275</strong>  ·  Lab: <strong>EME 2205</strong><br>
   size: ;
 -->
 
-<div class="cols" style="--cols: 2">
-  
-    
-    <div>
-<figure class="figure">
-  <a class="figure-image" aria-label="Engineering, Management &amp; Education (EME) Building, UBC Okanagan">
-    <img src="/salmalis/images/lab/eme-building.png" style="
-        width: auto;
-        max-height: unset;
-      " alt="Engineering, Management &amp; Education (EME) Building, UBC Okanagan" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      Engineering, Management &amp; Education (EME) Building, UBC Okanagan
-
-    </figcaption>
-  
-</figure>
-
-</div>
-  
-    
-    <div>
-<figure class="figure">
-  <a class="figure-image" aria-label="RIEGL VMY-1 Mobile Laser Scanning System">
-    <img src="/salmalis/images/lab/lidar-sensor.webp" style="
-        width: auto;
-        max-height: unset;
-      " alt="RIEGL VMY-1 Mobile Laser Scanning System" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      RIEGL VMY-1 Mobile Laser Scanning System
-
-    </figcaption>
-  
-</figure>
-
-</div>
-  
-</div>
-  </section>
-
-  
-  
-  
-
-  <section class="background" data-size="page">
-    <!--
-  background: ;
-  dark: ;
-  size: ;
--->
-
-<h2 id="prospective-graduate-students">Prospective Graduate Students</h2>
-
-<p>Dr. Gargoum accepts applications for funded <strong>MASc and PhD positions</strong>. Applicants should hold a BSc (or MSc for PhD) in civil/transportation engineering, geomatics, computer science, or a related field, with experience or interest in:</p>
-
-<ul>
-  <li>Transportation, road safety, and highway engineering</li>
-  <li>GIS and geospatial data analytics</li>
-  <li>Statistical modelling and reliability analysis</li>
-  <li>Machine learning and deep learning (Python, PyTorch/TensorFlow)</li>
-  <li>Robotics, LiDAR point-cloud processing, and SLAM</li>
-</ul>
-
-<p>Submit the application form below. Due to application volume, only shortlisted candidates will be contacted for an interview. Please avoid follow-up emails after submitting.</p>
-
-<div class="button-wrapper">
-    <a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSfVlX5kerbhWQg8bcWz9_WsSYYlQcyuhDDgQ7HBIliS2al_zw/viewform" data-style="" aria-label="fa-solid fa-file-signature">
-      <i class="icon fa-solid fa-file-signature"></i>
-      
-        <span>Prospective Student Application Form</span>
-      
-    </a>
+<div class="salmalis-contact-grid">
+  <div>
+    <h2>Lab Location &amp; Office</h2>
+    <p><strong>Dr. Suliman Gargoum</strong>, Assistant Professor<br>
+    Office: EME 3275 · Lab: EME 2205<br>
+    1137 Alumni Ave, Kelowna, BC V1V 1V7, Canada</p>
+    <p class="tabular" style="font-family: var(--code); font-size: 12px; color: var(--text-muted);">49.94° N, 119.40° W</p>
+    <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px;">
+      <a class="button" href="mailto:suliman.gargoum@ubc.ca">suliman.gargoum@ubc.ca</a>
+      <a class="button" data-style="secondary" href="tel:+1-250-807-8831">(250) 807-8831</a>
+      <a class="button" data-style="secondary" href="https://www.google.com/maps/search/?api=1&query=EME+Building+1137+Alumni+Ave+Kelowna+BC+V1V+1V7+Canada">Google Maps</a>
+    </div>
+    <figure class="salmalis-figure" style="margin-top: 24px;">
+      <img src="/salmalis/images/lab/eme-building.png" alt="Engineering, Management &amp; Education (EME) Building at UBC Okanagan">
+      <figcaption>EME Building, UBC Okanagan Campus, Kelowna, BC</figcaption>
+    </figure>
   </div>
-  </section>
-
-  
-  
-  
-
-  <section class="background" data-size="1" data-dark="true">
-    <!--
-  background: ;
-  dark: true;
-  size: 1;
--->
-
-<div class="cols" style="--cols: 3">
-  
-    
-    <div>
-<p><strong>SALMALIS Lab</strong><br>
-Lab: EME 2205 · Office: EME 3275<br>
-1137 Alumni Ave<br>
-Kelowna, BC V1V 1V7, Canada</p>
-</div>
-  
-    
-    <div>
-<p><strong>Affiliation</strong><br>
-Civil Engineering<br>
-School of Engineering<br>
-Faculty of Applied Science<br>
-UBC Okanagan</p>
-</div>
-  
-    
-    <div>
-<p><strong>Quick Links</strong><br>
-<a href="https://engineering.ok.ubc.ca/about/contact/suliman-gargoum/">UBC Faculty Profile</a><br>
-<a href="https://scholar.google.com/citations?user=O_ugkTUAAAAJ">Google Scholar</a><br>
-<a href="https://github.com/salmalis">GitHub Organization</a></p>
-</div>
-  
+  <div>
+    <h2>Prospective Graduate Students</h2>
+    <p>Dr. Gargoum accepts applications for funded <strong>MASc and PhD positions</strong>. Applicants should hold a BSc (or MSc for PhD) in civil/transportation engineering, geomatics, computer science, or a related field, with experience or interest in:</p>
+    <ul>
+      <li>Transportation, road safety, and highway engineering</li>
+      <li>GIS and geospatial data analytics</li>
+      <li>Statistical modelling and reliability analysis</li>
+      <li>Machine learning and deep learning (Python, PyTorch/TensorFlow)</li>
+      <li>Robotics, LiDAR point-cloud processing, and SLAM</li>
+    </ul>
+    <p>Submit the application form below. Due to application volume, only shortlisted candidates will be contacted for an interview. Please avoid follow-up emails after submitting.</p>
+    <a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSfVlX5kerbhWQg8bcWz9_WsSYYlQcyuhDDgQ7HBIliS2al_zw/viewform" style="margin-top: 8px;">Prospective Student Application Form</a>
+  </div>
 </div>
   </section>
 
 
     </main>
-    
-
-
-<footer class="background" style="--image: url('/salmalis/images/background.jpg')" data-dark="true" data-size="wide">
-  <!--
-    <div>
-      Extra details like contact info or address
+    <footer class="site-footer">
+  <div class="site-footer-inner">
+    <div class="site-footer-meta">
+      <div class="site-footer-name">
+        SALMALIS Lab · School of Engineering, UBC Okanagan
+      </div>
+      <div class="site-footer-coords tabular">
+        EME 2205 · 1137 Alumni Ave, Kelowna, BC V1V 1V7 · 49.94° N, 119.40° W
+      </div>
+      <div class="site-footer-copy">
+        © 2026 SALMALIS Lab
+      </div>
     </div>
-  -->
 
-  <div>
-    
-      
-      
-      
+    <div class="site-footer-actions">
+      <div class="site-footer-links">
+        
+          
+          
+          
 
 
 
@@ -653,10 +537,10 @@ UBC Okanagan</p>
   </div>
 
 
-    
-      
-      
-      
+        
+          
+          
+          
 
 
 
@@ -668,10 +552,10 @@ UBC Okanagan</p>
   </div>
 
 
-    
-      
-      
-      
+        
+          
+          
+          
 
 
 
@@ -683,10 +567,10 @@ UBC Okanagan</p>
   </div>
 
 
-    
-      
-      
-      
+        
+          
+          
+          
 
 
 
@@ -698,23 +582,12 @@ UBC Okanagan</p>
   </div>
 
 
-    
-  </div>
+        
+      </div>
 
-  <div>
-    School of Engineering · The University of British Columbia (Okanagan Campus)
+      <input type="checkbox" class="dark-toggle" data-tooltip="Toggle theme" aria-label="Toggle dark mode" oninput="onDarkToggleChange(event)">
+    </div>
   </div>
-
-  <div>
-    © 2026
-    SALMALIS Lab
-      |   Built with
-    <a href="https://github.com/greenelab/lab-website-template">
-      Lab Website Template
-    </a>
-  </div>
-
-  <input type="checkbox" class="dark-toggle" data-tooltip="Dark mode" aria-label="toggle dark mode" oninput="onDarkToggleChange(event)">
 </footer>
 
   </body>

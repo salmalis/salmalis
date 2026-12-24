@@ -1,7 +1,14 @@
 p {
-  margin: 14px 0;
+  margin: 12px 0;
+  max-width: 72ch;
   text-align: left;
+  color: var(--text-secondary);
   line-height: var(--spacing);
+}
+
+p > strong {
+  color: var(--text);
+  font-weight: var(--semi-bold);
 }
 
 /*# sourceMappingURL=paragraph.css.map */

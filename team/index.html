@@ -86,7 +86,7 @@
 <!-- automatically get url from fonts used in theme file -->
 
 <link rel="preconnect" href="https://fonts.gstatic.com">
-<link href="https://fonts.googleapis.com/css2?display=swap&&family=IBM+Plex%20Mono:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&amp;family=IBM+Plex%20Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?display=swap&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&amp;family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600" rel="stylesheet">
 
 <!-- Font Awesome icons (load asynchronously due to size) -->
 
@@ -247,6 +247,10 @@
   
 
   
+    <link href="/salmalis/_styles/salmalis.css" rel="stylesheet">
+  
+
+  
     <link href="/salmalis/_styles/search-box.css" rel="stylesheet">
   
 
@@ -366,15 +370,13 @@
 
 
 
-
-
-
-<header class="background" style="--image: url('/salmalis/images/background.jpg')" data-dark="true">
-  <a href="/salmalis/" class="home">
-    
-      <span class="logo">
-        
-          <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 100 100" role="img" aria-label="SALMALIS Lab logo">
+<header class="site-header">
+  <div class="site-header-inner">
+    <a href="/salmalis/" class="home">
+      
+        <span class="logo">
+          
+            <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 100 100" role="img" aria-label="SALMALIS Lab logo">
   <!-- Minimal LiDAR scan arcs -->
   <path d="M 18 36 A 38 38 0 0 1 82 36" fill="none" stroke="#58b4e8" stroke-width="3" stroke-linecap="round" opacity="0.55"></path>
   <path d="M 29 45 A 26 26 0 0 1 71 45" fill="none" stroke="#58b4e8" stroke-width="3.5" stroke-linecap="round" opacity="0.9"></path>
@@ -387,57 +389,52 @@
   <circle cx="50" cy="42" r="4.5" fill="currentColor"></circle>
 </svg>
 
-        
+          
+        </span>
+      
+      <span class="title-text">
+        <span class="title">SALMALIS</span>
+        <span class="subtitle">/ UBC Okanagan</span>
       </span>
-    
-    
-      <span class="title-text" data-tooltip="Home">
-        
-          <span class="title">SALMALIS Lab</span>
-        
-        
-          <span class="subtitle">Smart Analytics Lab for Modelling Advanced and Livable Infrastructure Systems</span>
-        
-      </span>
-    
-  </a>
+    </a>
 
-  <input class="nav-toggle" type="checkbox" aria-label="show/hide nav">
+    <input class="nav-toggle" type="checkbox" aria-label="Toggle navigation">
 
-  <nav>
-    
-    
+    <nav aria-label="Primary navigation">
       
-        <a href="/salmalis/research/" data-tooltip="Published works">
-          Research
-        </a>
       
-    
+        
+          <a href="/salmalis/research/">
+            Research
+          </a>
+        
       
-        <a href="/salmalis/projects/" data-tooltip="Funded research, sensing systems, and partners">
-          Projects
-        </a>
+        
+          <a href="/salmalis/projects/">
+            Projects
+          </a>
+        
       
-    
+        
+          <a href="/salmalis/team/" aria-current="page">
+            Team
+          </a>
+        
       
-        <a href="/salmalis/team/" data-tooltip="About our team">
-          Team
-        </a>
+        
+          <a href="/salmalis/blog/">
+            News
+          </a>
+        
       
-    
+        
+          <a href="/salmalis/contact/">
+            Contact
+          </a>
+        
       
-        <a href="/salmalis/blog/" data-tooltip="Lab news, awards, and media">
-          News
-        </a>
-      
-    
-      
-        <a href="/salmalis/contact/" data-tooltip="Email, address, and prospective students">
-          Contact
-        </a>
-      
-    
-  </nav>
+    </nav>
+  </div>
 </header>
 
     <main>
@@ -458,10 +455,9 @@
   
 
   <section class="background" data-size="page">
-    <h1 id="team">
-<i class="icon fa-solid fa-users"></i>Team</h1>
+    <h1 id="team">Team</h1>
 
-<p>SALMALIS operates within the School of Engineering at UBC Okanagan, bringing together researchers in civil engineering, geomatics, and machine learning.</p>
+<p>SALMALIS operates within the School of Engineering at UBC Okanagan, combining civil engineering, geomatics, and machine learning.</p>
   </section>
 
   
@@ -477,32 +473,19 @@
 
 <h2 id="principal-investigator">Principal Investigator</h2>
 
-<div class="portrait-wrapper">
-  <a href="/salmalis/members/suliman-gargoum.html" class="portrait" data-style="" aria-label="Dr. Suliman Gargoum">
-    
-      <i class="icon fa-solid fa-microscope"></i>
-    
-
-    <img src="/salmalis/images/members/suliman-gargoum.jpg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        Dr. Suliman Gargoum
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        Principal Investigator &amp; Assistant Professor (PhD, P.Eng.)
-      </span>
-    
-
-    
-      <span class="portrait-affiliation">
-        UBC Okanagan — School of Engineering
-      </span>
-    
-  </a>
+<div class="salmalis-pi-split">
+  <img src="/salmalis/images/members/suliman-gargoum.jpg" alt="Dr. Suliman Gargoum">
+  <div class="salmalis-pi-body">
+    <h3>Dr. Suliman Gargoum</h3>
+    <div class="salmalis-pi-role">Assistant Professor, Civil Engineering · PhD, P.Eng. · EME 3275</div>
+    <p>Director of SALMALIS at UBC Okanagan. PhD and MSc in Transportation Engineering from the University of Alberta; BSc (Honours) from UAE University. Former Chief Research Officer at Nektar Inc. Recipient of the 2023 TAC Young Professional of the Year Award and the 2023 University of Alberta Alumni Innovation Award.</p>
+    <div class="salmalis-pi-links">
+      <a href="/salmalis/members/suliman-gargoum.html">Full profile →</a>
+      <a href="mailto:suliman.gargoum@ubc.ca">suliman.gargoum@ubc.ca</a>
+      <a href="https://scholar.google.com/citations?user=O_ugkTUAAAAJ">Google Scholar</a>
+      <a href="https://orcid.org/0000-0002-7816-7834">ORCID</a>
+    </div>
+  </div>
 </div>
   </section>
 
@@ -519,14 +502,28 @@
 
 <h2 id="phd-candidates--students">PhD Candidates &amp; Students</h2>
 
-<div class="portrait-wrapper">
-  <a href="/salmalis/members/ahmed-khataan.html" class="portrait" data-style="" aria-label="Ahmed Khataan">
-    
-      <i class="icon fa-solid fa-graduation-cap"></i>
+<div class="salmalis-roster-3">
+
+
+
+
+
+
+  
+
+  
+
+  
     
 
-    <img src="/salmalis/images/members/ahmed-khataan.jpg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
+    
 
+
+
+<a href="/salmalis/members/ahmed-khataan.html" class="portrait" data-style="" aria-label="Ahmed Khataan">
+  <img src="/salmalis/images/members/ahmed-khataan.jpg" class="portrait-image" alt="Ahmed Khataan" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
+
+  <span class="portrait-meta">
     
       <span class="portrait-name">
         Ahmed Khataan
@@ -544,17 +541,20 @@
         UBC Okanagan — School of Engineering
       </span>
     
-  </a>
-</div>
+  </span>
+</a>
 
-<div class="portrait-wrapper">
-  <a href="/salmalis/members/ali-faisal.html" class="portrait" data-style="" aria-label="Ali Faisal">
-    
-      <i class="icon fa-solid fa-graduation-cap"></i>
+  
     
 
-    <img src="/salmalis/images/members/ali-faisal.jpg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
+    
 
+
+
+<a href="/salmalis/members/ali-faisal.html" class="portrait" data-style="" aria-label="Ali Faisal">
+  <img src="/salmalis/images/members/ali-faisal.jpg" class="portrait-image" alt="Ali Faisal" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
+
+  <span class="portrait-meta">
     
       <span class="portrait-name">
         Ali Faisal
@@ -572,17 +572,20 @@
         UBC Okanagan — School of Engineering
       </span>
     
-  </a>
-</div>
+  </span>
+</a>
 
-<div class="portrait-wrapper">
-  <a href="/salmalis/members/mahmoud-mohamed.html" class="portrait" data-style="" aria-label="Mahmoud Mohamed">
-    
-      <i class="icon fa-solid fa-graduation-cap"></i>
+  
     
 
-    <img src="/salmalis/images/members/mahmoud-mohamed.jpg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
+    
 
+
+
+<a href="/salmalis/members/mahmoud-mohamed.html" class="portrait" data-style="" aria-label="Mahmoud Mohamed">
+  <img src="/salmalis/images/members/mahmoud-mohamed.jpg" class="portrait-image" alt="Mahmoud Mohamed" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
+
+  <span class="portrait-meta">
     
       <span class="portrait-name">
         Mahmoud Mohamed
@@ -600,7 +603,12 @@
         UBC Okanagan — School of Engineering
       </span>
     
-  </a>
+  </span>
+</a>
+
+  
+
+
 </div>
   </section>
 
@@ -617,14 +625,28 @@
 
 <h2 id="masters-students">Master’s Students</h2>
 
-<div class="portrait-wrapper">
-  <a href="/salmalis/members/afshin-shahrestani.html" class="portrait" data-style="" aria-label="Afshin Shahrestani">
-    
-      <i class="icon fa-solid fa-user-graduate"></i>
+<div class="salmalis-roster-2">
+
+
+
+
+
+
+  
+
+  
+
+  
     
 
-    <img src="/salmalis/images/members/afshin-shahrestani.jpg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
+    
 
+
+
+<a href="/salmalis/members/afshin-shahrestani.html" class="portrait" data-style="" aria-label="Afshin Shahrestani">
+  <img src="/salmalis/images/members/afshin-shahrestani.jpg" class="portrait-image" alt="Afshin Shahrestani" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
+
+  <span class="portrait-meta">
     
       <span class="portrait-name">
         Afshin Shahrestani
@@ -642,17 +664,20 @@
         UBC Okanagan — School of Engineering
       </span>
     
-  </a>
-</div>
+  </span>
+</a>
 
-<div class="portrait-wrapper">
-  <a href="/salmalis/members/yeganeh-morshedzadeh.html" class="portrait" data-style="" aria-label="Yeganeh Morshedzadeh">
-    
-      <i class="icon fa-solid fa-user-graduate"></i>
+  
     
 
-    <img src="/salmalis/images/members/yeganeh-morshedzadeh.svg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
+    
 
+
+
+<a href="/salmalis/members/yeganeh-morshedzadeh.html" class="portrait" data-style="" aria-label="Yeganeh Morshedzadeh">
+  <img src="/salmalis/images/members/yeganeh-morshedzadeh.svg" class="portrait-image" alt="Yeganeh Morshedzadeh" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
+
+  <span class="portrait-meta">
     
       <span class="portrait-name">
         Yeganeh Morshedzadeh
@@ -670,7 +695,12 @@
         UBC Okanagan — School of Engineering
       </span>
     
-  </a>
+  </span>
+</a>
+
+  
+
+
 </div>
   </section>
 
@@ -678,34 +708,23 @@
   
   
 
-  <section class="background" data-size="2" data-dark="true" style="--image: url('/salmalis/images/background.jpg')">
+  <section class="background" data-size="page">
     <!--
-  background: images/background.jpg;
-  dark: true;
-  size: 2;
+  background: ;
+  dark: ;
+  size: ;
 -->
 
-<h2 id="joining-salmalis">Joining SALMALIS</h2>
-
-<p>We accept <strong>MASc and PhD applicants</strong> with backgrounds in civil/transportation engineering, geomatics, computer science, statistics, or robotics/SLAM.</p>
-
-<div class="button-wrapper">
-    <a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSfVlX5kerbhWQg8bcWz9_WsSYYlQcyuhDDgQ7HBIliS2al_zw/viewform" data-style="" aria-label="fa-solid fa-file-signature">
-      <i class="icon fa-solid fa-file-signature"></i>
-      
-        <span>Prospective Student Application Form</span>
-      
-    </a>
+<div class="salmalis-panel">
+  <div>
+    <h3>Joining SALMALIS</h3>
+    <p>We accept MASc and PhD applicants with backgrounds in civil/transportation engineering, geomatics, computer science, statistics, or robotics/SLAM.</p>
   </div>
-
-<div class="button-wrapper">
-    <a class="button" href="/salmalis/contact" data-style="bare" aria-label="fa-regular fa-envelope">
-      <i class="icon fa-regular fa-envelope"></i>
-      
-        <span>Contact</span>
-      
-    </a>
+  <div class="salmalis-panel-actions">
+    <a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSfVlX5kerbhWQg8bcWz9_WsSYYlQcyuhDDgQ7HBIliS2al_zw/viewform">Application form</a>
+    <a class="button" data-style="secondary" href="/salmalis/contact/">Contact</a>
   </div>
+</div>
   </section>
 
   
@@ -721,66 +740,40 @@
 
 <h2 id="presentations">Presentations</h2>
 
-<div class="cols" style="--cols: 2">
-  
-    
-    <div>
-<figure class="figure">
-  <a class="figure-image" aria-label="Dr. Suliman Gargoum presenting WGAN-GP crack augmentation work at TAC 2024.">
-    <img src="/salmalis/images/lab/tac-2024.jpg" style="
-        width: auto;
-        max-height: unset;
-      " alt="Dr. Suliman Gargoum presenting WGAN-GP crack augmentation work at TAC 2024." loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      Dr. Suliman Gargoum presenting WGAN-GP crack augmentation work at TAC 2024.
-
-    </figcaption>
-  
-</figure>
-
-</div>
-  
-    
-    <div>
-<figure class="figure">
-  <a class="figure-image" aria-label="Ali Faisal presenting mobile LiDAR pavement research at TAC 2023.">
-    <img src="/salmalis/images/lab/tac-2023.png" style="
-        width: auto;
-        max-height: unset;
-      " alt="Ali Faisal presenting mobile LiDAR pavement research at TAC 2023." loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      Ali Faisal presenting mobile LiDAR pavement research at TAC 2023.
-
-    </figcaption>
-  
-</figure>
-
-</div>
-  
+<div class="salmalis-grid-2">
+  <figure class="salmalis-figure">
+    <img src="/salmalis/images/lab/tac-2024.jpg" alt="Dr. Suliman Gargoum presenting WGAN-GP crack augmentation work at TAC 2024">
+    <figcaption>Dr. Suliman Gargoum presenting WGAN-GP crack augmentation at TAC 2024</figcaption>
+  </figure>
+  <figure class="salmalis-figure">
+    <img src="/salmalis/images/lab/tac-2023.png" alt="Ali Faisal presenting mobile LiDAR pavement research at TAC 2023">
+    <figcaption>Ali Faisal presenting mobile LiDAR pavement research at TAC 2023</figcaption>
+  </figure>
 </div>
   </section>
 
 
     </main>
-    
-
-
-<footer class="background" style="--image: url('/salmalis/images/background.jpg')" data-dark="true" data-size="wide">
-  <!--
-    <div>
-      Extra details like contact info or address
+    <footer class="site-footer">
+  <div class="site-footer-inner">
+    <div class="site-footer-meta">
+      <div class="site-footer-name">
+        SALMALIS Lab · School of Engineering, UBC Okanagan
+      </div>
+      <div class="site-footer-coords tabular">
+        EME 2205 · 1137 Alumni Ave, Kelowna, BC V1V 1V7 · 49.94° N, 119.40° W
+      </div>
+      <div class="site-footer-copy">
+        © 2026 SALMALIS Lab
+      </div>
     </div>
-  -->
 
-  <div>
-    
-      
-      
-      
+    <div class="site-footer-actions">
+      <div class="site-footer-links">
+        
+          
+          
+          
 
 
 
@@ -792,10 +785,10 @@
   </div>
 
 
-    
-      
-      
-      
+        
+          
+          
+          
 
 
 
@@ -807,10 +800,10 @@
   </div>
 
 
-    
-      
-      
-      
+        
+          
+          
+          
 
 
 
@@ -822,10 +815,10 @@
   </div>
 
 
-    
-      
-      
-      
+        
+          
+          
+          
 
 
 
@@ -837,23 +830,12 @@
   </div>
 
 
-    
-  </div>
+        
+      </div>
 
-  <div>
-    School of Engineering · The University of British Columbia (Okanagan Campus)
+      <input type="checkbox" class="dark-toggle" data-tooltip="Toggle theme" aria-label="Toggle dark mode" oninput="onDarkToggleChange(event)">
+    </div>
   </div>
-
-  <div>
-    © 2026
-    SALMALIS Lab
-      |   Built with
-    <a href="https://github.com/greenelab/lab-website-template">
-      Lab Website Template
-    </a>
-  </div>
-
-  <input type="checkbox" class="dark-toggle" data-tooltip="Dark mode" aria-label="toggle dark mode" oninput="onDarkToggleChange(event)">
 </footer>
 
   </body>

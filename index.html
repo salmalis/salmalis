@@ -86,7 +86,7 @@
 <!-- automatically get url from fonts used in theme file -->
 
 <link rel="preconnect" href="https://fonts.gstatic.com">
-<link href="https://fonts.googleapis.com/css2?display=swap&&family=IBM+Plex%20Mono:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&amp;family=IBM+Plex%20Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?display=swap&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&amp;family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600" rel="stylesheet">
 
 <!-- Font Awesome icons (load asynchronously due to size) -->
 
@@ -247,6 +247,10 @@
   
 
   
+    <link href="/salmalis/_styles/salmalis.css" rel="stylesheet">
+  
+
+  
     <link href="/salmalis/_styles/search-box.css" rel="stylesheet">
   
 
@@ -366,15 +370,13 @@
 
 
 
-
-
-
-<header class="background" style="--image: url('/salmalis/images/background.jpg')" data-dark="true" data-big>
-  <a href="/salmalis/" class="home">
-    
-      <span class="logo">
-        
-          <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 100 100" role="img" aria-label="SALMALIS Lab logo">
+<header class="site-header">
+  <div class="site-header-inner">
+    <a href="/salmalis/" class="home">
+      
+        <span class="logo">
+          
+            <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 100 100" role="img" aria-label="SALMALIS Lab logo">
   <!-- Minimal LiDAR scan arcs -->
   <path d="M 18 36 A 38 38 0 0 1 82 36" fill="none" stroke="#58b4e8" stroke-width="3" stroke-linecap="round" opacity="0.55"></path>
   <path d="M 29 45 A 26 26 0 0 1 71 45" fill="none" stroke="#58b4e8" stroke-width="3.5" stroke-linecap="round" opacity="0.9"></path>
@@ -387,57 +389,52 @@
   <circle cx="50" cy="42" r="4.5" fill="currentColor"></circle>
 </svg>
 
-        
+          
+        </span>
+      
+      <span class="title-text">
+        <span class="title">SALMALIS</span>
+        <span class="subtitle">/ UBC Okanagan</span>
       </span>
-    
-    
-      <span class="title-text" data-tooltip="Home">
-        
-          <span class="title">SALMALIS Lab</span>
-        
-        
-          <span class="subtitle">Smart Analytics Lab for Modelling Advanced and Livable Infrastructure Systems</span>
-        
-      </span>
-    
-  </a>
+    </a>
 
-  <input class="nav-toggle" type="checkbox" aria-label="show/hide nav">
+    <input class="nav-toggle" type="checkbox" aria-label="Toggle navigation">
 
-  <nav>
-    
-    
+    <nav aria-label="Primary navigation">
       
-        <a href="/salmalis/research/" data-tooltip="Published works">
-          Research
-        </a>
       
-    
+        
+          <a href="/salmalis/research/">
+            Research
+          </a>
+        
       
-        <a href="/salmalis/projects/" data-tooltip="Funded research, sensing systems, and partners">
-          Projects
-        </a>
+        
+          <a href="/salmalis/projects/">
+            Projects
+          </a>
+        
       
-    
+        
+          <a href="/salmalis/team/">
+            Team
+          </a>
+        
       
-        <a href="/salmalis/team/" data-tooltip="About our team">
-          Team
-        </a>
+        
+          <a href="/salmalis/blog/">
+            News
+          </a>
+        
       
-    
+        
+          <a href="/salmalis/contact/">
+            Contact
+          </a>
+        
       
-        <a href="/salmalis/blog/" data-tooltip="Lab news, awards, and media">
-          News
-        </a>
-      
-    
-      
-        <a href="/salmalis/contact/" data-tooltip="Email, address, and prospective students">
-          Contact
-        </a>
-      
-    
-  </nav>
+    </nav>
+  </div>
 </header>
 
     <main>
@@ -458,9 +455,29 @@
   
 
   <section class="background" data-size="page">
-    <h1 id="smart-analytics-lab-for-modelling-advanced-and-livable-infrastructure-systems-salmalis">Smart Analytics Lab for Modelling Advanced and Livable Infrastructure Systems (SALMALIS)</h1>
-
-<p>Led by <strong>Dr. Suliman Gargoum</strong> in the School of Engineering at <strong>UBC Okanagan</strong>, SALMALIS develops methods for automated road inspection, highway geometric design, and traffic safety using mobile LiDAR, spherical imagery, machine learning, and reliability theory.</p>
+    <div class="salmalis-hero">
+  <div class="salmalis-hero-copy">
+    <h1 class="salmalis-hero-title">Measuring and modelling safer Canadian roads</h1>
+    <p class="salmalis-hero-sub">Smart Analytics Lab for Modelling Advanced and Livable Infrastructure Systems (SALMALIS) at UBC Okanagan develops mobile LiDAR, computer vision, and reliability methods for automated road inspection and highway safety.</p>
+    <div class="salmalis-hero-actions">
+      <a class="button" href="/salmalis/research/">Explore publications</a>
+      <a class="button" data-style="bare" href="https://docs.google.com/forms/d/e/1FAIpQLSfVlX5kerbhWQg8bcWz9_WsSYYlQcyuhDDgQ7HBIliS2al_zw/viewform">Join the lab →</a>
+    </div>
+    <div class="salmalis-hero-stats">
+      <span><strong>41</strong> publications</span>
+      <span><strong>6</strong> researchers</span>
+      <span><strong>$467k</strong> grants</span>
+      <span>49.94° N, 119.40° W</span>
+    </div>
+  </div>
+  <div class="salmalis-specimen">
+    <img src="/salmalis/images/projects/lidar-segmentation.jpg" alt="3D mobile LiDAR highway point-cloud scan colored by elevation">
+    <div class="salmalis-specimen-bar">
+      <span>Mobile LiDAR corridor scan · Elevation ramp</span>
+      <span>UBC Okanagan · EME 2205</span>
+    </div>
+  </div>
+</div>
   </section>
 
   
@@ -474,77 +491,276 @@
   size: ;
 -->
 
-<h2 id="highlights">Highlights</h2>
+<div class="salmalis-section-head">
+  <h2>Recent Publications</h2>
+  <a href="/salmalis/research/">View all 41 publications →</a>
+</div>
 
-<div class="feature">
-  <a href="/salmalis/research" class="feature-image" aria-label="Our Research">
-    <img src="/salmalis/images/projects/lidar-segmentation.jpg" loading="lazy" alt="Our Research" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-  </a>
-  <div class="feature-text">
+<div class="citation-container">
+  <div class="citation citation--media">
     
-      <p class="feature-title">Our Research</p>
+      <a href="https://doi.org/10.1177/03611981261506338" class="citation-image" aria-label="A Hierarchical Framework for Standardized Pavement Crack Mapping and Risk Assessment">
+        <img src="/salmalis/images/lab/carousel-signs.png" alt="A Hierarchical Framework for Standardized Pavement Crack Mapping and Risk Assessment" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
+      </a>
     
-    
-<p>Peer-reviewed work on pavement distress quantification, roadside asset change detection, HD lane-marking refinement, and sight-distance reliability across <em>Automation in Construction</em>, <em>IEEE Transactions on Intelligent Transportation Systems</em>, <em>Accident Analysis &amp; Prevention</em>, and <em>Transportation Research Record</em>.</p>
 
-<div class="button-wrapper">
-    <a class="button" href="/salmalis/research" data-style="bare" data-flip="" aria-label="fa-solid fa-arrow-right">
-      <i class="icon fa-solid fa-arrow-right"></i>
+    <div class="citation-text">
+      <a href="https://doi.org/10.1177/03611981261506338" class="citation-title">
+        A Hierarchical Framework for Standardized Pavement Crack Mapping and Risk Assessment
+      </a>
+
+      <div class="citation-authors" tabindex="0">
+        Ali Faisal, Mahmoud Mohamed, Suliman A. Gargoum
+
+      </div>
+
+      <div class="citation-details tabular">
+        <span class="citation-publisher">Transportation Research Record: Journal of the Transportation Research Board</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2026</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1177/03611981261506338</span>
+        
+      </div>
+
       
-        <span>Browse publications</span>
-      
-    </a>
+        
+          <div class="citation-description">
+            Four-stage graph-based framework converting raw crack detections into standardized vectors and distribution-calibrated risk scores.
+
+          </div>
+        
+
+        
+
+        
+          
+
+
+  <div class="tags" data-link="https://salmalis.github.io/salmalis/">
+    
+      <a href='https://salmalis.github.io/salmalis/?search="tag:%20pavement"' class="tag" data-tooltip='Show items with the tag "pavement"'>
+        pavement
+      </a>
+    
+      <a href='https://salmalis.github.io/salmalis/?search="tag:%20computer-vision"' class="tag" data-tooltip='Show items with the tag "computer-vision"'>
+        computer-vision
+      </a>
+    
+      <a href='https://salmalis.github.io/salmalis/?search="tag:%20risk-assessment"' class="tag" data-tooltip='Show items with the tag "risk-assessment"'>
+        risk-assessment
+      </a>
+    
   </div>
 
 
+        
+      
+    </div>
   </div>
 </div>
 
-<div class="feature" data-flip="">
-  <a href="/salmalis/projects" class="feature-image" aria-label="Projects &amp; Sensing">
-    <img src="/salmalis/images/projects/cwgan-cracks.png" loading="lazy" alt="Projects &amp; Sensing" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-  </a>
-  <div class="feature-text">
+<div class="citation-container">
+  <div class="citation citation--media">
     
-      <p class="feature-title">Projects &amp; Sensing</p>
+      <a href="https://doi.org/10.1080/01431161.2026.2710369" class="citation-image" aria-label="Trajectory-based traffic sign visibility profiling using mobile LiDAR and driver-based viewpoints">
+        <img src="/salmalis/images/projects/defect-detection.png" alt="Trajectory-based traffic sign visibility profiling using mobile LiDAR and driver-based viewpoints" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
+      </a>
     
-    
-<p>Projects funded by NSERC, CFI, and Mitacs covering automated road asset monitoring, low-density LiDAR pavement assessment, conditional GAN crack augmentation, and reliability-based roadway design.</p>
 
-<div class="button-wrapper">
-    <a class="button" href="/salmalis/projects" data-style="bare" data-flip="" aria-label="fa-solid fa-arrow-right">
-      <i class="icon fa-solid fa-arrow-right"></i>
+    <div class="citation-text">
+      <a href="https://doi.org/10.1080/01431161.2026.2710369" class="citation-title">
+        Trajectory-based traffic sign visibility profiling using mobile LiDAR and driver-based viewpoints
+      </a>
+
+      <div class="citation-authors" tabindex="0">
+        Ahmed Khataan, Suliman A. Gargoum
+
+      </div>
+
+      <div class="citation-details tabular">
+        <span class="citation-publisher">International Journal of Remote Sensing</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2026</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1080/01431161.2026.2710369</span>
+        
+      </div>
+
       
-        <span>Projects &amp; sensing</span>
-      
-    </a>
+        
+          <div class="citation-description">
+            Profiles roadway traffic sign visibility and line-of-sight obstructions along vehicle trajectories using mobile LiDAR and driver viewpoints.
+
+          </div>
+        
+
+        
+
+        
+          
+
+
+  <div class="tags" data-link="https://salmalis.github.io/salmalis/">
+    
+      <a href='https://salmalis.github.io/salmalis/?search="tag:%20lidar"' class="tag" data-tooltip='Show items with the tag "lidar"'>
+        lidar
+      </a>
+    
+      <a href='https://salmalis.github.io/salmalis/?search="tag:%20traffic-signs"' class="tag" data-tooltip='Show items with the tag "traffic-signs"'>
+        traffic-signs
+      </a>
+    
+      <a href='https://salmalis.github.io/salmalis/?search="tag:%20road-safety"' class="tag" data-tooltip='Show items with the tag "road-safety"'>
+        road-safety
+      </a>
+    
   </div>
 
 
+        
+      
+    </div>
   </div>
 </div>
 
-<div class="feature">
-  <a href="/salmalis/team" class="feature-image" aria-label="Our Team">
-    <img src="/salmalis/images/lab/tac-2024.jpg" loading="lazy" alt="Our Team" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-  </a>
-  <div class="feature-text">
+<div class="citation-container">
+  <div class="citation citation--media">
     
-      <p class="feature-title">Our Team</p>
+      <a href="https://doi.org/10.1109/tits.2025.3597944" class="citation-image" aria-label="Conditional Pavement Crack Data Generation for Selective Data Augmentation Using GANs">
+        <img src="/salmalis/images/projects/cwgan-cracks.png" alt="Conditional Pavement Crack Data Generation for Selective Data Augmentation Using GANs" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
+      </a>
     
-    
-<p>Faculty, PhD candidates, PhD students, and master’s researchers working across civil engineering, geomatics, and machine learning in Kelowna, BC.</p>
 
-<div class="button-wrapper">
-    <a class="button" href="/salmalis/team" data-style="bare" data-flip="" aria-label="fa-solid fa-arrow-right">
-      <i class="icon fa-solid fa-arrow-right"></i>
+    <div class="citation-text">
+      <a href="https://doi.org/10.1109/tits.2025.3597944" class="citation-title">
+        Conditional Pavement Crack Data Generation for Selective Data Augmentation Using GANs
+      </a>
+
+      <div class="citation-authors" tabindex="0">
+        Afshin Shahrestani, Ali Faisal, Suliman A. Gargoum
+
+      </div>
+
+      <div class="citation-details tabular">
+        <span class="citation-publisher">IEEE Transactions on Intelligent Transportation Systems</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2025</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1109/tits.2025.3597944</span>
+        
+      </div>
+
       
-        <span>Meet the team</span>
-      
-    </a>
+        
+          <div class="citation-description">
+            Uses conditional Wasserstein GANs (C-WGAN-GP) to generate targeted synthetic crack samples that balance underrepresented distress classes.
+
+          </div>
+        
+
+        
+
+        
+          
+
+
+  <div class="tags" data-link="https://salmalis.github.io/salmalis/">
+    
+      <a href='https://salmalis.github.io/salmalis/?search="tag:%20deep-learning"' class="tag" data-tooltip='Show items with the tag "deep-learning"'>
+        deep-learning
+      </a>
+    
+      <a href='https://salmalis.github.io/salmalis/?search="tag:%20gans"' class="tag" data-tooltip='Show items with the tag "gans"'>
+        gans
+      </a>
+    
+      <a href='https://salmalis.github.io/salmalis/?search="tag:%20pavement"' class="tag" data-tooltip='Show items with the tag "pavement"'>
+        pavement
+      </a>
+    
   </div>
 
 
+        
+      
+    </div>
+  </div>
+</div>
+
+<div class="citation-container">
+  <div class="citation citation--media">
+    
+      <a href="https://doi.org/10.1016/j.autcon.2025.106006" class="citation-image" aria-label="Cost-effective LiDAR for pothole detection and quantification using a low-point-density approach">
+        <img src="/salmalis/images/projects/lidar-segmentation.jpg" alt="Cost-effective LiDAR for pothole detection and quantification using a low-point-density approach" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
+      </a>
+    
+
+    <div class="citation-text">
+      <a href="https://doi.org/10.1016/j.autcon.2025.106006" class="citation-title">
+        Cost-effective LiDAR for pothole detection and quantification using a low-point-density approach
+      </a>
+
+      <div class="citation-authors" tabindex="0">
+        Ali Faisal, Suliman A. Gargoum
+
+      </div>
+
+      <div class="citation-details tabular">
+        <span class="citation-publisher">Automation in Construction</span>
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-date">2025</span>
+        
+        
+          <span class="citation-sep">·</span>
+          <span class="citation-id">doi:10.1016/j.autcon.2025.106006</span>
+        
+      </div>
+
+      
+        
+          <div class="citation-description">
+            Curvature-based method for detecting potholes and estimating depth, volume, and boundaries from low-density mobile LiDAR scans.
+
+          </div>
+        
+
+        
+
+        
+          
+
+
+  <div class="tags" data-link="https://salmalis.github.io/salmalis/">
+    
+      <a href='https://salmalis.github.io/salmalis/?search="tag:%20lidar"' class="tag" data-tooltip='Show items with the tag "lidar"'>
+        lidar
+      </a>
+    
+      <a href='https://salmalis.github.io/salmalis/?search="tag:%20pavement"' class="tag" data-tooltip='Show items with the tag "pavement"'>
+        pavement
+      </a>
+    
+      <a href='https://salmalis.github.io/salmalis/?search="tag:%20low-cost-sensing"' class="tag" data-tooltip='Show items with the tag "low-cost-sensing"'>
+        low-cost-sensing
+      </a>
+    
+  </div>
+
+
+        
+      
+    </div>
   </div>
 </div>
   </section>
@@ -553,55 +769,261 @@
   
   
 
-  <section class="background" data-size="2" data-dark="true" style="--image: url('/salmalis/images/background.jpg')">
+  <section class="background" data-size="page">
     <!--
-  background: images/background.jpg;
-  dark: true;
-  size: 2;
+  background: ;
+  dark: ;
+  size: ;
 -->
 
-<h2 id="graduate-positions">Graduate Positions</h2>
+<div class="salmalis-section-head">
+  <h2>Active Programs &amp; Field Sensing</h2>
+  <a href="/salmalis/projects/">Projects &amp; instrumentation →</a>
+</div>
 
-<p>Supported by a CFI John R. Evans Leaders Fund award, SALMALIS operates a <strong>RIEGL VMY-1</strong> mobile laser scanning system and <strong>Teledyne FLIR Ladybug5+</strong> 360° spherical camera for highway data collection.</p>
-
-<p>We welcome applications from prospective <strong>MASc and PhD students</strong> with backgrounds in transportation engineering, geomatics, computer science, statistics, or robotics/SLAM.</p>
-
-<div class="button-wrapper">
-    <a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSfVlX5kerbhWQg8bcWz9_WsSYYlQcyuhDDgQ7HBIliS2al_zw/viewform" data-style="" aria-label="fa-solid fa-file-signature">
-      <i class="icon fa-solid fa-file-signature"></i>
-      
-        <span>Apply to Join SALMALIS</span>
-      
-    </a>
+<div class="salmalis-lead-card">
+  <img src="/salmalis/images/lab/carousel-signs.png" alt="Annotated Kelowna roadway showing traffic signs and pavement cracks">
+  <div class="salmalis-lead-body">
+    <span class="salmalis-lead-meta">Mobile LiDAR &amp; Computer Vision · 2022 – Present</span>
+    <h3>Modernizing Pavement Condition Assessment</h3>
+    <p>Low-density LiDAR pothole quantification, tile-based rutting and roughness (IRI) evaluation, graph-based crack risk mapping, and harmonized Canadian pavement condition indices.</p>
+    <a class="button" data-style="bare" href="/salmalis/research/?search=pavement">Related papers →</a>
   </div>
+</div>
 
-<div class="button-wrapper">
-    <a class="button" href="/salmalis/contact" data-style="bare" aria-label="fa-regular fa-envelope">
-      <i class="icon fa-regular fa-envelope"></i>
-      
-        <span>Contact</span>
-      
+<div class="salmalis-project-grid">
+  <div class="card">
+    <a href="https://www.nserc-crsng.gc.ca/ase-oro/Details-Detailles_eng.asp?id=576485-2022" class="card-image">
+      <img src="/salmalis/images/projects/defect-detection.png" alt="Automated traffic sign detection bounding boxes on highway imagery">
     </a>
+    <div class="card-text">
+      <a href="https://www.nserc-crsng.gc.ca/ase-oro/Details-Detailles_eng.asp?id=576485-2022" class="card-title">Automated Low-Cost Road Asset Change Detection</a>
+      <span class="card-subtitle">NSERC Alliance ($218.9k) &amp; Mitacs · 2022 – 2026</span>
+      <p>Unsupervised machine learning and object detection on low-cost mobile LiDAR and imagery to track changes and visibility obstructions on highway traffic signs.</p>
+    </div>
   </div>
+  <div class="card">
+    <a href="https://doi.org/10.1109/tits.2025.3597944" class="card-image">
+      <img src="/salmalis/images/projects/cwgan-cracks.png" alt="Synthetic longitudinal, transverse, and alligator pavement crack samples generated by C-WGAN-GP">
+    </a>
+    <div class="card-text">
+      <a href="https://doi.org/10.1109/tits.2025.3597944" class="card-title">Selective Pavement Crack Data Augmentation</a>
+      <span class="card-subtitle">Conditional GANs · 2023 – 2025</span>
+      <p>DCGAN, WGAN-GP, and conditional WGAN-GP models generating synthetic pavement crack samples to balance rare distress classes for defect detection.</p>
+    </div>
+  </div>
+</div>
+  </section>
+
+  
+  
+  
+
+  <section class="background" data-size="page">
+    <!--
+  background: ;
+  dark: ;
+  size: ;
+-->
+
+<div class="salmalis-section-head">
+  <h2>Team</h2>
+  <a href="/salmalis/team/">Full profiles →</a>
+</div>
+
+<div class="salmalis-roster-6">
+  
+
+
+
+<a href="/salmalis/members/suliman-gargoum.html" class="portrait" data-style="compact" aria-label="Dr. Suliman Gargoum">
+  <img src="/salmalis/images/members/suliman-gargoum.jpg" class="portrait-image" alt="Dr. Suliman Gargoum" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
+
+  <span class="portrait-meta">
+    
+      <span class="portrait-name">
+        Dr. Suliman Gargoum
+      </span>
+    
+
+    
+      <span class="portrait-description">
+        Principal Investigator &amp; Assistant Professor (PhD, P.Eng.)
+      </span>
+    
+
+    
+  </span>
+</a>
+
+  
+
+
+
+<a href="/salmalis/members/ali-faisal.html" class="portrait" data-style="compact" aria-label="Ali Faisal">
+  <img src="/salmalis/images/members/ali-faisal.jpg" class="portrait-image" alt="Ali Faisal" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
+
+  <span class="portrait-meta">
+    
+      <span class="portrait-name">
+        Ali Faisal
+      </span>
+    
+
+    
+      <span class="portrait-description">
+        PhD Candidate
+      </span>
+    
+
+    
+  </span>
+</a>
+
+  
+
+
+
+<a href="/salmalis/members/ahmed-khataan.html" class="portrait" data-style="compact" aria-label="Ahmed Khataan">
+  <img src="/salmalis/images/members/ahmed-khataan.jpg" class="portrait-image" alt="Ahmed Khataan" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
+
+  <span class="portrait-meta">
+    
+      <span class="portrait-name">
+        Ahmed Khataan
+      </span>
+    
+
+    
+      <span class="portrait-description">
+        PhD Candidate
+      </span>
+    
+
+    
+  </span>
+</a>
+
+  
+
+
+
+<a href="/salmalis/members/mahmoud-mohamed.html" class="portrait" data-style="compact" aria-label="Mahmoud Mohamed">
+  <img src="/salmalis/images/members/mahmoud-mohamed.jpg" class="portrait-image" alt="Mahmoud Mohamed" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
+
+  <span class="portrait-meta">
+    
+      <span class="portrait-name">
+        Mahmoud Mohamed
+      </span>
+    
+
+    
+      <span class="portrait-description">
+        PhD Student
+      </span>
+    
+
+    
+  </span>
+</a>
+
+  
+
+
+
+<a href="/salmalis/members/afshin-shahrestani.html" class="portrait" data-style="compact" aria-label="Afshin Shahrestani">
+  <img src="/salmalis/images/members/afshin-shahrestani.jpg" class="portrait-image" alt="Afshin Shahrestani" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
+
+  <span class="portrait-meta">
+    
+      <span class="portrait-name">
+        Afshin Shahrestani
+      </span>
+    
+
+    
+      <span class="portrait-description">
+        Master's Student (MASc)
+      </span>
+    
+
+    
+  </span>
+</a>
+
+  
+
+
+
+<a href="/salmalis/members/yeganeh-morshedzadeh.html" class="portrait" data-style="compact" aria-label="Yeganeh Morshedzadeh">
+  <img src="/salmalis/images/members/yeganeh-morshedzadeh.svg" class="portrait-image" alt="Yeganeh Morshedzadeh" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
+
+  <span class="portrait-meta">
+    
+      <span class="portrait-name">
+        Yeganeh Morshedzadeh
+      </span>
+    
+
+    
+      <span class="portrait-description">
+        Master's Student (MASc)
+      </span>
+    
+
+    
+  </span>
+</a>
+
+</div>
+  </section>
+
+  
+  
+  
+
+  <section class="background" data-size="page">
+    <!--
+  background: ;
+  dark: ;
+  size: ;
+-->
+
+<div class="salmalis-panel">
+  <div>
+    <h3>Graduate Positions</h3>
+    <p>Funded MASc and PhD openings using our RIEGL VMY-1 mobile laser scanner and Teledyne FLIR Ladybug5+ 360° camera. Backgrounds in transportation engineering, geomatics, computer science, statistics, or robotics/SLAM welcome.</p>
+  </div>
+  <div class="salmalis-panel-actions">
+    <a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSfVlX5kerbhWQg8bcWz9_WsSYYlQcyuhDDgQ7HBIliS2al_zw/viewform">Apply to join</a>
+    <a class="button" data-style="secondary" href="/salmalis/contact/">Contact</a>
+  </div>
+</div>
   </section>
 
 
     </main>
-    
-
-
-<footer class="background" style="--image: url('/salmalis/images/background.jpg')" data-dark="true" data-size="wide">
-  <!--
-    <div>
-      Extra details like contact info or address
+    <footer class="site-footer">
+  <div class="site-footer-inner">
+    <div class="site-footer-meta">
+      <div class="site-footer-name">
+        SALMALIS Lab · School of Engineering, UBC Okanagan
+      </div>
+      <div class="site-footer-coords tabular">
+        EME 2205 · 1137 Alumni Ave, Kelowna, BC V1V 1V7 · 49.94° N, 119.40° W
+      </div>
+      <div class="site-footer-copy">
+        © 2026 SALMALIS Lab
+      </div>
     </div>
-  -->
 
-  <div>
-    
-      
-      
-      
+    <div class="site-footer-actions">
+      <div class="site-footer-links">
+        
+          
+          
+          
 
 
 
@@ -613,10 +1035,10 @@
   </div>
 
 
-    
-      
-      
-      
+        
+          
+          
+          
 
 
 
@@ -628,10 +1050,10 @@
   </div>
 
 
-    
-      
-      
-      
+        
+          
+          
+          
 
 
 
@@ -643,10 +1065,10 @@
   </div>
 
 
-    
-      
-      
-      
+        
+          
+          
+          
 
 
 
@@ -658,23 +1080,12 @@
   </div>
 
 
-    
-  </div>
+        
+      </div>
 
-  <div>
-    School of Engineering · The University of British Columbia (Okanagan Campus)
+      <input type="checkbox" class="dark-toggle" data-tooltip="Toggle theme" aria-label="Toggle dark mode" oninput="onDarkToggleChange(event)">
+    </div>
   </div>
-
-  <div>
-    © 2026
-    SALMALIS Lab
-      |   Built with
-    <a href="https://github.com/greenelab/lab-website-template">
-      Lab Website Template
-    </a>
-  </div>
-
-  <input type="checkbox" class="dark-toggle" data-tooltip="Dark mode" aria-label="toggle dark mode" oninput="onDarkToggleChange(event)">
 </footer>
 
   </body>
