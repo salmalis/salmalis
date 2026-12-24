@@ -1,3 +1,5 @@
+Visit **[salmalis.github.io/salmalis](https://salmalis.github.io/salmalis)** 🚀
+
 # SALMALIS Lab Website
 
 Official GitHub Pages website for the **Smart Analytics Lab for Modelling Advanced and Livable Infrastructure Systems (SALMALIS)** at the **University of British Columbia's Okanagan campus** (School of Engineering), led by **Dr. Suliman Gargoum**.
