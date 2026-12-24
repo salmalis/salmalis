@@ -13,9 +13,8 @@
   link: https://doi.org/10.1177/03611981261506338
   type: paper
   image: images/lab/carousel-signs.png
-  description: Four-stage hierarchical framework that transforms raw
-    pavement crack outputs into standardized vector representations using graph-based
-    network analysis and distribution-based risk thresholds.
+  description: Four-stage graph-based framework converting raw crack detections into
+    standardized vectors and distribution-calibrated risk scores.
   tags:
   - pavement
   - computer-vision
@@ -33,9 +32,8 @@
   link: https://doi.org/10.1080/01431161.2026.2710369
   type: paper
   image: images/projects/defect-detection.png
-  description: Profiles roadway traffic sign visibility and line-of-sight constraints
-    dynamically along vehicle trajectories using mobile LiDAR point clouds and driver-based
-    viewpoints.
+  description: Profiles roadway traffic sign visibility and line-of-sight obstructions
+    along vehicle trajectories using mobile LiDAR and driver viewpoints.
   tags:
   - lidar
   - traffic-signs
@@ -101,9 +99,8 @@
   link: https://doi.org/10.1109/tits.2025.3597944
   type: paper
   image: images/projects/cwgan-cracks.png
-  description: Proposes conditional generative adversarial networks (C-WGAN-GP) for
-    selective synthetic pavement crack image generation, mitigating class imbalance
-    and improving downstream defect detection accuracy.
+  description: Uses conditional Wasserstein GANs (C-WGAN-GP) to generate targeted
+    synthetic crack samples that balance underrepresented distress classes.
   tags:
   - deep-learning
   - gans
@@ -152,9 +149,8 @@
   link: https://doi.org/10.1016/j.autcon.2025.106006
   type: paper
   image: images/projects/lidar-segmentation.jpg
-  description: Develops a curvature-based algorithm optimized for low-cost, low-density
-    mobile LiDAR sensors to reliably detect potholes and quantify depth, volume, and
-    boundary geometry.
+  description: Curvature-based method for detecting potholes and estimating depth,
+    volume, and boundaries from low-density mobile LiDAR scans.
   tags:
   - lidar
   - pavement
@@ -259,9 +255,8 @@
   date: '2024-03-27'
   link: https://doi.org/10.1177/03611981241233282
   type: paper
-  description: Applies deep neural networks and large-scale probe vehicle big data
-    to accurately predict microscopic travel times and delays through highway construction
-    work zones.
+  description: Deep neural networks trained on probe-vehicle data to predict microscopic
+    travel times and delays in highway work zones.
   tags:
   - deep-learning
   - big-data
