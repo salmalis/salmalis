@@ -86,7 +86,7 @@
 <!-- automatically get url from fonts used in theme file -->
 
 <link rel="preconnect" href="https://fonts.gstatic.com">
-<link href="https://fonts.googleapis.com/css2?display=swap&&family=Barlow:ital,wght@0,200;0,400;0,500;0,600;1,200;1,400;1,500;1,600&amp;family=Roboto+Mono:ital,wght@0,200;0,400;0,500;0,600;1,200;1,400;1,500;1,600" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?display=swap&&family=IBM+Plex%20Mono:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&amp;family=IBM+Plex%20Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600" rel="stylesheet">
 
 <!-- Font Awesome icons (load asynchronously due to size) -->
 
@@ -375,21 +375,16 @@
       <span class="logo">
         
           <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 100 100" role="img" aria-label="SALMALIS Lab logo">
-  <rect x="4" y="4" width="92" height="92" rx="18" fill="#002145" stroke="#40B4E5" stroke-width="4"></rect>
-  <!-- LiDAR scan arcs -->
-  <path d="M 24 38 A 30 30 0 0 1 76 38" fill="none" stroke="#40B4E5" stroke-width="3.5" stroke-linecap="round" opacity="0.65"></path>
-  <path d="M 33 46 A 20 20 0 0 1 67 46" fill="none" stroke="#7dd3fc" stroke-width="3.5" stroke-linecap="round" opacity="0.9"></path>
-  <!-- Sensor origin & point cloud nodes -->
-  <circle cx="50" cy="48" r="5" fill="#ffffff"></circle>
-  <circle cx="29" cy="34" r="3" fill="#40B4E5"></circle>
-  <circle cx="42" cy="27" r="2.6" fill="#7dd3fc"></circle>
-  <circle cx="58" cy="27" r="2.6" fill="#7dd3fc"></circle>
-  <circle cx="71" cy="34" r="3" fill="#40B4E5"></circle>
-  <!-- Perspective road lanes -->
-  <path d="M 22 86 L 44 58" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"></path>
-  <path d="M 78 86 L 56 58" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"></path>
-  <line x1="50" y1="62" x2="50" y2="69" stroke="#40B4E5" stroke-width="3.2" stroke-linecap="round"></line>
-  <line x1="50" y1="75" x2="50" y2="85" stroke="#40B4E5" stroke-width="3.2" stroke-linecap="round"></line>
+  <!-- Minimal LiDAR scan arcs -->
+  <path d="M 18 36 A 38 38 0 0 1 82 36" fill="none" stroke="#58b4e8" stroke-width="3" stroke-linecap="round" opacity="0.55"></path>
+  <path d="M 29 45 A 26 26 0 0 1 71 45" fill="none" stroke="#58b4e8" stroke-width="3.5" stroke-linecap="round" opacity="0.9"></path>
+  <!-- Converging perspective road lanes -->
+  <path d="M 14 86 L 44 48" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"></path>
+  <path d="M 86 86 L 56 48" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"></path>
+  <line x1="50" y1="56" x2="50" y2="66" stroke="#58b4e8" stroke-width="3.5" stroke-linecap="round"></line>
+  <line x1="50" y1="73" x2="50" y2="85" stroke="#58b4e8" stroke-width="3.5" stroke-linecap="round"></line>
+  <!-- Sensor apex node -->
+  <circle cx="50" cy="42" r="4.5" fill="currentColor"></circle>
 </svg>
 
         
@@ -419,7 +414,7 @@
       
     
       
-        <a href="/salmalis/projects/" data-tooltip="Funded research, sensing platforms, and initiatives">
+        <a href="/salmalis/projects/" data-tooltip="Funded research, sensing systems, and partners">
           Projects
         </a>
       
@@ -465,20 +460,7 @@
   <section class="background" data-size="page">
     <h1 id="smart-analytics-lab-for-modelling-advanced-and-livable-infrastructure-systems-salmalis">Smart Analytics Lab for Modelling Advanced and Livable Infrastructure Systems (SALMALIS)</h1>
 
-<p>Welcome to <strong>SALMALIS</strong>, a transportation and civil infrastructure research laboratory at the <strong>University of British Columbia’s Okanagan campus</strong> (School of Engineering), led by <strong>Dr. Suliman Gargoum</strong>.</p>
-
-<p>Our mission is to build safer, smarter, and more resilient transportation networks by integrating <strong>mobile LiDAR sensing</strong>, <strong>360° imagery</strong>, <strong>deep learning</strong>, <strong>geospatial analytics</strong>, and <strong>statistical reliability modeling</strong>. Our core research pillars include:</p>
-
-<ul>
-  <li>
-<strong>Machine Learning &amp; Deep Neural Networks</strong> for automated 3D point-cloud and imagery analysis</li>
-  <li>
-<strong>Geospatial Data Analytics</strong> for network-level infrastructure vulnerability and risk assessment</li>
-  <li>
-<strong>Statistical Modeling &amp; Reliability Theory</strong> for resilient roadway design and pavement management</li>
-  <li>
-<strong>Time Series &amp; Big Data Analytics</strong> for work-zone mobility, delay, and speed safety management</li>
-</ul>
+<p>Led by <strong>Dr. Suliman Gargoum</strong> in the School of Engineering at <strong>UBC Okanagan</strong>, SALMALIS develops methods for automated road inspection, highway geometric design, and traffic safety using mobile LiDAR, spherical imagery, machine learning, and reliability theory.</p>
   </section>
 
   
@@ -503,13 +485,13 @@
       <p class="feature-title">Our Research</p>
     
     
-<p>Explore our peer-reviewed journal articles and conference proceedings across <em>Automation in Construction</em>, <em>IEEE Transactions on Intelligent Transportation Systems</em>, <em>Accident Analysis &amp; Prevention</em>, <em>Transportation Research Record</em>, and <em>International Journal of Remote Sensing</em>.</p>
+<p>Peer-reviewed work on pavement distress quantification, roadside asset change detection, HD lane-marking refinement, and sight-distance reliability across <em>Automation in Construction</em>, <em>IEEE Transactions on Intelligent Transportation Systems</em>, <em>Accident Analysis &amp; Prevention</em>, and <em>Transportation Research Record</em>.</p>
 
 <div class="button-wrapper">
     <a class="button" href="/salmalis/research" data-style="bare" data-flip="" aria-label="fa-solid fa-arrow-right">
       <i class="icon fa-solid fa-arrow-right"></i>
       
-        <span>See our publications</span>
+        <span>Browse publications</span>
       
     </a>
   </div>
@@ -519,21 +501,21 @@
 </div>
 
 <div class="feature" data-flip="">
-  <a href="/salmalis/projects" class="feature-image" aria-label="Our Projects">
-    <img src="/salmalis/images/projects/cwgan-cracks.png" loading="lazy" alt="Our Projects" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
+  <a href="/salmalis/projects" class="feature-image" aria-label="Projects &amp; Sensing">
+    <img src="/salmalis/images/projects/cwgan-cracks.png" loading="lazy" alt="Projects &amp; Sensing" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
   </a>
   <div class="feature-text">
     
-      <p class="feature-title">Our Projects</p>
+      <p class="feature-title">Projects &amp; Sensing</p>
     
     
-<p>Discover our NSERC-, CFI-, and Mitacs-funded research programs in automated road asset change detection, low-cost LiDAR pavement assessment, generative crack data augmentation, and resilient roadway design.</p>
+<p>Projects funded by NSERC, CFI, and Mitacs covering automated road asset monitoring, low-density LiDAR pavement assessment, conditional GAN crack augmentation, and reliability-based roadway design.</p>
 
 <div class="button-wrapper">
     <a class="button" href="/salmalis/projects" data-style="bare" data-flip="" aria-label="fa-solid fa-arrow-right">
       <i class="icon fa-solid fa-arrow-right"></i>
       
-        <span>Browse our projects</span>
+        <span>Projects &amp; sensing</span>
       
     </a>
   </div>
@@ -551,13 +533,13 @@
       <p class="feature-title">Our Team</p>
     
     
-<p>Meet our faculty director, PhD candidates, PhD students, and master’s researchers combining civil engineering, geomatics, and AI to tackle modern infrastructure challenges.</p>
+<p>Faculty, PhD candidates, PhD students, and master’s researchers working across civil engineering, geomatics, and machine learning in Kelowna, BC.</p>
 
 <div class="button-wrapper">
     <a class="button" href="/salmalis/team" data-style="bare" data-flip="" aria-label="fa-solid fa-arrow-right">
       <i class="icon fa-solid fa-arrow-right"></i>
       
-        <span>Meet our team</span>
+        <span>Meet the team</span>
       
     </a>
   </div>
@@ -578,11 +560,11 @@
   size: 2;
 -->
 
-<h2 id="research-infrastructure--graduate-openings">Research Infrastructure &amp; Graduate Openings</h2>
+<h2 id="graduate-positions">Graduate Positions</h2>
 
-<p>Funded by the <strong>Canada Foundation for Innovation (CFI) John R. Evans Leaders Fund (JELF)</strong>, SALMALIS operates state-of-the-art mobile laser scanning (LiDAR) sensors and Ladybug5+ 360° spherical imaging cameras to capture high-resolution 3D roadway data and build infrastructure digital twins.</p>
+<p>Supported by a CFI John R. Evans Leaders Fund award, SALMALIS operates a <strong>RIEGL VMY-1</strong> mobile laser scanning system and <strong>Teledyne FLIR Ladybug5+</strong> 360° spherical camera for highway data collection.</p>
 
-<p>We are actively seeking motivated <strong>PhD and MASc students</strong> interested in transportation engineering, remote sensing, machine learning, and robotics/SLAM.</p>
+<p>We welcome applications from prospective <strong>MASc and PhD students</strong> with backgrounds in transportation engineering, geomatics, computer science, statistics, or robotics/SLAM.</p>
 
 <div class="button-wrapper">
     <a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSfVlX5kerbhWQg8bcWz9_WsSYYlQcyuhDDgQ7HBIliS2al_zw/viewform" data-style="" aria-label="fa-solid fa-file-signature">
@@ -597,7 +579,7 @@
     <a class="button" href="/salmalis/contact" data-style="bare" aria-label="fa-regular fa-envelope">
       <i class="icon fa-regular fa-envelope"></i>
       
-        <span>Contact Us</span>
+        <span>Contact</span>
       
     </a>
   </div>
@@ -677,6 +659,10 @@
 
 
     
+  </div>
+
+  <div>
+    School of Engineering · The University of British Columbia (Okanagan Campus)
   </div>
 
   <div>

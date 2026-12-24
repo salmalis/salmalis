@@ -86,7 +86,7 @@
 <!-- automatically get url from fonts used in theme file -->
 
 <link rel="preconnect" href="https://fonts.gstatic.com">
-<link href="https://fonts.googleapis.com/css2?display=swap&&family=Barlow:ital,wght@0,200;0,400;0,500;0,600;1,200;1,400;1,500;1,600&amp;family=Roboto+Mono:ital,wght@0,200;0,400;0,500;0,600;1,200;1,400;1,500;1,600" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?display=swap&&family=IBM+Plex%20Mono:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&amp;family=IBM+Plex%20Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600" rel="stylesheet">
 
 <!-- Font Awesome icons (load asynchronously due to size) -->
 
@@ -375,21 +375,16 @@
       <span class="logo">
         
           <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 100 100" role="img" aria-label="SALMALIS Lab logo">
-  <rect x="4" y="4" width="92" height="92" rx="18" fill="#002145" stroke="#40B4E5" stroke-width="4"></rect>
-  <!-- LiDAR scan arcs -->
-  <path d="M 24 38 A 30 30 0 0 1 76 38" fill="none" stroke="#40B4E5" stroke-width="3.5" stroke-linecap="round" opacity="0.65"></path>
-  <path d="M 33 46 A 20 20 0 0 1 67 46" fill="none" stroke="#7dd3fc" stroke-width="3.5" stroke-linecap="round" opacity="0.9"></path>
-  <!-- Sensor origin & point cloud nodes -->
-  <circle cx="50" cy="48" r="5" fill="#ffffff"></circle>
-  <circle cx="29" cy="34" r="3" fill="#40B4E5"></circle>
-  <circle cx="42" cy="27" r="2.6" fill="#7dd3fc"></circle>
-  <circle cx="58" cy="27" r="2.6" fill="#7dd3fc"></circle>
-  <circle cx="71" cy="34" r="3" fill="#40B4E5"></circle>
-  <!-- Perspective road lanes -->
-  <path d="M 22 86 L 44 58" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"></path>
-  <path d="M 78 86 L 56 58" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"></path>
-  <line x1="50" y1="62" x2="50" y2="69" stroke="#40B4E5" stroke-width="3.2" stroke-linecap="round"></line>
-  <line x1="50" y1="75" x2="50" y2="85" stroke="#40B4E5" stroke-width="3.2" stroke-linecap="round"></line>
+  <!-- Minimal LiDAR scan arcs -->
+  <path d="M 18 36 A 38 38 0 0 1 82 36" fill="none" stroke="#58b4e8" stroke-width="3" stroke-linecap="round" opacity="0.55"></path>
+  <path d="M 29 45 A 26 26 0 0 1 71 45" fill="none" stroke="#58b4e8" stroke-width="3.5" stroke-linecap="round" opacity="0.9"></path>
+  <!-- Converging perspective road lanes -->
+  <path d="M 14 86 L 44 48" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"></path>
+  <path d="M 86 86 L 56 48" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"></path>
+  <line x1="50" y1="56" x2="50" y2="66" stroke="#58b4e8" stroke-width="3.5" stroke-linecap="round"></line>
+  <line x1="50" y1="73" x2="50" y2="85" stroke="#58b4e8" stroke-width="3.5" stroke-linecap="round"></line>
+  <!-- Sensor apex node -->
+  <circle cx="50" cy="42" r="4.5" fill="currentColor"></circle>
 </svg>
 
         
@@ -419,7 +414,7 @@
       
     
       
-        <a href="/salmalis/projects/" data-tooltip="Funded research, sensing platforms, and initiatives">
+        <a href="/salmalis/projects/" data-tooltip="Funded research, sensing systems, and partners">
           Projects
         </a>
       
@@ -466,7 +461,7 @@
     <h1 id="projects">
 <i class="icon fa-solid fa-wrench"></i>Projects</h1>
 
-<p>Our research is powered by diverse field datasets collected with high-resolution <strong>mobile laser scanning (LiDAR) sensors</strong> and <strong>360° spherical and action cameras</strong>, combined with industry data and public benchmarks. Below are our flagship funded initiatives and active research programs.</p>
+<p>Active research grants and collaborations combining field data from mobile LiDAR and 360° cameras with agency datasets and public benchmarks.</p>
 
 <div class="tags" data-link="https://salmalis.github.io/salmalis/projects/">
     
@@ -529,12 +524,12 @@
     
 
     
-      <span class="card-subtitle">NSERC Alliance &amp; Mitacs · 2022 – 2026</span>
+      <span class="card-subtitle">NSERC Alliance ($218.9k) &amp; Mitacs · 2022 – 2026</span>
     
 
     
       <p>
-        Develops unsupervised machine learning and deep object-detection pipelines using low-cost mobile LiDAR and imagery to automatically detect, track, and profile changes in highway traffic signs and roadside assets.
+        Unsupervised machine learning and object detection on low-cost mobile LiDAR and imagery to track changes and visibility obstructions on highway traffic signs.
 
       </p>
     
@@ -570,7 +565,7 @@
 
 <div class="card" data-style="">
   <a href="/salmalis/research/?search=pavement" aria-label="Modernizing Pavement Condition Assessment" class="card-image">
-    <img src="/salmalis/images/projects/lidar-segmentation.jpg" alt="Modernizing Pavement Condition Assessment" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
+    <img src="/salmalis/images/lab/carousel-signs.png" alt="Modernizing Pavement Condition Assessment" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
   </a>
 
   <div class="card-text">
@@ -586,7 +581,7 @@
 
     
       <p>
-        Integrates low-point-density mobile LiDAR and computer vision for pothole quantification, tile-based rutting and roughness (IRI) evaluation, standardized crack risk mapping, and harmonized Canadian pavement condition indices.
+        Low-density LiDAR pothole quantification, tile-based rutting and IRI estimation, graph-based crack risk mapping, and harmonized Canadian pavement condition indices.
 
       </p>
     
@@ -629,12 +624,12 @@
     
 
     
-      <span class="card-subtitle">Generative Adversarial Networks · 2023 – 2025</span>
+      <span class="card-subtitle">Conditional GANs · 2023 – 2025</span>
     
 
     
       <p>
-        Employs DCGAN, WGAN, WGAN-GP, and conditional WGAN-GP architectures to generate targeted synthetic pavement crack imagery, balancing rare defect classes and improving robustness of deep detection models.
+        DCGAN, WGAN-GP, and conditional WGAN-GP models generating synthetic pavement crack samples to balance rare distress classes for defect detection.
 
       </p>
     
@@ -677,12 +672,12 @@
     
 
     
-      <span class="card-subtitle">NSERC Discovery Grant · 2022 – 2026</span>
+      <span class="card-subtitle">NSERC Discovery ($136.5k) · 2022 – 2026</span>
     
 
     
       <p>
-        Advances quantitative integration of reliability theory, AI-aided vulnerability assessment, and stochastic uncertainty modeling into geometric highway design for safer and climate-resilient transportation networks.
+        Reliability theory, stochastic uncertainty modelling, and 3D spatial risk assessment for sight distance, horizontal alignment, and climate-resilient highways.
 
       </p>
     
@@ -724,11 +719,11 @@
   size: ;
 -->
 
-<h2 id="more-initiatives">More Initiatives</h2>
+<h2 id="additional-initiatives">Additional Initiatives</h2>
 
 <div class="card" data-style="small">
   <a href="https://www.innovation.ca/projects-results/funded-projects-dashboard" aria-label="3D Point Cloud Road Segmentation &amp; HD Mapping" class="card-image">
-    <img src="/salmalis/images/lab/lidar-sensor.webp" alt="3D Point Cloud Road Segmentation &amp; HD Mapping" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
+    <img src="/salmalis/images/projects/lidar-segmentation.jpg" alt="3D Point Cloud Road Segmentation &amp; HD Mapping" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
   </a>
 
   <div class="card-text">
@@ -739,12 +734,12 @@
     
 
     
-      <span class="card-subtitle">CFI JELF Infrastructure · SALMALIS Lab</span>
+      <span class="card-subtitle">CFI JELF ($112k) · SALMALIS Lab</span>
     
 
     
       <p>
-        Supported by the Canada Foundation for Innovation (JELF), this platform equips SALMALIS with high-resolution mobile laser scanning systems to build 3D digital twins and semantic road segmentation pipelines.
+        High-resolution mobile laser scanning and 3D semantic segmentation for building digital twins and refining degraded lane markings in HD maps.
 
       </p>
     
@@ -775,24 +770,24 @@
 </div>
 
 <div class="card" data-style="small">
-  <a href="https://www.mitacs.ca/our-projects/work-zone-delay-modelling-using-big-data-and-machine-learning/" aria-label="Work Zone Delay Modelling with Big Data &amp; AI" class="card-image">
-    <img src="/salmalis/images/lab/ladybug5plus.webp" alt="Work Zone Delay Modelling with Big Data &amp; AI" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
+  <a href="https://www.mitacs.ca/our-projects/work-zone-delay-modelling-using-big-data-and-machine-learning/" aria-label="Work Zone Delay &amp; AV–Pedestrian Safety Analytics" class="card-image">
+    <img src="/salmalis/images/lab/tac-2024.jpg" alt="Work Zone Delay &amp; AV–Pedestrian Safety Analytics" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
   </a>
 
   <div class="card-text">
     
       <a href="https://www.mitacs.ca/our-projects/work-zone-delay-modelling-using-big-data-and-machine-learning/" class="card-title">
-        Work Zone Delay Modelling with Big Data &amp; AI
+        Work Zone Delay &amp; AV–Pedestrian Safety Analytics
     </a>
     
 
     
-      <span class="card-subtitle">Mitacs Accelerate · 2023 – 2024</span>
+      <span class="card-subtitle">Mitacs Accelerate &amp; UBC Collaborations · 2023 – 2026</span>
     
 
     
       <p>
-        Combines large-scale probe-vehicle big data, statistical regression, and deep neural networks to predict microscopic travel times and quantify delays through highway construction work zones.
+        Deep neural networks for microscopic work-zone travel time prediction and transformer models for proactive autonomous vehicle–pedestrian conflict analysis.
 
       </p>
     
@@ -807,60 +802,12 @@
         deep-learning
       </a>
     
-      <a href='https://salmalis.github.io/salmalis/projects/?search="tag:%20big-data"' class="tag" data-tooltip='Show items with the tag "big-data"'>
-        big-data
-      </a>
-    
-      <a href='https://salmalis.github.io/salmalis/projects/?search="tag:%20road-safety"' class="tag" data-tooltip='Show items with the tag "road-safety"'>
-        road-safety
-      </a>
-    
-  </div>
-
-
-    
-  </div>
-</div>
-
-<div class="card" data-style="small">
-  <a href="https://doi.org/10.1139/cjce-2024-0137" aria-label="Proactive AV–Pedestrian Safety Analytics" class="card-image">
-    <img src="/salmalis/images/lab/carousel-signs.png" alt="Proactive AV–Pedestrian Safety Analytics" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-  </a>
-
-  <div class="card-text">
-    
-      <a href="https://doi.org/10.1139/cjce-2024-0137" class="card-title">
-        Proactive AV–Pedestrian Safety Analytics
-    </a>
-    
-
-    
-      <span class="card-subtitle">UBC Collaborative Research · 2024 – 2026</span>
-    
-
-    
-      <p>
-        Develops transformer-based trajectory prediction models and 3D reliability risk frameworks to evaluate how autonomous vehicles interact with pedestrians and complex highway geometries.
-
-      </p>
-    
-
-    
-      
-
-
-  <div class="tags" data-link="https://salmalis.github.io/salmalis/projects/">
-    
       <a href='https://salmalis.github.io/salmalis/projects/?search="tag:%20road-safety"' class="tag" data-tooltip='Show items with the tag "road-safety"'>
         road-safety
       </a>
     
       <a href='https://salmalis.github.io/salmalis/projects/?search="tag:%20autonomous-vehicles"' class="tag" data-tooltip='Show items with the tag "autonomous-vehicles"'>
         autonomous-vehicles
-      </a>
-    
-      <a href='https://salmalis.github.io/salmalis/projects/?search="tag:%20ai"' class="tag" data-tooltip='Show items with the tag "ai"'>
-        ai
       </a>
     
   </div>
@@ -882,13 +829,67 @@
   size: ;
 -->
 
-<h2 id="research--funding-partners">Research &amp; Funding Partners</h2>
+<h2 id="field-sensing--instrumentation">Field Sensing &amp; Instrumentation</h2>
 
-<p>We gratefully acknowledge the funding agencies and industry collaborators supporting SALMALIS Lab’s research programs:</p>
+<div class="cols" style="--cols: 2">
+  
+    
+    <div>
+<figure class="figure">
+  <a class="figure-image" aria-label="RIEGL VMY-1 Mobile Laser Scanning System (funded via CFI JELF)">
+    <img src="/salmalis/images/lab/lidar-sensor.webp" style="
+        width: auto;
+        max-height: unset;
+      " alt="RIEGL VMY-1 Mobile Laser Scanning System (funded via CFI JELF)" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
+  </a>
+  
+    <figcaption class="figure-caption">
+      RIEGL VMY-1 Mobile Laser Scanning System (funded via CFI JELF)
+
+    </figcaption>
+  
+</figure>
+
+</div>
+  
+    
+    <div>
+<figure class="figure">
+  <a class="figure-image" aria-label="Teledyne FLIR Ladybug5+ 360° Spherical Camera">
+    <img src="/salmalis/images/lab/ladybug5plus.webp" style="
+        width: auto;
+        max-height: unset;
+      " alt="Teledyne FLIR Ladybug5+ 360° Spherical Camera" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
+  </a>
+  
+    <figcaption class="figure-caption">
+      Teledyne FLIR Ladybug5+ 360° Spherical Camera
+
+    </figcaption>
+  
+</figure>
+
+</div>
+  
+</div>
+  </section>
+
+  
+  
+  
+
+  <section class="background" data-size="page">
+    <!--
+  background: ;
+  dark: ;
+  size: ;
+-->
+
+<h2 id="research--funding-partners">Research &amp; Funding Partners</h2>
 
 <ul>
   <li>
-<strong><a href="https://www.nserc-crsng.gc.ca/index_eng.asp">NSERC</a></strong> — Natural Sciences and Engineering Research Council of Canada (Discovery Grant &amp; Alliance Grant)</li>
+<strong><a href="https://www.nserc-crsng.gc.ca/index_eng.asp">NSERC</a></strong> — Natural Sciences and Engineering Research Council of Canada (Discovery &amp; Alliance Grants)</li>
   <li>
 <strong><a href="https://www.innovation.ca/">Canada Foundation for Innovation (CFI)</a></strong> — John R. Evans Leaders Fund (JELF)</li>
   <li>
@@ -896,7 +897,7 @@
   <li>
 <strong><a href="https://nektar3d.com/">Nektar3D</a></strong> — 3D Mapping &amp; Infrastructure Analytics Partner</li>
   <li>
-<strong><a href="https://www.ledcor.com/">Ledcor Construction</a></strong> — Civil Infrastructure &amp; Industry Partner</li>
+<strong><a href="https://www.ledcor.com/">Ledcor Construction</a></strong> — Civil Infrastructure Partner</li>
   <li>
 <strong><a href="https://www.atstraffic.ca/">ATS Traffic</a></strong> — Roadway Asset &amp; Traffic Safety Partner</li>
 </ul>
@@ -976,6 +977,10 @@
 
 
     
+  </div>
+
+  <div>
+    School of Engineering · The University of British Columbia (Okanagan Campus)
   </div>
 
   <div>

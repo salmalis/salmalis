@@ -86,7 +86,7 @@
 <!-- automatically get url from fonts used in theme file -->
 
 <link rel="preconnect" href="https://fonts.gstatic.com">
-<link href="https://fonts.googleapis.com/css2?display=swap&&family=Barlow:ital,wght@0,200;0,400;0,500;0,600;1,200;1,400;1,500;1,600&amp;family=Roboto+Mono:ital,wght@0,200;0,400;0,500;0,600;1,200;1,400;1,500;1,600" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?display=swap&&family=IBM+Plex%20Mono:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&amp;family=IBM+Plex%20Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600" rel="stylesheet">
 
 <!-- Font Awesome icons (load asynchronously due to size) -->
 
@@ -375,21 +375,16 @@
       <span class="logo">
         
           <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 100 100" role="img" aria-label="SALMALIS Lab logo">
-  <rect x="4" y="4" width="92" height="92" rx="18" fill="#002145" stroke="#40B4E5" stroke-width="4"></rect>
-  <!-- LiDAR scan arcs -->
-  <path d="M 24 38 A 30 30 0 0 1 76 38" fill="none" stroke="#40B4E5" stroke-width="3.5" stroke-linecap="round" opacity="0.65"></path>
-  <path d="M 33 46 A 20 20 0 0 1 67 46" fill="none" stroke="#7dd3fc" stroke-width="3.5" stroke-linecap="round" opacity="0.9"></path>
-  <!-- Sensor origin & point cloud nodes -->
-  <circle cx="50" cy="48" r="5" fill="#ffffff"></circle>
-  <circle cx="29" cy="34" r="3" fill="#40B4E5"></circle>
-  <circle cx="42" cy="27" r="2.6" fill="#7dd3fc"></circle>
-  <circle cx="58" cy="27" r="2.6" fill="#7dd3fc"></circle>
-  <circle cx="71" cy="34" r="3" fill="#40B4E5"></circle>
-  <!-- Perspective road lanes -->
-  <path d="M 22 86 L 44 58" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"></path>
-  <path d="M 78 86 L 56 58" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"></path>
-  <line x1="50" y1="62" x2="50" y2="69" stroke="#40B4E5" stroke-width="3.2" stroke-linecap="round"></line>
-  <line x1="50" y1="75" x2="50" y2="85" stroke="#40B4E5" stroke-width="3.2" stroke-linecap="round"></line>
+  <!-- Minimal LiDAR scan arcs -->
+  <path d="M 18 36 A 38 38 0 0 1 82 36" fill="none" stroke="#58b4e8" stroke-width="3" stroke-linecap="round" opacity="0.55"></path>
+  <path d="M 29 45 A 26 26 0 0 1 71 45" fill="none" stroke="#58b4e8" stroke-width="3.5" stroke-linecap="round" opacity="0.9"></path>
+  <!-- Converging perspective road lanes -->
+  <path d="M 14 86 L 44 48" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"></path>
+  <path d="M 86 86 L 56 48" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"></path>
+  <line x1="50" y1="56" x2="50" y2="66" stroke="#58b4e8" stroke-width="3.5" stroke-linecap="round"></line>
+  <line x1="50" y1="73" x2="50" y2="85" stroke="#58b4e8" stroke-width="3.5" stroke-linecap="round"></line>
+  <!-- Sensor apex node -->
+  <circle cx="50" cy="42" r="4.5" fill="currentColor"></circle>
 </svg>
 
         
@@ -419,7 +414,7 @@
       
     
       
-        <a href="/salmalis/projects/" data-tooltip="Funded research, sensing platforms, and initiatives">
+        <a href="/salmalis/projects/" data-tooltip="Funded research, sensing systems, and partners">
           Projects
         </a>
       
@@ -466,20 +461,20 @@
     <h1 id="research">
 <i class="icon fa-solid fa-microscope"></i>Research</h1>
 
-<p>SALMALIS conducts interdisciplinary research at the intersection of transportation engineering, remote sensing, artificial intelligence, and statistical reliability modeling. Our work spans four core themes:</p>
+<p>SALMALIS studies four connected areas of transportation infrastructure:</p>
 
 <ol>
   <li>
-<strong>AI &amp; Deep Learning for LiDAR &amp; Imagery</strong> — Automated extraction of pavement defects, traffic signs, road markings, and 3D assets from mobile laser scanning (MLS) point clouds and spherical imagery for digital twins and HD mapping.</li>
+<strong>LiDAR &amp; Imagery Automation</strong> — Extracting pavement distresses, traffic signs, lane markings, and 3D roadside assets from mobile point clouds and spherical cameras.</li>
   <li>
-<strong>Reliability &amp; Resilient Roadway Design</strong> — Applying reliability theory and stochastic simulation to evaluate sight distance, horizontal alignment, and climate-resilient design for human-driven and automated vehicles.</li>
+<strong>Reliability-Based Roadway Design</strong> — Applying reliability theory and stochastic simulation to stopping/passing sight distance, horizontal curves, and automated-vehicle readiness.</li>
   <li>
-<strong>Geospatial Network-Level Vulnerability Analytics</strong> — GIS and spatial analytics for assessing transportation infrastructure vulnerability, condition index harmonization, and maintenance prioritization across road networks.</li>
+<strong>Network-Level Spatial Analytics</strong> — Harmonizing pavement condition indices and mapping corridor-scale vulnerability and maintenance priorities.</li>
   <li>
-<strong>Speed &amp; Work-Zone Safety Modelling</strong> — Big data analytics, deep neural networks, and structural equation modeling for microscopic travel time prediction, work-zone delay estimation, and speed management.</li>
+<strong>Work-Zone &amp; Speed Safety Modelling</strong> — Using probe-vehicle big data, neural networks, and statistical models to forecast travel times, delays, and speed compliance.</li>
 </ol>
 
-<p>For full citation metrics, visit Dr. Gargoum’s <a href="https://scholar.google.com/citations?user=O_ugkTUAAAAJ">Google Scholar profile</a>.</p>
+<p>Citation metrics are maintained on Dr. Gargoum’s <a href="https://scholar.google.com/citations?user=O_ugkTUAAAAJ">Google Scholar profile</a>.</p>
   </section>
 
   
@@ -499,7 +494,7 @@
   <div class="citation">
     
       <a href="https://doi.org/10.1177/03611981261506338" class="citation-image" aria-label="A Hierarchical Framework for Standardized Pavement Crack Mapping and Risk Assessment">
-        <img src="/salmalis/images/projects/cwgan-cracks.png" alt="A Hierarchical Framework for Standardized Pavement Crack Mapping and Risk Assessment" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
+        <img src="/salmalis/images/lab/carousel-signs.png" alt="A Hierarchical Framework for Standardized Pavement Crack Mapping and Risk Assessment" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
       </a>
     
 
@@ -527,7 +522,7 @@
       
         
           <div class="citation-description">
-            Introduces a four-stage hierarchical framework that transforms raw pavement crack outputs into standardized vector representations using graph-based network analysis and distribution-based risk thresholds.
+            Four-stage hierarchical framework that transforms raw pavement crack outputs into standardized vector representations using graph-based network analysis and distribution-based risk thresholds.
 
           </div>
         
@@ -762,10 +757,6 @@
 <div class="citation-container">
   <div class="citation">
     
-      <a href="https://doi.org/10.1177/03611981241233282" class="citation-image" aria-label="Using Deep Neural Networks and Big Data to Predict Microscopic Travel Time in Work Zones">
-        <img src="/salmalis/images/lab/ladybug5plus.webp" alt="Using Deep Neural Networks and Big Data to Predict Microscopic Travel Time in Work Zones" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
-    
 
     <div class="citation-text">
       
@@ -854,7 +845,7 @@
   <div class="citation">
     
       <a href="https://doi.org/10.1177/03611981261506338" class="citation-image" aria-label="A Hierarchical Framework for Standardized Pavement Crack Mapping and Risk Assessment">
-        <img src="/salmalis/images/projects/cwgan-cracks.png" alt="A Hierarchical Framework for Standardized Pavement Crack Mapping and Risk Assessment" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
+        <img src="/salmalis/images/lab/carousel-signs.png" alt="A Hierarchical Framework for Standardized Pavement Crack Mapping and Risk Assessment" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
       </a>
     
 
@@ -882,7 +873,7 @@
       
         
           <div class="citation-description">
-            Introduces a four-stage hierarchical framework that transforms raw pavement crack outputs into standardized vector representations using graph-based network analysis and distribution-based risk thresholds.
+            Four-stage hierarchical framework that transforms raw pavement crack outputs into standardized vector representations using graph-based network analysis and distribution-based risk thresholds.
 
           </div>
         
@@ -985,10 +976,6 @@
 <div class="citation-container">
   <div class="citation">
     
-      <a href="https://doi.org/10.1016/j.aap.2026.108444" class="citation-image" aria-label="Evaluating the impact of vehicle automation on the safety of highway design: A 3D risk assessment approach using reliability theory">
-        <img src="" alt="Evaluating the impact of vehicle automation on the safety of highway design: A 3D risk assessment approach using reliability theory" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
-    
 
     <div class="citation-text">
       
@@ -1046,10 +1033,6 @@
 <div class="citation-container">
   <div class="citation">
     
-      <a href="https://doi.org/10.1139/cjce-2025-0314" class="citation-image" aria-label="Investigating low-cost rutting assessments using low-density mobile LiDAR data">
-        <img src="" alt="Investigating low-cost rutting assessments using low-density mobile LiDAR data" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
-    
 
     <div class="citation-text">
       
@@ -1102,10 +1085,6 @@
 
 <div class="citation-container">
   <div class="citation">
-    
-      <a href="https://doi.org/10.1139/cjce-2025-0266" class="citation-image" aria-label="Pavement condition indices in Canada: survey of practices and a framework for harmonized measurement">
-        <img src="" alt="Pavement condition indices in Canada: survey of practices and a framework for harmonized measurement" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
     
 
     <div class="citation-text">
@@ -1228,10 +1207,6 @@
 <div class="citation-container">
   <div class="citation">
     
-      <a href="https://doi.org/10.1177/03611981251338725" class="citation-image" aria-label="Understanding the Effects of Point Cloud Density on Automated Traffic Sign Change Detection Using Lidar Technology">
-        <img src="" alt="Understanding the Effects of Point Cloud Density on Automated Traffic Sign Change Detection Using Lidar Technology" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
-    
 
     <div class="citation-text">
       
@@ -1288,10 +1263,6 @@
 
 <div class="citation-container">
   <div class="citation">
-    
-      <a href="https://doi.org/10.1061/jpeodx.pveng-1573" class="citation-image" aria-label="Tile-Based Pavement Rutting and Roughness Evaluation Using Mobile LiDAR Data">
-        <img src="" alt="Tile-Based Pavement Rutting and Roughness Evaluation Using Mobile LiDAR Data" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
     
 
     <div class="citation-text">
@@ -1414,10 +1385,6 @@
 <div class="citation-container">
   <div class="citation">
     
-      <a href="https://doi.org/10.1139/cjce-2024-0137" class="citation-image" aria-label="Transformer-Based Model for Predicting Trajectories in Autonomous Vehicle-Pedestrian Conflicts: A Proactive Approach to Road Safety">
-        <img src="" alt="Transformer-Based Model for Predicting Trajectories in Autonomous Vehicle-Pedestrian Conflicts: A Proactive Approach to Road Safety" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
-    
 
     <div class="citation-text">
       
@@ -1474,10 +1441,6 @@
 
 <div class="citation-container">
   <div class="citation">
-    
-      <a class="citation-image" aria-label="Pavement Crack Image Generation and Data Balancing Using Deep Adversarial Generative Networks">
-        <img src="" alt="Pavement Crack Image Generation and Data Balancing Using Deep Adversarial Generative Networks" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
     
 
     <div class="citation-text">
@@ -1536,10 +1499,6 @@
 <div class="citation-container">
   <div class="citation">
     
-      <a href="https://doi.org/10.1080/01431161.2024.2365813" class="citation-image" aria-label="Automated traffic sign change detection using low-cost LiDAR scans and unsupervised machine learning">
-        <img src="" alt="Automated traffic sign change detection using low-cost LiDAR scans and unsupervised machine learning" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
-    
 
     <div class="citation-text">
       
@@ -1597,10 +1556,6 @@
 <div class="citation-container">
   <div class="citation">
     
-      <a href="https://doi.org/10.1061/jtepbs.teeng-8097" class="citation-image" aria-label="Autonomous Vehicle–Pedestrian Interaction Modeling Platform: A Case Study in Four Major Cities">
-        <img src="" alt="Autonomous Vehicle–Pedestrian Interaction Modeling Platform: A Case Study in Four Major Cities" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
-    
 
     <div class="citation-text">
       
@@ -1653,10 +1608,6 @@
 
 <div class="citation-container">
   <div class="citation">
-    
-      <a href="https://doi.org/10.3390/a17050202" class="citation-image" aria-label="Enforcing Traffic Safety: A Deep Learning Approach for Detecting Motorcyclists' Helmet Violations Using YOLOv8 and Deep Convolutional Generative Adversarial Network-Generated Images">
-        <img src="" alt="Enforcing Traffic Safety: A Deep Learning Approach for Detecting Motorcyclists' Helmet Violations Using YOLOv8 and Deep Convolutional Generative Adversarial Network-Generated Images" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
     
 
     <div class="citation-text">
@@ -1714,10 +1665,6 @@
 
 <div class="citation-container">
   <div class="citation">
-    
-      <a href="https://doi.org/10.1177/03611981241233282" class="citation-image" aria-label="Using Deep Neural Networks and Big Data to Predict Microscopic Travel Time in Work Zones">
-        <img src="/salmalis/images/lab/ladybug5plus.webp" alt="Using Deep Neural Networks and Big Data to Predict Microscopic Travel Time in Work Zones" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
     
 
     <div class="citation-text">
@@ -1783,10 +1730,6 @@
 <div class="citation-container">
   <div class="citation">
     
-      <a href="https://www.tac-atc.ca/en/knowledge-centre/technical-resources-search/conference-papers/microscopic-analysis-of-work-zone-delay-using-big-data-and-logistic-regression/" class="citation-image" aria-label="Microscopic Analysis of Work Zone Delay Using Big Data and Logistic Regression">
-        <img src="" alt="Microscopic Analysis of Work Zone Delay Using Big Data and Logistic Regression" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
-    
 
     <div class="citation-text">
       
@@ -1844,10 +1787,6 @@
 <div class="citation-container">
   <div class="citation">
     
-      <a href="https://trid.trb.org/View/2301594" class="citation-image" aria-label="Automated Assessment of Pavement Rutting Using Mobile LiDAR Data">
-        <img src="" alt="Automated Assessment of Pavement Rutting Using Mobile LiDAR Data" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
-    
 
     <div class="citation-text">
       
@@ -1904,10 +1843,6 @@
 
 <div class="citation-container">
   <div class="citation">
-    
-      <a href="https://doi.org/10.1177/03611981231178814" class="citation-image" aria-label="Automatically Refining Degraded and Occluded Lane Marking Information to Enhance the Quality of High Definition Maps for Autonomous Vehicles">
-        <img src="" alt="Automatically Refining Degraded and Occluded Lane Marking Information to Enhance the Quality of High Definition Maps for Autonomous Vehicles" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
     
 
     <div class="citation-text">
@@ -1968,10 +1903,6 @@
 <div class="citation-container">
   <div class="citation">
     
-      <a href="https://doi.org/10.1080/10106049.2022.2102218" class="citation-image" aria-label="Improvement of 3D LiDAR point cloud classification of urban road environment based on random forest classifier">
-        <img src="" alt="Improvement of 3D LiDAR point cloud classification of urban road environment based on random forest classifier" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
-    
 
     <div class="citation-text">
       
@@ -2028,10 +1959,6 @@
 
 <div class="citation-container">
   <div class="citation">
-    
-      <a href="https://doi.org/10.1061/(asce)is.1943-555x.0000673" class="citation-image" aria-label="Aggregate Spatial Analysis of Design Reliability to Sight Distance Requirements: Assessing Reliability of Transportation Infrastructure on a Network Level">
-        <img src="" alt="Aggregate Spatial Analysis of Design Reliability to Sight Distance Requirements: Assessing Reliability of Transportation Infrastructure on a Network Level" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
     
 
     <div class="citation-text">
@@ -2090,10 +2017,6 @@
 <div class="citation-container">
   <div class="citation">
     
-      <a href="https://doi.org/10.3390/infrastructures7010007" class="citation-image" aria-label="Enriching Roadside Safety Assessments Using LiDAR Technology: Disaggregate Collision-Level Data Fusion and Analysis">
-        <img src="" alt="Enriching Roadside Safety Assessments Using LiDAR Technology: Disaggregate Collision-Level Data Fusion and Analysis" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
-    
 
     <div class="citation-text">
       
@@ -2149,10 +2072,6 @@
 <div class="citation-container">
   <div class="citation">
     
-      <a href="https://doi.org/10.1139/cjce-2020-0193" class="citation-image" aria-label="Impacts of point cloud density reductions on extracting road geometric features from mobile LiDAR data">
-        <img src="" alt="Impacts of point cloud density reductions on extracting road geometric features from mobile LiDAR data" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
-    
 
     <div class="citation-text">
       
@@ -2205,10 +2124,6 @@
 
 <div class="citation-container">
   <div class="citation">
-    
-      <a href="https://doi.org/10.1061/(asce)is.1943-555x.0000618" class="citation-image" aria-label="Automated Framework to Audit Traffic Signs Using Remote Sensing Data">
-        <img src="" alt="Automated Framework to Audit Traffic Signs Using Remote Sensing Data" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
     
 
     <div class="citation-text">
@@ -2263,10 +2178,6 @@
 <div class="citation-container">
   <div class="citation">
     
-      <a href="https://doi.org/10.1016/j.aap.2021.106009" class="citation-image" aria-label="Towards a more inclusive and safe design of horizontal curves: Exploring the association between curve features, reliability measures, and safety">
-        <img src="" alt="Towards a more inclusive and safe design of horizontal curves: Exploring the association between curve features, reliability measures, and safety" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
-    
 
     <div class="citation-text">
       
@@ -2319,10 +2230,6 @@
 
 <div class="citation-container">
   <div class="citation">
-    
-      <a href="https://doi.org/10.1016/j.autcon.2021.103579" class="citation-image" aria-label="Virtual assessment of sight distance limitations using LiDAR technology: Automated obstruction detection and classification">
-        <img src="" alt="Virtual assessment of sight distance limitations using LiDAR technology: Automated obstruction detection and classification" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
     
 
     <div class="citation-text">
@@ -2381,10 +2288,6 @@
 <div class="citation-container">
   <div class="citation">
     
-      <a href="https://doi.org/10.1016/j.jth.2021.101019" class="citation-image" aria-label="Limiting mobility during COVID-19, when and to what level? An international comparative study using change point analysis">
-        <img src="" alt="Limiting mobility during COVID-19, when and to what level? An international comparative study using change point analysis" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
-    
 
     <div class="citation-text">
       
@@ -2440,10 +2343,6 @@
 <div class="citation-container">
   <div class="citation">
     
-      <a href="https://doi.org/10.1080/01431161.2020.1771792" class="citation-image" aria-label="A framework to detect horizontal curves and assess their geometric properties from remotely sensed point clouds">
-        <img src="" alt="A framework to detect horizontal curves and assess their geometric properties from remotely sensed point clouds" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
-    
 
     <div class="citation-text">
       
@@ -2498,10 +2397,6 @@
 
 <div class="citation-container">
   <div class="citation">
-    
-      <a href="https://doi.org/10.1016/j.aap.2019.105395" class="citation-image" aria-label="Analyzing the ability of crash-prone highways to handle stochastically modelled driver demand for stopping sight distance">
-        <img src="" alt="Analyzing the ability of crash-prone highways to handle stochastically modelled driver demand for stopping sight distance" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
     
 
     <div class="citation-text">
@@ -2560,10 +2455,6 @@
 <div class="citation-container">
   <div class="citation">
     
-      <a href="https://doi.org/10.1080/15481603.2019.1581475" class="citation-image" aria-label="A literature synthesis of LiDAR applications in transportation: feature extraction and geometric assessments of highways">
-        <img src="" alt="A literature synthesis of LiDAR applications in transportation: feature extraction and geometric assessments of highways" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
-    
 
     <div class="citation-text">
       
@@ -2616,10 +2507,6 @@
 
 <div class="citation-container">
   <div class="citation">
-    
-      <a href="https://doi.org/10.1177/0361198118822295" class="citation-image" aria-label="Effects of LiDAR Point Density on Extraction of Traffic Signs: A Sensitivity Study">
-        <img src="" alt="Effects of LiDAR Point Density on Extraction of Traffic Signs: A Sensitivity Study" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
     
 
     <div class="citation-text">
@@ -2676,10 +2563,6 @@
 <div class="citation-container">
   <div class="citation">
     
-      <a href="https://doi.org/10.1016/j.autcon.2018.08.015" class="citation-image" aria-label="Automated assessment of vertical clearance on highways scanned using mobile LiDAR technology">
-        <img src="" alt="Automated assessment of vertical clearance on highways scanned using mobile LiDAR technology" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
-    
 
     <div class="citation-text">
       
@@ -2732,10 +2615,6 @@
 
 <div class="citation-container">
   <div class="citation">
-    
-      <a href="https://doi.org/10.1177/0361198118787657" class="citation-image" aria-label="A Voxel-Based Method for Automated Detection and Mapping of Light Poles on Rural Highways using LiDAR Data">
-        <img src="" alt="A Voxel-Based Method for Automated Detection and Mapping of Light Poles on Rural Highways using LiDAR Data" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
     
 
     <div class="citation-text">
@@ -2790,10 +2669,6 @@
 <div class="citation-container">
   <div class="citation">
     
-      <a href="https://doi.org/10.1061/(asce)cp.1943-5487.0000753" class="citation-image" aria-label="Assessing Stopping and Passing Sight Distance on Highways Using Mobile LiDAR Data">
-        <img src="" alt="Assessing Stopping and Passing Sight Distance on Highways Using Mobile LiDAR Data" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
-    
 
     <div class="citation-text">
       
@@ -2846,10 +2721,6 @@
 
 <div class="citation-container">
   <div class="citation">
-    
-      <a href="https://doi.org/10.1177/0361198118758685" class="citation-image" aria-label="Automated Extraction of Horizontal Curve Attributes using LiDAR Data">
-        <img src="" alt="Automated Extraction of Horizontal Curve Attributes using LiDAR Data" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
     
 
     <div class="citation-text">
@@ -2904,10 +2775,6 @@
 <div class="citation-container">
   <div class="citation">
     
-      <a href="https://doi.org/10.1109/tits.2017.2784623" class="citation-image" aria-label="A Fully Automated Approach to Extract and Assess Road Cross Sections From Mobile LiDAR Data">
-        <img src="" alt="A Fully Automated Approach to Extract and Assess Road Cross Sections From Mobile LiDAR Data" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
-    
 
     <div class="citation-text">
       
@@ -2961,10 +2828,6 @@
 <div class="citation-container">
   <div class="citation">
     
-      <a href="https://doi.org/10.1139/cjce-2017-0620" class="citation-image" aria-label="Feasibility of extracting highway vertical profiles from LiDAR data">
-        <img src="" alt="Feasibility of extracting highway vertical profiles from LiDAR data" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
-    
 
     <div class="citation-text">
       
@@ -3017,10 +2880,6 @@
 
 <div class="citation-container">
   <div class="citation">
-    
-      <a href="https://doi.org/10.1016/j.aap.2018.01.001" class="citation-image" aria-label="Available sight distance on existing highways: Meeting stopping sight distance requirements of an aging population">
-        <img src="" alt="Available sight distance on existing highways: Meeting stopping sight distance requirements of an aging population" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
     
 
     <div class="citation-text">
@@ -3076,10 +2935,6 @@
 
 <div class="citation-container">
   <div class="citation">
-    
-      <a href="https://doi.org/10.1109/ictis.2017.8047822" class="citation-image" aria-label="Automated extraction of road features using LiDAR data: A review of LiDAR applications in transportation">
-        <img src="" alt="Automated extraction of road features using LiDAR data: A review of LiDAR applications in transportation" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
     
 
     <div class="citation-text">
@@ -3138,10 +2993,6 @@
 <div class="citation-container">
   <div class="citation">
     
-      <a href="https://doi.org/10.3141/2643-01" class="citation-image" aria-label="Automated Highway Sign Extraction Using Lidar Data">
-        <img src="" alt="Automated Highway Sign Extraction Using Lidar Data" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
-    
 
     <div class="citation-text">
       
@@ -3197,10 +3048,6 @@
 <div class="citation-container">
   <div class="citation">
     
-      <a href="https://doi.org/10.1016/j.aap.2016.07.001" class="citation-image" aria-label="Towards setting credible speed limits: Identifying factors that affect driver compliance on urban roads">
-        <img src="" alt="Towards setting credible speed limits: Identifying factors that affect driver compliance on urban roads" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
-    
 
     <div class="citation-text">
       
@@ -3253,10 +3100,6 @@
 
 <div class="citation-container">
   <div class="citation">
-    
-      <a href="https://doi.org/10.1016/j.aap.2016.04.029" class="citation-image" aria-label="Exploring the association between speed and safety: A path analysis approach">
-        <img src="" alt="Exploring the association between speed and safety: A path analysis approach" loading="lazy" onerror="this.src = '/salmalis/images/fallback.svg'; this.onerror = null;">
-      </a>
     
 
     <div class="citation-text">
@@ -3383,6 +3226,10 @@
 
 
     
+  </div>
+
+  <div>
+    School of Engineering · The University of British Columbia (Okanagan Campus)
   </div>
 
   <div>

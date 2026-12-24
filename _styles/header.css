@@ -4,7 +4,7 @@ header {
   align-items: center;
   flex-wrap: wrap;
   gap: 20px;
-  padding: 20px;
+  padding: 16px 24px;
   box-shadow: var(--shadow);
   position: sticky !important;
   top: 0;
@@ -20,18 +20,20 @@ header a {
   display: flex;
   justify-content: flex-start;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
   flex-basis: 0;
   flex-grow: 1;
   max-width: 100%;
 }
 
 .logo {
-  height: 40px;
+  height: 38px;
+  flex-shrink: 0;
 }
 
 .logo > * {
   height: 100%;
+  width: auto;
 }
 
 .title-text {
@@ -39,7 +41,7 @@ header a {
   justify-content: flex-start;
   align-items: baseline;
   flex-wrap: wrap;
-  gap: 5px;
+  gap: 6px;
   min-width: 0;
   font-family: var(--title);
   text-align: left;
@@ -47,11 +49,17 @@ header a {
 
 .title {
   font-size: var(--large);
+  font-weight: var(--bold);
+  letter-spacing: -0.01em;
 }
 
 .subtitle {
-  opacity: 0.65;
-  font-weight: var(--thin);
+  opacity: 0.85;
+  font-weight: var(--regular);
+}
+
+header:not([data-big]) .subtitle {
+  display: none;
 }
 
 .nav-toggle {
@@ -86,13 +94,17 @@ nav {
   justify-content: center;
   align-items: center;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 14px;
   font-family: var(--heading);
   text-transform: uppercase;
 }
 
 nav > a {
-  padding: 5px;
+  padding: 5px 6px;
+  font-size: 0.9rem;
+  font-weight: var(--semi-bold);
+  letter-spacing: 0.06em;
+  transition: color var(--transition);
 }
 
 nav > a:hover {
@@ -120,26 +132,31 @@ header[data-big] {
   justify-content: center;
   align-items: center;
   flex-direction: column;
-  padding: 100px 20px;
+  padding: 72px 24px;
   top: unset;
 }
 header[data-big] .home {
   flex-direction: column;
   flex-grow: 0;
+  gap: 14px;
 }
 header[data-big] .logo {
-  height: 80px;
+  height: 72px;
 }
 header[data-big] .title-text {
   flex-direction: column;
   align-items: center;
   text-align: center;
+  gap: 8px;
 }
 header[data-big] .title {
   font-size: var(--xxl);
+  letter-spacing: -0.02em;
 }
 header[data-big] .subtitle {
+  max-width: 680px;
   font-size: var(--large);
+  line-height: 1.45;
 }
 
 /*# sourceMappingURL=header.css.map */

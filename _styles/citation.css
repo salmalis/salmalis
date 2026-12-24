@@ -4,17 +4,26 @@
 
 .citation {
   display: flex;
-  margin: 20px 0;
+  margin: 16px 0;
+  border: 1px solid var(--light-gray);
   border-radius: var(--rounded);
   background: var(--background);
   overflow: hidden;
   box-shadow: var(--shadow);
+  transition: box-shadow var(--transition), border-color var(--transition);
+}
+
+.citation:hover {
+  border-color: var(--gray);
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.08);
 }
 
 .citation-image {
   position: relative;
-  width: 180px;
+  width: 190px;
   flex-shrink: 0;
+  background: var(--background-alt);
+  border-right: 1px solid var(--light-gray);
 }
 
 .citation-image img {
@@ -22,18 +31,17 @@
   inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: cover;
 }
 
 .citation-text {
   position: relative;
-  display: inline-flex;
-  flex-wrap: wrap;
-  gap: 10px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  gap: 8px;
   max-width: 100%;
-  height: min-content;
-  padding: 20px;
-  padding-left: 30px;
+  padding: 18px 46px 18px 22px;
   text-align: left;
   overflow-wrap: break-word;
   z-index: 0;
@@ -47,31 +55,41 @@
 }
 
 .citation-title {
-  font-weight: var(--semi-bold);
+  font-size: 1.02rem;
+  font-weight: var(--bold);
+  line-height: 1.4;
+}
+
+.citation-authors {
+  font-size: 0.94rem;
+  color: var(--dark-gray);
+}
+
+.citation-details {
+  font-size: 0.88rem;
+  color: var(--gray);
 }
 
 .citation-text > .icon {
   position: absolute;
-  top: 20px;
-  right: 20px;
+  top: 18px;
+  right: 18px;
   color: var(--light-gray);
-  opacity: 0.5;
-  font-size: 30px;
+  opacity: 0.8;
+  font-size: 20px;
   z-index: -1;
 }
 
-.citation-publisher {
-  text-transform: capitalize;
-}
-
 .citation-description {
-  color: var(--gray);
+  color: var(--dark-gray);
+  font-size: 0.94rem;
+  line-height: 1.55;
 }
 
 .citation-buttons {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 8px;
 }
 
 .citation-buttons .button {
@@ -81,7 +99,7 @@
 .citation-text > .tags {
   display: inline-flex;
   justify-content: flex-start;
-  margin: 0;
+  margin: 4px 0 0 0;
 }
 
 @container (max-width: 800px) {
@@ -90,7 +108,9 @@
   }
   .citation-image {
     width: unset;
-    height: 180px;
+    height: 190px;
+    border-right: none;
+    border-bottom: 1px solid var(--light-gray);
   }
 }
 
