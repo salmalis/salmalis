@@ -12,8 +12,8 @@
   date: '2026-11-30'
   link: https://doi.org/10.1177/03611981261506338
   type: paper
-  image: images/projects/cwgan-cracks.png
-  description: Introduces a four-stage hierarchical framework that transforms raw
+  image: images/lab/carousel-signs.png
+  description: Four-stage hierarchical framework that transforms raw
     pavement crack outputs into standardized vector representations using graph-based
     network analysis and distribution-based risk thresholds.
   tags:
@@ -259,7 +259,6 @@
   date: '2024-03-27'
   link: https://doi.org/10.1177/03611981241233282
   type: paper
-  image: images/lab/ladybug5plus.webp
   description: Applies deep neural networks and large-scale probe vehicle big data
     to accurately predict microscopic travel times and delays through highway construction
     work zones.

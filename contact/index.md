@@ -7,7 +7,7 @@ nav:
 
 # {% include icon.html icon="fa-regular fa-envelope" %}Contact
 
-The **SALMALIS Research Group** is located within the **School of Engineering, Faculty of Applied Science** at the **University of British Columbia's Okanagan campus** in Kelowna, British Columbia, Canada.
+SALMALIS is part of the **School of Engineering, Faculty of Applied Science** at **UBC Okanagan** in Kelowna, British Columbia, Canada.
 
 **Dr. Suliman Gargoum**, Assistant Professor  
 Office: **EME 3275** &nbsp;·&nbsp; Lab: **EME 2205**  
@@ -50,7 +50,7 @@ Office: **EME 3275** &nbsp;·&nbsp; Lab: **EME 2205**
 {%
   include figure.html
   image="images/lab/lidar-sensor.webp"
-  caption="SALMALIS Mobile LiDAR Sensing Platform"
+  caption="RIEGL VMY-1 Mobile Laser Scanning System"
 %}
 
 {% endcapture %}
@@ -59,9 +59,9 @@ Office: **EME 3275** &nbsp;·&nbsp; Lab: **EME 2205**
 
 {% include section.html %}
 
-## Prospective Graduate Students (MASc / PhD)
+## Prospective Graduate Students
 
-Dr. Suliman Gargoum is accepting applications for funded **MASc and PhD positions** in SALMALIS. Candidates should hold a BSc (or MSc for PhD applicants) in Civil/Transportation Engineering, Geomatics, Computer Science, Highway Design, or a closely related field, with interest or experience in one or more of the following areas:
+Dr. Gargoum accepts applications for funded **MASc and PhD positions**. Applicants should hold a BSc (or MSc for PhD) in civil/transportation engineering, geomatics, computer science, or a related field, with experience or interest in:
 
 - Transportation, road safety, and highway engineering
 - GIS and geospatial data analytics
@@ -69,7 +69,7 @@ Dr. Suliman Gargoum is accepting applications for funded **MASc and PhD position
 - Machine learning and deep learning (Python, PyTorch/TensorFlow)
 - Robotics, LiDAR point-cloud processing, and SLAM
 
-Interested applicants should complete the **Prospective Student Application Form** below. Due to the high volume of inquiries, only qualified candidates who are a strong fit will be contacted for an interview. Please refrain from sending excessive follow-up emails after submitting the form.
+Submit the application form below. Due to application volume, only shortlisted candidates will be contacted for an interview. Please avoid follow-up emails after submitting.
 
 {%
   include button.html

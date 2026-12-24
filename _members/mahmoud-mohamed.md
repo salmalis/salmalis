@@ -14,6 +14,6 @@ links:
   google-scholar: zJ-vQe0AAAAJ
 ---
 
-Mahmoud Mohamed is a PhD Student in Civil Engineering at the University of British Columbia's Okanagan campus (School of Engineering) and is also affiliated with Fayoum University.
+Mahmoud Mohamed is a PhD Student in Civil Engineering at UBC Okanagan, also affiliated with Fayoum University.
 
-His research spans geomatics engineering, 3D mobile LiDAR point-cloud classification, image processing, and machine learning for urban road environments. At SALMALIS, his work contributes to automated infrastructure mapping, including hierarchical graph-based frameworks for standardized pavement crack mapping and risk assessment.
+His research covers geomatics, 3D mobile LiDAR point-cloud classification, image processing, and machine learning for urban road environments, including hierarchical graph-based frameworks for standardized pavement crack mapping and risk assessment.

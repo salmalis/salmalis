@@ -7,7 +7,7 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-newspaper" %}News
 
-Updates from SALMALIS Lab, including recent journal publications, conference presentations, major research grants, national awards, and media coverage.
+Recent publications, conference presentations, grants, awards, and media coverage from SALMALIS Lab.
 
 {% include section.html %}
 

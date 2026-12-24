@@ -18,9 +18,9 @@ links:
   researchgate: Suliman-Gargoum-2
 ---
 
-Dr. Suliman A. Gargoum is an Assistant Professor of Civil Engineering at the University of British Columbia's Okanagan campus (School of Engineering) and the founding Director of the **Smart Analytics Lab for Modelling Advanced and Livable Infrastructure Systems (SALMALIS)**.
+Dr. Suliman A. Gargoum is an Assistant Professor of Civil Engineering at the University of British Columbia's Okanagan campus (School of Engineering) and Director of **SALMALIS**.
 
-His research focuses on infrastructure digitization, automated mobile LiDAR and imagery processing using AI and machine learning, high-definition (HD) mapping for connected and autonomous vehicles, advanced road safety analytics, and quantitative integration of reliability and resilience into roadway design.
+His work applies mobile LiDAR, computer vision, and reliability theory to automated road inspection, HD mapping for connected and autonomous vehicles, and geometric highway safety.
 
 ### Education & Background
 - **PhD & MSc**, Transportation Engineering, University of Alberta, Canada

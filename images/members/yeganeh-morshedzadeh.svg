@@ -1,18 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Yeganeh Morshedzadeh">
   <defs>
     <linearGradient id="bg-ym" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#002145"/>
-      <stop offset="100%" stop-color="#0055B7"/>
+      <stop offset="0%" stop-color="#0f2947"/>
+      <stop offset="100%" stop-color="#1e4976"/>
     </linearGradient>
   </defs>
   <rect width="400" height="400" fill="url(#bg-ym)"/>
-  <g stroke="#40B4E5" stroke-opacity="0.18" fill="none" stroke-width="2">
-    <circle cx="200" cy="200" r="115"/>
-    <circle cx="200" cy="200" r="150"/>
-    <circle cx="200" cy="200" r="185"/>
-    <line x1="0" y1="200" x2="400" y2="200"/>
-    <line x1="200" y1="0" x2="200" y2="400"/>
-  </g>
-  <circle cx="200" cy="200" r="96" fill="#002145" fill-opacity="0.55" stroke="#40B4E5" stroke-width="3"/>
-  <text x="200" y="220" text-anchor="middle" font-family="Barlow, Segoe UI, Arial, sans-serif" font-size="88" font-weight="600" letter-spacing="4" fill="#ffffff">YM</text>
+  <text x="200" y="224" text-anchor="middle" font-family="IBM Plex Sans, Segoe UI, Arial, sans-serif" font-size="112" font-weight="600" letter-spacing="2" fill="#e6f0fa">YM</text>
 </svg>

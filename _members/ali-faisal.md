@@ -15,6 +15,6 @@ links:
   linkedin: alifaysal
 ---
 
-Ali Faisal is a PhD Candidate in Civil Engineering at the University of British Columbia's Okanagan campus (School of Engineering) and a member of the SALMALIS Research Group. Prior to joining UBC, he worked as a research assistant for two years and earned his master's degree from the American University of Beirut.
+Ali Faisal is a PhD Candidate in Civil Engineering at UBC Okanagan. Before joining SALMALIS, he worked as a research assistant for two years and completed his master's degree at the American University of Beirut.
 
-His research focuses on modernizing pavement condition assessment by integrating cost-effective mobile LiDAR and computer vision to overcome index fragmentation. Key areas of his work include low-point-density LiDAR pothole detection and quantification, tile-based pavement rutting and roughness (IRI) evaluation, hierarchical crack mapping and risk assessment, and developing harmonized pavement condition frameworks across Canadian transportation agencies.
+His research develops low-cost pavement condition assessment methods using mobile LiDAR and computer vision, including pothole volume quantification, tile-based rutting and roughness (IRI) evaluation, graph-based crack risk mapping, and harmonized Canadian pavement condition indices.

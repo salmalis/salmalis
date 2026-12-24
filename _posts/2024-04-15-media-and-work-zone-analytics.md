@@ -9,7 +9,7 @@ tags:
   - lidar
 ---
 
-Spring 2024 brought exciting media coverage and new peer-reviewed milestones for SALMALIS Lab:
+Spring 2024 media interviews and journal publications from SALMALIS Lab:
 
 - **QR Calgary Radio (April 2024):** Dr. Suliman Gargoum joined *CONNECT with Sarah Crosbie* to discuss how road pavement conditions are rated across Canada.
 - **QR Calgary Radio (February 2024):** Live interview offering expert civil engineering commentary on the state and resilience of Canada's road infrastructure.

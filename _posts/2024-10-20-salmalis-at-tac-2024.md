@@ -8,8 +8,8 @@ tags:
   - lidar
 ---
 
-Members of the SALMALIS Research Group attended the **2024 Transportation Association of Canada (TAC) Conference and Exhibition**, sharing our latest research on generative AI for pavement crack dataset balancing, automated traffic sign monitoring, and remote sensing-based infrastructure management.
+SALMALIS researchers attended the **2024 Transportation Association of Canada (TAC) Conference and Exhibition** to present work on generative crack dataset balancing, traffic sign monitoring, and remote sensing-based infrastructure inspection.
 
-{% include figure.html image="images/lab/tac-2024.jpg" caption="SALMALIS Lab researchers at the 2024 TAC Conference & Exhibition." %}
+{% include figure.html image="images/lab/tac-2024.jpg" caption="Dr. Suliman Gargoum presenting WGAN-GP crack augmentation work at TAC 2024." %}
 
-We thank our research collaborators, funding partners (**NSERC**, **CFI**, **Mitacs**), and industry partners for supporting our work on smarter, safer Canadian road networks.
+Thanks to our funding and industry partners (**NSERC**, **CFI**, **Mitacs**, **Nektar3D**, **Ledcor Construction**, and **ATS Traffic**) for supporting this work.

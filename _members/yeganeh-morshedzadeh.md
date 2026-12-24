@@ -13,6 +13,6 @@ links:
   github: yegmor
 ---
 
-Yeganeh Morshedzadeh is a Master's Student (MASc in Civil Engineering) at the University of British Columbia's Okanagan campus (School of Engineering). She holds a bachelor's degree in Computer Engineering with a focus on Artificial Intelligence.
+Yeganeh Morshedzadeh is a Master's Student (MASc in Civil Engineering) at UBC Okanagan. She holds a bachelor's degree in Computer Engineering with a focus on Artificial Intelligence.
 
-Her research applies deep neural networks, big data analytics, and statistical modeling to transportation engineering challenges—most notably predicting microscopic travel times and modeling delays at highway construction work zones. Her broader interests include machine learning, natural language processing (NLP), and data-driven decision support.
+Her research applies deep neural networks, big data analytics, and statistical regression to predict microscopic travel times and model delays at highway construction work zones, alongside work in NLP.
