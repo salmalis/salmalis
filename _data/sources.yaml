@@ -1,23 +1,592 @@
-- id: doi:10.1371/journal.pcbi.1007128
+- id: doi:10.1177/03611981261506338
   type: paper
-  description: Lorem ipsum _dolor_ **sit amet**, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  date: 2020-12-4
-  image: https://journals.plos.org/ploscompbiol/article/figure/image?size=inline&id=info:doi/10.1371/journal.pcbi.1007128.g001&rev=2
-  buttons:
-    - type: manubot
-      link: https://greenelab.github.io/meta-review/
-    - type: source
-      text: Manuscript Source
-      link: https://github.com/greenelab/meta-review
-    - type: website
-      link: http://manubot.org/
+  title: A Hierarchical Framework for Standardized Pavement Crack Mapping and Risk Assessment
+  authors:
+    - Ali Faisal
+    - Mahmoud Mohamed
+    - Suliman A. Gargoum
+  publisher: "Transportation Research Record: Journal of the Transportation Research Board"
+  date: "2026-11-30"
+  link: https://doi.org/10.1177/03611981261506338
+  image: images/projects/cwgan-cracks.png
+  description: Introduces a four-stage hierarchical framework that transforms raw pavement crack outputs into standardized vector representations using graph-based network analysis and distribution-based risk thresholds.
   tags:
-    - open science
-    - collaboration
-  repo: greenelab/meta-review
+    - pavement
+    - computer-vision
+    - risk-assessment
 
-- id: doi:10.1016/j.csbj.2020.05.017
-  image: https://ars.els-cdn.com/content/image/1-s2.0-S2001037020302804-gr1.jpg
+- id: doi:10.1080/01431161.2026.2710369
+  type: paper
+  title: Trajectory-based traffic sign visibility profiling using mobile LiDAR and driver-based viewpoints
+  authors:
+    - Ahmed Khataan
+    - Suliman A. Gargoum
+  publisher: International Journal of Remote Sensing
+  date: "2026-07-30"
+  link: https://doi.org/10.1080/01431161.2026.2710369
+  image: images/projects/defect-detection.png
+  description: Profiles roadway traffic sign visibility and line-of-sight constraints dynamically along vehicle trajectories using mobile LiDAR point clouds and driver-based viewpoints.
+  tags:
+    - lidar
+    - traffic-signs
+    - road-safety
 
-- id: doi:10.7554/eLife.32822
-  image: https://iiif.elifesciences.org/lax:32822%2Felife-32822-fig8-v3.tif/full/863,/0/default.webp
+- id: doi:10.1016/j.aap.2026.108444
+  type: paper
+  title: "Evaluating the impact of vehicle automation on the safety of highway design: A 3D risk assessment approach using reliability theory"
+  authors:
+    - Youjia Liu
+    - Suliman A. Gargoum
+    - Tarek Sayed
+  publisher: Accident Analysis & Prevention
+  date: "2026-02-09"
+  link: https://doi.org/10.1016/j.aap.2026.108444
+  tags:
+    - autonomous-vehicles
+    - road-safety
+    - reliability
+
+- id: doi:10.1139/cjce-2025-0266
+  type: paper
+  title: "Pavement condition indices in Canada: survey of practices and a framework for harmonized measurement"
+  authors:
+    - Ali Faisal
+    - Suliman A. Gargoum
+  publisher: Canadian Journal of Civil Engineering
+  date: "2026-01-01"
+  link: https://doi.org/10.1139/cjce-2025-0266
+  tags:
+    - pavement
+    - infrastructure-management
+
+- id: doi:10.1139/cjce-2025-0314
+  type: paper
+  title: Investigating low-cost rutting assessments using low-density mobile LiDAR data
+  authors:
+    - Ali Faisal
+    - Suliman A. Gargoum
+  publisher: Canadian Journal of Civil Engineering
+  date: "2026-01-01"
+  link: https://doi.org/10.1139/cjce-2025-0314
+  tags:
+    - lidar
+    - pavement
+
+- id: doi:10.1109/tits.2025.3597944
+  type: paper
+  title: Conditional Pavement Crack Data Generation for Selective Data Augmentation Using GANs
+  authors:
+    - Afshin Shahrestani
+    - Ali Faisal
+    - Suliman A. Gargoum
+  publisher: IEEE Transactions on Intelligent Transportation Systems
+  date: "2025-08-29"
+  link: https://doi.org/10.1109/tits.2025.3597944
+  image: images/projects/cwgan-cracks.png
+  description: Proposes conditional generative adversarial networks (C-WGAN-GP) for selective synthetic pavement crack image generation, mitigating class imbalance and improving downstream defect detection accuracy.
+  tags:
+    - deep-learning
+    - gans
+    - pavement
+
+- id: doi:10.1177/03611981251338725
+  type: paper
+  title: Understanding the Effects of Point Cloud Density on Automated Traffic Sign Change Detection Using Lidar Technology
+  authors:
+    - Ahmed Khataan
+    - Suliman A. Gargoum
+  publisher: "Transportation Research Record: Journal of the Transportation Research Board"
+  date: "2025-07-04"
+  link: https://doi.org/10.1177/03611981251338725
+  tags:
+    - lidar
+    - traffic-signs
+    - machine-learning
+
+- id: doi:10.1061/jpeodx.pveng-1573
+  type: paper
+  title: Tile-Based Pavement Rutting and Roughness Evaluation Using Mobile LiDAR Data
+  authors:
+    - Ali Faisal
+    - Suliman A. Gargoum
+  publisher: "Journal of Transportation Engineering, Part B: Pavements"
+  date: "2025-06-13"
+  link: https://doi.org/10.1061/jpeodx.pveng-1573
+  tags:
+    - lidar
+    - pavement
+
+- id: doi:10.1016/j.autcon.2025.106006
+  type: paper
+  title: Cost-effective LiDAR for pothole detection and quantification using a low-point-density approach
+  authors:
+    - Ali Faisal
+    - Suliman A. Gargoum
+  publisher: Automation in Construction
+  date: "2025-02-07"
+  link: https://doi.org/10.1016/j.autcon.2025.106006
+  image: images/projects/lidar-segmentation.jpg
+  description: Develops a curvature-based algorithm optimized for low-cost, low-density mobile LiDAR sensors to reliably detect potholes and quantify depth, volume, and boundary geometry.
+  tags:
+    - lidar
+    - pavement
+    - low-cost-sensing
+
+- id: doi:10.1139/cjce-2024-0137
+  type: paper
+  title: "Transformer-Based Model for Predicting Trajectories in Autonomous Vehicle-Pedestrian Conflicts: A Proactive Approach to Road Safety"
+  authors:
+    - Maged Shoman
+    - Tarek Sayed
+    - Suliman A. Gargoum
+  publisher: Canadian Journal of Civil Engineering
+  date: "2024-12-17"
+  link: https://doi.org/10.1139/cjce-2024-0137
+  tags:
+    - autonomous-vehicles
+    - road-safety
+    - deep-learning
+
+- type: article
+  title: Pavement Crack Image Generation and Data Balancing Using Deep Adversarial Generative Networks
+  authors:
+    - Afshin Shahrestani
+    - Ali Faisal
+    - Suliman A. Gargoum
+  publisher: Transportation Association of Canada (TAC) Conference and Exhibition
+  date: "2024-09-22"
+  tags:
+    - gans
+    - pavement
+    - conference
+
+- id: doi:10.1080/01431161.2024.2365813
+  type: paper
+  title: Automated traffic sign change detection using low-cost LiDAR scans and unsupervised machine learning
+  authors:
+    - Ahmed Khataan
+    - Suliman A. Gargoum
+  publisher: International Journal of Remote Sensing
+  date: "2024-06-24"
+  link: https://doi.org/10.1080/01431161.2024.2365813
+  tags:
+    - lidar
+    - traffic-signs
+    - machine-learning
+
+- id: doi:10.1061/jtepbs.teeng-8097
+  type: paper
+  title: "Autonomous Vehicle–Pedestrian Interaction Modeling Platform: A Case Study in Four Major Cities"
+  authors:
+    - Maged Shoman
+    - Gabriel Lanzaro
+    - Tarek Sayed
+    - Suliman A. Gargoum
+  publisher: "Journal of Transportation Engineering, Part A: Systems"
+  date: "2024-06-18"
+  link: https://doi.org/10.1061/jtepbs.teeng-8097
+  tags:
+    - autonomous-vehicles
+    - road-safety
+
+- id: doi:10.3390/a17050202
+  type: paper
+  title: "Enforcing Traffic Safety: A Deep Learning Approach for Detecting Motorcyclists' Helmet Violations Using YOLOv8 and Deep Convolutional Generative Adversarial Network-Generated Images"
+  authors:
+    - Maged Shoman
+    - Tarek Ghoul
+    - Gabriel Lanzaro
+    - Tala Alsharif
+    - Suliman A. Gargoum
+    - Tarek Sayed
+  publisher: Algorithms
+  date: "2024-05-10"
+  link: https://doi.org/10.3390/a17050202
+  tags:
+    - deep-learning
+    - road-safety
+    - computer-vision
+
+- id: doi:10.1177/03611981241233282
+  type: paper
+  title: Using Deep Neural Networks and Big Data to Predict Microscopic Travel Time in Work Zones
+  authors:
+    - Yeganeh Morshedzadeh
+    - Suliman A. Gargoum
+    - Ali Soliman Gargoum
+  publisher: "Transportation Research Record: Journal of the Transportation Research Board"
+  date: "2024-03-27"
+  link: https://doi.org/10.1177/03611981241233282
+  image: images/lab/ladybug5plus.webp
+  description: Applies deep neural networks and large-scale probe vehicle big data to accurately predict microscopic travel times and delays through highway construction work zones.
+  tags:
+    - deep-learning
+    - big-data
+    - work-zones
+
+- type: article
+  title: Automated Assessment of Pavement Rutting Using Mobile LiDAR Data
+  authors:
+    - Ali Faisal
+    - Suliman A. Gargoum
+  publisher: Transportation Association of Canada (TAC) Conference and Exhibition
+  date: "2023-09-24"
+  link: https://trid.trb.org/View/2301594
+  tags:
+    - lidar
+    - pavement
+    - conference
+
+- type: article
+  title: Microscopic Analysis of Work Zone Delay Using Big Data and Logistic Regression
+  authors:
+    - Yeganeh Morshedzadeh
+    - Suliman A. Gargoum
+  publisher: Transportation Association of Canada (TAC) Conference and Exhibition
+  date: "2023-09-24"
+  link: https://www.tac-atc.ca/en/knowledge-centre/technical-resources-search/conference-papers/microscopic-analysis-of-work-zone-delay-using-big-data-and-logistic-regression/
+  tags:
+    - big-data
+    - work-zones
+    - conference
+
+- id: doi:10.1177/03611981231178814
+  type: paper
+  title: Automatically Refining Degraded and Occluded Lane Marking Information to Enhance the Quality of High Definition Maps for Autonomous Vehicles
+  authors:
+    - Sara Gargoum
+    - Suliman A. Gargoum
+  publisher: "Transportation Research Record: Journal of the Transportation Research Board"
+  date: "2023-07-03"
+  link: https://doi.org/10.1177/03611981231178814
+  tags:
+    - hd-maps
+    - autonomous-vehicles
+    - lidar
+
+- id: doi:10.1080/10106049.2022.2102218
+  type: paper
+  title: Improvement of 3D LiDAR point cloud classification of urban road environment based on random forest classifier
+  authors:
+    - Mahmoud Mohamed
+    - Salem Morsy
+    - Adel H. El-Shazly
+  publisher: Geocarto International
+  date: "2022-07-21"
+  link: https://doi.org/10.1080/10106049.2022.2102218
+  tags:
+    - lidar
+    - point-clouds
+    - machine-learning
+
+- id: doi:10.1061/(asce)is.1943-555x.0000673
+  type: paper
+  title: "Aggregate Spatial Analysis of Design Reliability to Sight Distance Requirements: Assessing Reliability of Transportation Infrastructure on a Network Level"
+  authors:
+    - Suliman A. Gargoum
+    - Amr Shalkamy
+    - Karim El-Basyouny
+  publisher: Journal of Infrastructure Systems
+  date: "2022-02-04"
+  link: https://doi.org/10.1061/(asce)is.1943-555x.0000673
+  tags:
+    - reliability
+    - road-safety
+    - geospatial
+
+- id: doi:10.3390/infrastructures7010007
+  type: paper
+  title: "Enriching Roadside Safety Assessments Using LiDAR Technology: Disaggregate Collision-Level Data Fusion and Analysis"
+  authors:
+    - Suliman A. Gargoum
+    - Lloyd Karsten
+    - Karim El-Basyouny
+    - Xinyu Chen
+  publisher: Infrastructures
+  date: "2022-01-04"
+  link: https://doi.org/10.3390/infrastructures7010007
+  tags:
+    - lidar
+    - road-safety
+
+- id: doi:10.1139/cjce-2020-0193
+  type: paper
+  title: Impacts of point cloud density reductions on extracting road geometric features from mobile LiDAR data
+  authors:
+    - Suliman A. Gargoum
+    - Karim El-Basyouny
+  publisher: Canadian Journal of Civil Engineering
+  date: "2021-09-27"
+  link: https://doi.org/10.1139/cjce-2020-0193
+  tags:
+    - lidar
+    - highway-geometry
+
+- id: doi:10.1061/(asce)is.1943-555x.0000618
+  type: paper
+  title: Automated Framework to Audit Traffic Signs Using Remote Sensing Data
+  authors:
+    - Lloyd Karsten
+    - Suliman A. Gargoum
+    - Mohamed Saleh
+    - Karim El-Basyouny
+  publisher: Journal of Infrastructure Systems
+  date: "2021-04-30"
+  link: https://doi.org/10.1061/(asce)is.1943-555x.0000618
+  tags:
+    - lidar
+    - traffic-signs
+
+- id: doi:10.1016/j.aap.2021.106009
+  type: paper
+  title: "Towards a more inclusive and safe design of horizontal curves: Exploring the association between curve features, reliability measures, and safety"
+  authors:
+    - Amr Shalkamy
+    - Suliman A. Gargoum
+    - Karim El-Basyouny
+  publisher: Accident Analysis & Prevention
+  date: "2021-02-10"
+  link: https://doi.org/10.1016/j.aap.2021.106009
+  tags:
+    - road-safety
+    - reliability
+
+- id: doi:10.1016/j.autcon.2021.103579
+  type: paper
+  title: "Virtual assessment of sight distance limitations using LiDAR technology: Automated obstruction detection and classification"
+  authors:
+    - Suliman A. Gargoum
+    - Lloyd Karsten
+  publisher: Automation in Construction
+  date: "2021-02-06"
+  link: https://doi.org/10.1016/j.autcon.2021.103579
+  tags:
+    - lidar
+    - sight-distance
+    - road-safety
+
+- id: doi:10.1016/j.jth.2021.101019
+  type: paper
+  title: Limiting mobility during COVID-19, when and to what level? An international comparative study using change point analysis
+  authors:
+    - Suliman A. Gargoum
+    - Ali Soliman Gargoum
+  publisher: Journal of Transport & Health
+  date: "2021-02-03"
+  link: https://doi.org/10.1016/j.jth.2021.101019
+  tags:
+    - statistics
+    - mobility
+
+- id: doi:10.1080/01431161.2020.1771792
+  type: paper
+  title: A framework to detect horizontal curves and assess their geometric properties from remotely sensed point clouds
+  authors:
+    - Amr Shalkamy
+    - Lloyd Karsten
+    - Suliman A. Gargoum
+    - Karim El-Basyouny
+  publisher: International Journal of Remote Sensing
+  date: "2020-08-26"
+  link: https://doi.org/10.1080/01431161.2020.1771792
+  tags:
+    - lidar
+    - highway-geometry
+
+- id: doi:10.1016/j.aap.2019.105395
+  type: paper
+  title: Analyzing the ability of crash-prone highways to handle stochastically modelled driver demand for stopping sight distance
+  authors:
+    - Suliman A. Gargoum
+    - Karim El-Basyouny
+  publisher: Accident Analysis & Prevention
+  date: "2019-12-23"
+  link: https://doi.org/10.1016/j.aap.2019.105395
+  tags:
+    - road-safety
+    - sight-distance
+    - reliability
+
+- id: doi:10.1080/15481603.2019.1581475
+  type: paper
+  title: "A literature synthesis of LiDAR applications in transportation: feature extraction and geometric assessments of highways"
+  authors:
+    - Suliman A. Gargoum
+    - Karim El-Basyouny
+  publisher: GIScience & Remote Sensing
+  date: "2019-02-27"
+  link: https://doi.org/10.1080/15481603.2019.1581475
+  tags:
+    - lidar
+    - review
+
+- id: doi:10.1177/0361198118822295
+  type: paper
+  title: "Effects of LiDAR Point Density on Extraction of Traffic Signs: A Sensitivity Study"
+  authors:
+    - Suliman A. Gargoum
+    - Karim El-Basyouny
+  publisher: "Transportation Research Record: Journal of the Transportation Research Board"
+  date: "2019-01-01"
+  link: https://doi.org/10.1177/0361198118822295
+  tags:
+    - lidar
+    - traffic-signs
+
+- id: doi:10.1016/j.autcon.2018.08.015
+  type: paper
+  title: Automated assessment of vertical clearance on highways scanned using mobile LiDAR technology
+  authors:
+    - Suliman A. Gargoum
+    - Lloyd Karsten
+    - Karim El-Basyouny
+    - James C. Koch
+  publisher: Automation in Construction
+  date: "2018-09-04"
+  link: https://doi.org/10.1016/j.autcon.2018.08.015
+  tags:
+    - lidar
+    - highway-geometry
+
+- id: doi:10.1177/0361198118787657
+  type: paper
+  title: A Voxel-Based Method for Automated Detection and Mapping of Light Poles on Rural Highways using LiDAR Data
+  authors:
+    - Suliman A. Gargoum
+    - James C. Koch
+    - Karim El-Basyouny
+  publisher: "Transportation Research Record: Journal of the Transportation Research Board"
+  date: "2018-07-24"
+  link: https://doi.org/10.1177/0361198118787657
+  tags:
+    - lidar
+    - point-clouds
+
+- id: doi:10.1061/(asce)cp.1943-5487.0000753
+  type: paper
+  title: Assessing Stopping and Passing Sight Distance on Highways Using Mobile LiDAR Data
+  authors:
+    - Suliman A. Gargoum
+    - Karim El-Basyouny
+    - Joseph Sabbagh
+  publisher: Journal of Computing in Civil Engineering
+  date: "2018-05-09"
+  link: https://doi.org/10.1061/(asce)cp.1943-5487.0000753
+  tags:
+    - lidar
+    - sight-distance
+
+- id: doi:10.1177/0361198118758685
+  type: paper
+  title: Automated Extraction of Horizontal Curve Attributes using LiDAR Data
+  authors:
+    - Suliman A. Gargoum
+    - Karim El-Basyouny
+    - Joseph Sabbagh
+  publisher: "Transportation Research Record: Journal of the Transportation Research Board"
+  date: "2018-05-07"
+  link: https://doi.org/10.1177/0361198118758685
+  tags:
+    - lidar
+    - highway-geometry
+
+- id: doi:10.1109/tits.2017.2784623
+  type: paper
+  title: A Fully Automated Approach to Extract and Assess Road Cross Sections From Mobile LiDAR Data
+  authors:
+    - Suliman A. Gargoum
+    - Karim El-Basyouny
+    - Kenneth L. Froese
+    - Amanda Gadowski
+  publisher: IEEE Transactions on Intelligent Transportation Systems
+  date: "2018-04-25"
+  link: https://doi.org/10.1109/tits.2017.2784623
+  tags:
+    - lidar
+    - highway-geometry
+
+- id: doi:10.1139/cjce-2017-0620
+  type: paper
+  title: Feasibility of extracting highway vertical profiles from LiDAR data
+  authors:
+    - Suliman A. Gargoum
+    - Karim El-Basyouny
+    - Amr Shalkamy
+    - Maged Gouda
+  publisher: Canadian Journal of Civil Engineering
+  date: "2018-02-26"
+  link: https://doi.org/10.1139/cjce-2017-0620
+  tags:
+    - lidar
+    - highway-geometry
+
+- id: doi:10.1016/j.aap.2018.01.001
+  type: paper
+  title: "Available sight distance on existing highways: Meeting stopping sight distance requirements of an aging population"
+  authors:
+    - Suliman A. Gargoum
+    - Mostafa H. Tawfeek
+    - Karim El-Basyouny
+    - James C. Koch
+  publisher: Accident Analysis & Prevention
+  date: "2018-01-05"
+  link: https://doi.org/10.1016/j.aap.2018.01.001
+  tags:
+    - road-safety
+    - sight-distance
+
+- id: doi:10.1109/ictis.2017.8047822
+  type: paper
+  title: "Automated extraction of road features using LiDAR data: A review of LiDAR applications in transportation"
+  authors:
+    - Suliman A. Gargoum
+    - Karim El-Basyouny
+  publisher: International Conference on Transportation Information and Safety (ICTIS)
+  date: "2017-08-01"
+  link: https://doi.org/10.1109/ictis.2017.8047822
+  tags:
+    - lidar
+    - review
+    - conference
+
+- id: doi:10.3141/2643-01
+  type: paper
+  title: Automated Highway Sign Extraction Using Lidar Data
+  authors:
+    - Suliman A. Gargoum
+    - Karim El-Basyouny
+    - Joseph Sabbagh
+    - Kenneth L. Froese
+  publisher: "Transportation Research Record: Journal of the Transportation Research Board"
+  date: "2017-01-01"
+  link: https://doi.org/10.3141/2643-01
+  tags:
+    - lidar
+    - traffic-signs
+
+- id: doi:10.1016/j.aap.2016.07.001
+  type: paper
+  title: "Towards setting credible speed limits: Identifying factors that affect driver compliance on urban roads"
+  authors:
+    - Suliman A. Gargoum
+    - Karim El-Basyouny
+    - Amy Miyoung Kim
+  publisher: Accident Analysis & Prevention
+  date: "2016-07-18"
+  link: https://doi.org/10.1016/j.aap.2016.07.001
+  tags:
+    - road-safety
+    - speed-management
+
+- id: doi:10.1016/j.aap.2016.04.029
+  type: paper
+  title: "Exploring the association between speed and safety: A path analysis approach"
+  authors:
+    - Suliman A. Gargoum
+    - Karim El-Basyouny
+  publisher: Accident Analysis & Prevention
+  date: "2016-05-07"
+  link: https://doi.org/10.1016/j.aap.2016.04.029
+  tags:
+    - road-safety
+    - speed-management

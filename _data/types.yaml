@@ -10,9 +10,17 @@ postdoc:
   icon: fa-solid fa-glasses
   description: Postdoctoral Researcher
 
+phd-candidate:
+  icon: fa-solid fa-graduation-cap
+  description: PhD Candidate
+
 phd:
   icon: fa-solid fa-graduation-cap
   description: PhD Student
+
+masters:
+  icon: fa-solid fa-user-graduate
+  description: Master's Student
 
 undergrad:
   icon: fa-solid fa-user-graduate
@@ -119,6 +127,12 @@ linkedin:
   text: LinkedIn
   tooltip: LinkedIn
   link: https://www.linkedin.com/in/$VALUE
+
+researchgate:
+  icon: fa-brands fa-researchgate
+  text: ResearchGate
+  tooltip: ResearchGate
+  link: https://www.researchgate.net/profile/$VALUE
 
 # alerts
 

@@ -1,47 +1,74 @@
-- title: Cool Dataset
-  subtitle: a subtitle
+- title: Automated Low-Cost Road Asset Change Detection
+  subtitle: NSERC Alliance & Mitacs · 2022 – 2026
   group: featured
-  image: images/photo.jpg
-  link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  repo: greenelab/lab-website-template
+  image: images/projects/defect-detection.png
+  link: https://www.nserc-crsng.gc.ca/ase-oro/Details-Detailles_eng.asp?id=576485-2022
+  description: Develops unsupervised machine learning and deep object-detection pipelines using low-cost mobile LiDAR and imagery to automatically detect, track, and profile changes in highway traffic signs and roadside assets.
   tags:
-    - resource
+    - lidar
+    - ai
+    - road-assets
+    - funded-grant
 
-- title: Cool Package
-  subtitle: a subtitle
+- title: Modernizing Pavement Condition Assessment
+  subtitle: Mobile LiDAR & Computer Vision · 2022 – Present
   group: featured
-  image: images/photo.jpg
-  link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  repo: greenelab/lab-website-template
+  image: images/projects/lidar-segmentation.jpg
+  link: research/?search=pavement
+  description: Integrates low-point-density mobile LiDAR and computer vision for pothole quantification, tile-based rutting and roughness (IRI) evaluation, standardized crack risk mapping, and harmonized Canadian pavement condition indices.
   tags:
-    - resource
+    - lidar
+    - pavement
+    - computer-vision
 
-- title: Cool Tutorial
-  subtitle: a subtitle
-  image: images/photo.jpg
-  link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  repo: greenelab/lab-website-template
+- title: Selective Pavement Crack Data Augmentation
+  subtitle: Generative Adversarial Networks · 2023 – 2025
+  group: featured
+  image: images/projects/cwgan-cracks.png
+  link: https://doi.org/10.1109/tits.2025.3597944
+  description: Employs DCGAN, WGAN, WGAN-GP, and conditional WGAN-GP architectures to generate targeted synthetic pavement crack imagery, balancing rare defect classes and improving robustness of deep detection models.
   tags:
-    - resource
-    - publication
+    - deep-learning
+    - pavement
+    - computer-vision
 
-- title: Cool Web App
-  subtitle: a subtitle
-  image: images/photo.jpg
-  link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  repo: greenelab/lab-website-template
+- title: Reliability & Resiliency in Roadway Design
+  subtitle: NSERC Discovery Grant · 2022 – 2026
+  group: featured
+  image: images/lab/eme-building.png
+  link: https://www.nserc-crsng.gc.ca/ase-oro/Details-Detailles_eng.asp?id=RGPIN-2022-03201
+  description: Advances quantitative integration of reliability theory, AI-aided vulnerability assessment, and stochastic uncertainty modeling into geometric highway design for safer and climate-resilient transportation networks.
   tags:
-    - software
+    - road-safety
+    - resilience
+    - funded-grant
 
-- title: Cool Web Server
-  subtitle: a subtitle
-  image: images/photo.jpg
-  link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  repo: greenelab/lab-website-template
+- title: 3D Point Cloud Road Segmentation & HD Mapping
+  subtitle: CFI JELF Infrastructure · SALMALIS Lab
+  image: images/lab/lidar-sensor.webp
+  link: https://www.innovation.ca/projects-results/funded-projects-dashboard
+  description: Supported by the Canada Foundation for Innovation (JELF), this platform equips SALMALIS with high-resolution mobile laser scanning systems to build 3D digital twins and semantic road segmentation pipelines.
   tags:
-    - software
+    - lidar
+    - hd-maps
+    - funded-grant
+
+- title: Work Zone Delay Modelling with Big Data & AI
+  subtitle: Mitacs Accelerate · 2023 – 2024
+  image: images/lab/ladybug5plus.webp
+  link: https://www.mitacs.ca/our-projects/work-zone-delay-modelling-using-big-data-and-machine-learning/
+  description: Combines large-scale probe-vehicle big data, statistical regression, and deep neural networks to predict microscopic travel times and quantify delays through highway construction work zones.
+  tags:
+    - deep-learning
+    - big-data
+    - road-safety
+
+- title: Proactive AV–Pedestrian Safety Analytics
+  subtitle: UBC Collaborative Research · 2024 – 2026
+  image: images/lab/carousel-signs.png
+  link: https://doi.org/10.1139/cjce-2024-0137
+  description: Develops transformer-based trajectory prediction models and 3D reliability risk frameworks to evaluate how autonomous vehicles interact with pedestrians and complex highway geometries.
+  tags:
+    - road-safety
+    - autonomous-vehicles
+    - ai
