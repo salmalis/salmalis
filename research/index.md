@@ -5,16 +5,28 @@ nav:
   tooltip: Published works
 ---
 
-# {% include icon.html icon="fa-solid fa-microscope" %}Research
+# Research
 
-SALMALIS studies four connected areas of transportation infrastructure:
+Peer-reviewed publications from SALMALIS across transportation engineering, remote sensing, computer vision, and reliability theory. Citation metrics are maintained on Dr. Gargoum's [Google Scholar profile](https://scholar.google.com/citations?user=O_ugkTUAAAAJ).
 
-1. **LiDAR & Imagery Automation** — Extracting pavement distresses, traffic signs, lane markings, and 3D roadside assets from mobile point clouds and spherical cameras.
-2. **Reliability-Based Roadway Design** — Applying reliability theory and stochastic simulation to stopping/passing sight distance, horizontal curves, and automated-vehicle readiness.
-3. **Network-Level Spatial Analytics** — Harmonizing pavement condition indices and mapping corridor-scale vulnerability and maintenance priorities.
-4. **Work-Zone & Speed Safety Modelling** — Using probe-vehicle big data, neural networks, and statistical models to forecast travel times, delays, and speed compliance.
-
-Citation metrics are maintained on Dr. Gargoum's [Google Scholar profile](https://scholar.google.com/citations?user=O_ugkTUAAAAJ).
+<div class="salmalis-themes">
+  <div class="salmalis-theme-cell">
+    <h3>LiDAR &amp; Imagery Automation</h3>
+    <p>Extracting pavement distresses, traffic signs, lane markings, and 3D roadside assets from mobile point clouds and spherical cameras.</p>
+  </div>
+  <div class="salmalis-theme-cell">
+    <h3>Reliability-Based Roadway Design</h3>
+    <p>Applying reliability theory and stochastic simulation to stopping and passing sight distance, horizontal curves, and automated-vehicle readiness.</p>
+  </div>
+  <div class="salmalis-theme-cell">
+    <h3>Network-Level Spatial Analytics</h3>
+    <p>Harmonizing pavement condition indices and mapping corridor-scale vulnerability and maintenance priorities.</p>
+  </div>
+  <div class="salmalis-theme-cell">
+    <h3>Work-Zone &amp; Speed Safety Modelling</h3>
+    <p>Using probe-vehicle big data, neural networks, and statistical models to forecast travel times, delays, and speed compliance.</p>
+  </div>
+</div>
 
 {% include section.html %}
 

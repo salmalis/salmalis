@@ -1,26 +1,26 @@
 ---
 ---
 
-$logo-big: 72px;
-$logo: 38px;
-$big-padding: 72px;
-$collapse: 700px;
-$sticky: true;
+$page: 1120px;
+$collapse: 720px;
 
-header {
+header.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--background);
+  border-bottom: 1px solid var(--hairline);
+  transition: background var(--transition), border-color var(--transition);
+}
+
+.site-header-inner {
   display: flex;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-  gap: 20px;
-  padding: 16px 24px;
-  box-shadow: var(--shadow);
-
-  @if $sticky {
-    position: sticky !important;
-    top: 0;
-    z-index: 10 !important;
-  }
+  gap: 16px;
+  min-height: 60px;
+  padding: 12px max(24px, calc((100% - $page) / 2));
 }
 
 header a {
@@ -29,60 +29,59 @@ header a {
 }
 
 .home {
-  display: flex;
-  justify-content: flex-start;
+  display: inline-flex;
   align-items: center;
-  gap: 12px;
-  flex-basis: 0;
-  flex-grow: 1;
-  max-width: 100%;
-}
-
-.logo {
-  height: $logo;
+  gap: 10px;
   flex-shrink: 0;
 }
 
-.logo > * {
-  height: 100%;
-  width: auto;
+.logo {
+  display: inline-flex;
+  align-items: center;
+  height: 26px;
+  width: 26px;
+  color: var(--text);
+}
+
+.logo > svg,
+.logo > img {
+  height: 26px;
+  width: 26px;
 }
 
 .title-text {
-  display: flex;
-  justify-content: flex-start;
+  display: inline-flex;
   align-items: baseline;
-  flex-wrap: wrap;
-  gap: 6px;
-  min-width: 0;
+  gap: 8px;
   font-family: var(--title);
-  text-align: left;
 }
 
 .title {
-  font-size: var(--large);
+  font-size: 16px;
   font-weight: var(--bold);
   letter-spacing: -0.01em;
+  color: var(--text);
 }
 
 .subtitle {
-  opacity: 0.85;
+  font-size: 13px;
   font-weight: var(--regular);
-}
-
-header:not([data-big]) .subtitle {
-  display: none;
+  color: var(--text-muted);
 }
 
 .nav-toggle {
   display: none;
   position: relative;
-  width: 30px;
-  height: 30px;
+  width: 32px;
+  height: 32px;
   margin: 0;
+  padding: 0;
+  border: 1px solid var(--hairline-strong);
+  border-radius: 6px;
+  background: var(--surface);
   color: var(--text);
   appearance: none;
-  transition: background var(--transition);
+  cursor: pointer;
 }
 
 .nav-toggle:after {
@@ -91,7 +90,7 @@ header:not([data-big]) .subtitle {
   left: 50%;
   top: 50%;
   color: var(--text);
-  font-size: 15px;
+  font-size: 13px;
   font-family: "Font Awesome 6 Free";
   font-weight: 900;
   transform: translate(-50%, -50%);
@@ -103,81 +102,54 @@ header:not([data-big]) .subtitle {
 
 nav {
   display: flex;
-  justify-content: center;
   align-items: center;
   flex-wrap: wrap;
-  gap: 14px;
+  gap: 4px;
   font-family: var(--heading);
-  text-transform: uppercase;
 }
 
 nav > a {
-  padding: 5px 6px;
-  font-size: 0.9rem;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 14px;
   font-weight: var(--semi-bold);
-  letter-spacing: 0.06em;
-  transition: color var(--transition);
+  color: var(--text-secondary);
+  letter-spacing: 0;
+  transition: color var(--transition), background var(--transition);
 }
 
 nav > a:hover {
-  color: var(--primary);
+  color: var(--text);
+  background: var(--hairline);
 }
 
-header:not([data-big]) {
-  @media (max-width: $collapse) {
-    justify-content: flex-end;
-
-    .nav-toggle {
-      display: flex;
-    }
-
-    .nav-toggle:not(:checked) + nav {
-      display: none;
-    }
-
-    nav {
-      align-items: flex-end;
-      flex-direction: column;
-      width: 100%;
-    }
-  }
+nav > a[aria-current="page"] {
+  color: var(--text);
+  background: var(--raised);
 }
 
-header[data-big] {
-  justify-content: center;
-  align-items: center;
-  flex-direction: column;
-  padding: $big-padding 24px;
-
-  @if $sticky {
-    top: unset;
-  }
-
-  .home {
-    flex-direction: column;
-    flex-grow: 0;
-    gap: 14px;
-  }
-
-  .logo {
-    height: $logo-big;
-  }
-
-  .title-text {
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    gap: 8px;
-  }
-
-  .title {
-    font-size: var(--xxl);
-    letter-spacing: -0.02em;
-  }
-
+@media (max-width: $collapse) {
   .subtitle {
-    max-width: 680px;
-    font-size: var(--large);
-    line-height: 1.45;
+    display: none;
+  }
+
+  .nav-toggle {
+    display: flex;
+  }
+
+  .nav-toggle:not(:checked) + nav {
+    display: none;
+  }
+
+  nav {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    padding-top: 8px;
+    border-top: 1px solid var(--hairline);
+  }
+
+  nav > a {
+    padding: 8px 10px;
   }
 }

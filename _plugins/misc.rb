@@ -39,11 +39,11 @@ module Jekyll
 
     # from css text, find font family definitions and construct google font url
     def google_fonts(css)
-      names = regex_scan(css, '--\S*:\s*"(.*)",?.*;', false, true).sort.uniq
+      names = regex_scan(css, '--\S*:\s*"([^",]+)"', false, true).sort.uniq
       weights = regex_scan(css, '--\S*:\s(\d{3});', false, true).sort.uniq
-      url = "https://fonts.googleapis.com/css2?display=swap&"
+      url = "https://fonts.googleapis.com/css2?display=swap"
       for name in names do
-        name.sub!" ", "+"
+        name.gsub!(" ", "+")
         url += "&family=#{name}:ital,wght@"
         for ital in [0, 1] do
           for weight in weights do

@@ -1,60 +1,106 @@
 ---
 ---
 
-// colors
 [data-dark="false"] {
+  --bg: #f7f6f2;
+  --background: #f7f6f2;
+  --background-alt: #efede7;
+  --surface: #ffffff;
+  --raised: #eceae3;
+  --hairline: rgba(17, 22, 29, 0.09);
+  --hairline-strong: rgba(17, 22, 29, 0.16);
   --primary: #0055B7;
+  --primary-hover: #004494;
   --secondary: #002145;
-  --text: #111827;
-  --background: #ffffff;
-  --background-alt: #f6f8fa;
-  --light-gray: #e2e8f0;
-  --gray: #64748b;
-  --dark-gray: #334155;
-  --overlay: rgba(15, 23, 42, 0.08);
-  --tag-bg: #edf4fc;
-  --tag-text: #003a70;
-  --tag-border: #cfe0f5;
+  --text: #11161d;
+  --text-secondary: #434c58;
+  --text-muted: #5f6977;
+  --light-gray: rgba(17, 22, 29, 0.10);
+  --gray: #5f6977;
+  --dark-gray: #434c58;
+  --overlay: rgba(17, 22, 29, 0.06);
+  --tag-bg: rgba(17, 22, 29, 0.045);
+  --tag-text: #434c58;
+  --tag-border: rgba(17, 22, 29, 0.10);
+  --btn-primary-bg: #11161d;
+  --btn-primary-fg: #f7f6f2;
+  --btn-primary-hover: #242d3b;
+  --selection-bg: rgba(0, 85, 183, 0.16);
 }
+
 [data-dark="true"] {
-  --primary: #58b4e8;
+  --bg: #0b0e14;
+  --background: #0b0e14;
+  --background-alt: #0f141e;
+  --surface: #121721;
+  --raised: #1a2130;
+  --hairline: rgba(238, 242, 247, 0.10);
+  --hairline-strong: rgba(238, 242, 247, 0.18);
+  --primary: #5eb5f0;
+  --primary-hover: #83c9f5;
   --secondary: #1e3a5f;
-  --text: #f1f5f9;
-  --background: #0d1421;
-  --background-alt: #131d2e;
-  --light-gray: #263347;
-  --gray: #94a3b8;
-  --dark-gray: #cbd5e1;
+  --text: #eef2f7;
+  --text-secondary: #a7b1c2;
+  --text-muted: #7d899d;
+  --light-gray: rgba(238, 242, 247, 0.11);
+  --gray: #7d899d;
+  --dark-gray: #a7b1c2;
   --overlay: rgba(0, 0, 0, 0.35);
-  --tag-bg: #17253a;
-  --tag-text: #93c5fd;
-  --tag-border: #283c5c;
+  --tag-bg: rgba(238, 242, 247, 0.06);
+  --tag-text: #a7b1c2;
+  --tag-border: rgba(238, 242, 247, 0.11);
+  --btn-primary-bg: #eef2f7;
+  --btn-primary-fg: #0b0e14;
+  --btn-primary-hover: #dce3ec;
+  --selection-bg: rgba(94, 181, 240, 0.25);
 }
 
 :root {
   // font families
+  --display: "Newsreader", Georgia, serif;
   --title: "IBM Plex Sans", sans-serif;
   --heading: "IBM Plex Sans", sans-serif;
   --body: "IBM Plex Sans", sans-serif;
   --code: "IBM Plex Mono", monospace;
 
   // font sizes
-  --large: 1.15rem;
+  --large: 1.125rem;
   --xl: 1.35rem;
-  --xxl: 1.85rem;
+  --xxl: 1.75rem;
 
   // font weights
-  --thin: 300;
+  --thin: 400;
   --regular: 400;
   --semi-bold: 500;
   --bold: 600;
 
-  // text line spacing
-  --spacing: 1.75;
+  // spacing & rhythm
+  --spacing: 1.65;
   --compact: 1.5;
 
-  // effects
-  --rounded: 8px;
-  --shadow: 0 1px 3px rgba(15, 23, 42, 0.08), 0 1px 2px rgba(15, 23, 42, 0.04);
-  --transition: 0.2s ease;
+  // radii & motion
+  --rounded: 10px;
+  --rounded-sm: 6px;
+  --rounded-lg: 14px;
+  --shadow: 0 1px 2px rgba(17, 22, 29, 0.04);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition: 160ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+::selection {
+  background: var(--selection-bg);
+  color: var(--text);
+}
+
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+a {
+  text-underline-offset: 3px;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
 }

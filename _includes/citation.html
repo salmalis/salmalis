@@ -9,7 +9,7 @@
 {% endif %}
 
 <div class="citation-container">
-  <div class="citation">
+  <div class="citation{% if include.style == 'rich' and citation.image %} citation--media{% endif %}">
     {% if include.style == "rich" and citation.image %}
       <a
         {% if citation.link %}
@@ -28,9 +28,6 @@
     {% endif %}
 
     <div class="citation-text">
-      {% assign type = site.data.types[citation.type] %}
-      {% include icon.html icon=type.icon %}
-
       <a
         {% if citation.link %}
           href="{{ citation.link | relative_url }}"
@@ -59,18 +56,22 @@
         }}
       </div>
 
-      <div class="citation-details">
+      <div class="citation-details tabular">
         <span class="citation-publisher">
           {{- citation.publisher | default: "[no publisher info]" -}}
         </span>
-        &nbsp;·&nbsp;
-        <span class="citation-date">
-          {{- citation.date | default: "[no date info]" | date: "%d %b %Y" -}}
-        </span>
-        &nbsp;·&nbsp;
-        <span class="citation-id">
-          {{- citation.id | default: "[no id info]" -}}
-        </span>
+        {% if citation.date %}
+          <span class="citation-sep">&middot;</span>
+          <span class="citation-date">
+            {{- citation.date | date: "%Y" -}}
+          </span>
+        {% endif %}
+        {% if citation.id %}
+          <span class="citation-sep">&middot;</span>
+          <span class="citation-id">
+            {{- citation.id -}}
+          </span>
+        {% endif %}
       </div>
 
       {% if include.style == "rich" %}

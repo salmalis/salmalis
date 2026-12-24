@@ -5,7 +5,7 @@ nav:
   tooltip: Lab news, awards, and media
 ---
 
-# {% include icon.html icon="fa-solid fa-newspaper" %}News
+# News
 
 Recent publications, conference presentations, grants, awards, and media coverage from SALMALIS Lab.
 

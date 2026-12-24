@@ -14,35 +14,55 @@ button {
   justify-content: center;
   align-items: center;
   gap: 8px;
-  max-width: calc(100% - 10px);
-  margin: 5px;
-  padding: 9px 16px;
-  border: none;
-  border-radius: var(--rounded);
-  background: var(--primary);
-  color: #ffffff;
+  height: 40px;
+  max-width: 100%;
+  margin: 4px 8px 4px 0;
+  padding: 0 18px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-fg);
   text-align: center;
-  font: inherit;
-  font-size: 0.95rem;
   font-family: var(--heading);
+  font-size: 14px;
   font-weight: var(--semi-bold);
+  line-height: 1;
   text-decoration: none;
   vertical-align: middle;
   appearance: none;
-  transition: background var(--transition), color var(--transition), opacity var(--transition);
+  transition: background var(--transition), border-color var(--transition), color var(--transition), transform 120ms var(--ease);
 }
 
 .button:hover {
-  background: var(--secondary);
-  color: #ffffff;
+  background: var(--btn-primary-hover);
+  color: var(--btn-primary-fg);
+}
+
+.button:active {
+  transform: scale(0.98);
 }
 
 .button[data-style="bare"] {
-  padding: 4px 6px;
-  background: none;
+  height: auto;
+  padding: 6px 2px;
+  border: none;
+  background: transparent;
   color: var(--primary);
+  font-weight: var(--semi-bold);
 
   &:hover {
+    background: transparent;
+    color: var(--text);
+  }
+}
+
+.button[data-style="secondary"] {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--hairline-strong);
+
+  &:hover {
+    background: var(--raised);
     color: var(--text);
   }
 }

@@ -1,16 +1,22 @@
 ---
 ---
 
-$page: 1000px;
-$padding: 40px;
+$page: 1120px;
 
 section {
-  padding: $padding max($padding, calc((100% - $page) / 2));
+  padding: 56px max(24px, calc((100% - $page) / 2));
+  background: var(--background);
+  border-top: 1px solid var(--hairline);
   transition: background var(--transition), color var(--transition);
 }
 
+main > section:first-of-type {
+  border-top: none;
+  padding-top: 48px;
+}
+
 section[data-size="wide"] {
-  padding: $padding;
+  padding: 48px 24px;
 }
 
 section[data-size="full"] {
@@ -22,18 +28,6 @@ section[data-size="full"] > * {
   border-radius: 0;
 }
 
-section[data-size="full"] img {
-  border-radius: 0;
-}
-
 main > section:last-of-type {
   flex-grow: 1;
-}
-
-main > section:nth-of-type(odd) {
-  background: var(--background);
-}
-
-main > section:nth-of-type(even) {
-  background: var(--background-alt);
 }
